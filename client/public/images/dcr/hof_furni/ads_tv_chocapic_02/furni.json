@@ -1,0 +1,2997 @@
+{
+  "assets": {
+    "ads_tv_chocapic_02_icon_a": {
+      "name": "ads_tv_chocapic_02_icon_a",
+      "x": 13,
+      "y": 10,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_a_2_0": {
+      "name": "ads_tv_chocapic_02_64_a_2_0",
+      "x": 79,
+      "y": 38,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_a_2_1": {
+      "name": "ads_tv_chocapic_02_64_a_2_1",
+      "x": 79,
+      "y": 38,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_0": {
+      "name": "ads_tv_chocapic_02_64_b_2_0",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_1": {
+      "name": "ads_tv_chocapic_02_64_b_2_1",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_2": {
+      "name": "ads_tv_chocapic_02_64_b_2_2",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_3": {
+      "name": "ads_tv_chocapic_02_64_b_2_3",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_4": {
+      "name": "ads_tv_chocapic_02_64_b_2_4",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_2_5": {
+      "name": "ads_tv_chocapic_02_64_b_2_5",
+      "x": 92,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_0": {
+      "name": "ads_tv_chocapic_02_64_c_2_0",
+      "x": 0,
+      "y": 0,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_1": {
+      "name": "ads_tv_chocapic_02_64_c_2_1",
+      "x": 69,
+      "y": 71,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_2": {
+      "name": "ads_tv_chocapic_02_64_c_2_2",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_3": {
+      "name": "ads_tv_chocapic_02_64_c_2_3",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_4": {
+      "name": "ads_tv_chocapic_02_64_c_2_4",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_5": {
+      "name": "ads_tv_chocapic_02_64_c_2_5",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_6": {
+      "name": "ads_tv_chocapic_02_64_c_2_6",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_2_7": {
+      "name": "ads_tv_chocapic_02_64_c_2_7",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_d_2_0": {
+      "name": "ads_tv_chocapic_02_64_d_2_0",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_d_2_1": {
+      "name": "ads_tv_chocapic_02_64_d_2_1",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_e_2_0": {
+      "name": "ads_tv_chocapic_02_64_e_2_0",
+      "x": 0,
+      "y": 0,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_e_2_1": {
+      "name": "ads_tv_chocapic_02_64_e_2_1",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_f_2_0": {
+      "name": "ads_tv_chocapic_02_64_f_2_0",
+      "x": 95,
+      "y": 87,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_f_2_1": {
+      "name": "ads_tv_chocapic_02_64_f_2_1",
+      "x": 95,
+      "y": 87,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_a_4_0": {
+      "name": "ads_tv_chocapic_02_64_a_4_0",
+      "x": 39,
+      "y": 38,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_a_4_1": {
+      "name": "ads_tv_chocapic_02_64_a_4_1",
+      "x": 39,
+      "y": 38,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_0": {
+      "name": "ads_tv_chocapic_02_64_b_4_0",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_1": {
+      "name": "ads_tv_chocapic_02_64_b_4_1",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_2": {
+      "name": "ads_tv_chocapic_02_64_b_4_2",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_3": {
+      "name": "ads_tv_chocapic_02_64_b_4_3",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_4": {
+      "name": "ads_tv_chocapic_02_64_b_4_4",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_b_4_5": {
+      "name": "ads_tv_chocapic_02_64_b_4_5",
+      "x": 80,
+      "y": 86,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_0": {
+      "name": "ads_tv_chocapic_02_64_c_4_0",
+      "x": 0,
+      "y": 0,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_1": {
+      "name": "ads_tv_chocapic_02_64_c_4_1",
+      "x": 69,
+      "y": 71,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_2": {
+      "name": "ads_tv_chocapic_02_64_c_4_2",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_3": {
+      "name": "ads_tv_chocapic_02_64_c_4_3",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_4": {
+      "name": "ads_tv_chocapic_02_64_c_4_4",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_5": {
+      "name": "ads_tv_chocapic_02_64_c_4_5",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_6": {
+      "name": "ads_tv_chocapic_02_64_c_4_6",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_c_4_7": {
+      "name": "ads_tv_chocapic_02_64_c_4_7",
+      "x": 69,
+      "y": 72,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_d_4_0": {
+      "name": "ads_tv_chocapic_02_64_d_4_0",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_d_4_1": {
+      "name": "ads_tv_chocapic_02_64_d_4_1",
+      "x": 69,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_e_4_0": {
+      "name": "ads_tv_chocapic_02_64_e_4_0",
+      "x": 0,
+      "y": 0,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_e_4_1": {
+      "name": "ads_tv_chocapic_02_64_e_4_1",
+      "x": 139,
+      "y": 70,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_f_4_0": {
+      "name": "ads_tv_chocapic_02_64_f_4_0",
+      "x": 70,
+      "y": 87,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_64_f_4_1": {
+      "name": "ads_tv_chocapic_02_64_f_4_1",
+      "x": 70,
+      "y": 87,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_a_2_0": {
+      "name": "ads_tv_chocapic_02_32_a_2_0",
+      "x": 41,
+      "y": 14,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_a_2_1": {
+      "name": "ads_tv_chocapic_02_32_a_2_1",
+      "x": 41,
+      "y": 14,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_0": {
+      "name": "ads_tv_chocapic_02_32_b_2_0",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_1": {
+      "name": "ads_tv_chocapic_02_32_b_2_1",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_2": {
+      "name": "ads_tv_chocapic_02_32_b_2_2",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_3": {
+      "name": "ads_tv_chocapic_02_32_b_2_3",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_4": {
+      "name": "ads_tv_chocapic_02_32_b_2_4",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_2_5": {
+      "name": "ads_tv_chocapic_02_32_b_2_5",
+      "x": 44,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_0": {
+      "name": "ads_tv_chocapic_02_32_c_2_0",
+      "x": -41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_1": {
+      "name": "ads_tv_chocapic_02_32_c_2_1",
+      "x": -41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_2": {
+      "name": "ads_tv_chocapic_02_32_c_2_2",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_3": {
+      "name": "ads_tv_chocapic_02_32_c_2_3",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_4": {
+      "name": "ads_tv_chocapic_02_32_c_2_4",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_5": {
+      "name": "ads_tv_chocapic_02_32_c_2_5",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_6": {
+      "name": "ads_tv_chocapic_02_32_c_2_6",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_2_7": {
+      "name": "ads_tv_chocapic_02_32_c_2_7",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_d_2_0": {
+      "name": "ads_tv_chocapic_02_32_d_2_0",
+      "x": -41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_d_2_1": {
+      "name": "ads_tv_chocapic_02_32_d_2_1",
+      "x": -41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_e_2_0": {
+      "name": "ads_tv_chocapic_02_32_e_2_0",
+      "x": -41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_e_2_1": {
+      "name": "ads_tv_chocapic_02_32_e_2_1",
+      "x": 32,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_f_2_0": {
+      "name": "ads_tv_chocapic_02_32_f_2_0",
+      "x": 46,
+      "y": 47,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_f_2_1": {
+      "name": "ads_tv_chocapic_02_32_f_2_1",
+      "x": 46,
+      "y": 47,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_a_4_0": {
+      "name": "ads_tv_chocapic_02_32_a_4_0",
+      "x": 16,
+      "y": 14,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_a_4_1": {
+      "name": "ads_tv_chocapic_02_32_a_4_1",
+      "x": 16,
+      "y": 14,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_0": {
+      "name": "ads_tv_chocapic_02_32_b_4_0",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_1": {
+      "name": "ads_tv_chocapic_02_32_b_4_1",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_2": {
+      "name": "ads_tv_chocapic_02_32_b_4_2",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_3": {
+      "name": "ads_tv_chocapic_02_32_b_4_3",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_4": {
+      "name": "ads_tv_chocapic_02_32_b_4_4",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_b_4_5": {
+      "name": "ads_tv_chocapic_02_32_b_4_5",
+      "x": 41,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_0": {
+      "name": "ads_tv_chocapic_02_32_c_4_0",
+      "x": 39,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_1": {
+      "name": "ads_tv_chocapic_02_32_c_4_1",
+      "x": 39,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_2": {
+      "name": "ads_tv_chocapic_02_32_c_4_2",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_3": {
+      "name": "ads_tv_chocapic_02_32_c_4_3",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_4": {
+      "name": "ads_tv_chocapic_02_32_c_4_4",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_5": {
+      "name": "ads_tv_chocapic_02_32_c_4_5",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_6": {
+      "name": "ads_tv_chocapic_02_32_c_4_6",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_c_4_7": {
+      "name": "ads_tv_chocapic_02_32_c_4_7",
+      "x": 34,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_d_4_0": {
+      "name": "ads_tv_chocapic_02_32_d_4_0",
+      "x": 39,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_d_4_1": {
+      "name": "ads_tv_chocapic_02_32_d_4_1",
+      "x": 39,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_e_4_0": {
+      "name": "ads_tv_chocapic_02_32_e_4_0",
+      "x": 39,
+      "y": 46,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_e_4_1": {
+      "name": "ads_tv_chocapic_02_32_e_4_1",
+      "x": 70,
+      "y": 37,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_f_4_0": {
+      "name": "ads_tv_chocapic_02_32_f_4_0",
+      "x": 36,
+      "y": 47,
+      "exists": true
+    },
+    "ads_tv_chocapic_02_32_f_4_1": {
+      "name": "ads_tv_chocapic_02_32_f_4_1",
+      "x": 36,
+      "y": 47,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 3.75,
+      "y": 0.2,
+      "z": 1.875
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 6,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 5,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  2,
+                  2,
+                  3,
+                  3,
+                  4,
+                  4,
+                  5,
+                  5,
+                  6,
+                  6,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "alpha": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "z": -2995
+        },
+        {
+          "layerId": 2,
+          "z": -2990
+        },
+        {
+          "layerId": 3,
+          "ink": "ADD",
+          "alpha": 179,
+          "ignoreMouse": 1,
+          "z": -2985
+        },
+        {
+          "layerId": 4,
+          "ink": "ADD",
+          "ignoreMouse": 1,
+          "z": -2980
+        },
+        {
+          "layerId": 5,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 6,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 5,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  2,
+                  2,
+                  3,
+                  3,
+                  4,
+                  4,
+                  5,
+                  5,
+                  6,
+                  6,
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "alpha": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "z": -2995
+        },
+        {
+          "layerId": 2,
+          "z": -2990
+        },
+        {
+          "layerId": 3,
+          "ink": "ADD",
+          "alpha": 179,
+          "ignoreMouse": 1,
+          "z": -2985
+        },
+        {
+          "layerId": 4,
+          "ink": "ADD",
+          "ignoreMouse": 1,
+          "z": -2980
+        },
+        {
+          "layerId": 5,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "ads_tv_chocapic_02",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_tv_chocapic_02_64_e_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 210,
+          "h": 209
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 210,
+          "h": 209
+        },
+        "sourceSize": {
+          "w": 210,
+          "h": 209
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_e_4_1.png": {
+        "frame": {
+          "x": 210,
+          "y": 0,
+          "w": 210,
+          "h": 209
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 210,
+          "h": 209
+        },
+        "sourceSize": {
+          "w": 210,
+          "h": 209
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_0.png": {
+        "frame": {
+          "x": 420,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_1.png": {
+        "frame": {
+          "x": 594,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_2.png": {
+        "frame": {
+          "x": 768,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_3.png": {
+        "frame": {
+          "x": 942,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_4.png": {
+        "frame": {
+          "x": 1116,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_2_5.png": {
+        "frame": {
+          "x": 1290,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_0.png": {
+        "frame": {
+          "x": 1464,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_1.png": {
+        "frame": {
+          "x": 1638,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_2.png": {
+        "frame": {
+          "x": 1812,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_a_2_0.png": {
+        "frame": {
+          "x": 1986,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_0.png": {
+        "frame": {
+          "x": 2047,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_a_4_0.png": {
+        "frame": {
+          "x": 1986,
+          "y": 51,
+          "w": 60,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_icon_a.png": {
+        "frame": {
+          "x": 1986,
+          "y": 102,
+          "w": 26,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_3.png": {
+        "frame": {
+          "x": 420,
+          "y": 175,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 209,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_b_4_5.png": {
+        "frame": {
+          "x": 174,
+          "y": 209,
+          "w": 174,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 174,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 174,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_2.png": {
+        "frame": {
+          "x": 348,
+          "y": 209,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_3.png": {
+        "frame": {
+          "x": 348,
+          "y": 279,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_4.png": {
+        "frame": {
+          "x": 348,
+          "y": 349,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_f_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 384,
+          "w": 167,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 167,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 167,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_f_4_0.png": {
+        "frame": {
+          "x": 167,
+          "y": 384,
+          "w": 167,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 167,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 167,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_1.png": {
+        "frame": {
+          "x": 594,
+          "y": 175,
+          "w": 140,
+          "h": 147
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 147
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 147
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_1.png": {
+        "frame": {
+          "x": 734,
+          "y": 175,
+          "w": 140,
+          "h": 147
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 147
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 147
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_d_2_0.png": {
+        "frame": {
+          "x": 874,
+          "y": 175,
+          "w": 140,
+          "h": 146
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 146
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 146
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_d_4_0.png": {
+        "frame": {
+          "x": 1014,
+          "y": 175,
+          "w": 140,
+          "h": 146
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 146
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 146
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_2.png": {
+        "frame": {
+          "x": 1154,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_3.png": {
+        "frame": {
+          "x": 1293,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_4.png": {
+        "frame": {
+          "x": 1432,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_5.png": {
+        "frame": {
+          "x": 1571,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_6.png": {
+        "frame": {
+          "x": 1710,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_2_7.png": {
+        "frame": {
+          "x": 1849,
+          "y": 175,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_2.png": {
+        "frame": {
+          "x": 1154,
+          "y": 320,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_3.png": {
+        "frame": {
+          "x": 874,
+          "y": 321,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_4.png": {
+        "frame": {
+          "x": 1013,
+          "y": 321,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_5.png": {
+        "frame": {
+          "x": 594,
+          "y": 322,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_6.png": {
+        "frame": {
+          "x": 733,
+          "y": 322,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_7.png": {
+        "frame": {
+          "x": 417,
+          "y": 350,
+          "w": 139,
+          "h": 145
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 139,
+          "h": 145
+        },
+        "sourceSize": {
+          "w": 139,
+          "h": 145
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_5.png": {
+        "frame": {
+          "x": 334,
+          "y": 419,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_6.png": {
+        "frame": {
+          "x": 334,
+          "y": 489,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_a_2_0.png": {
+        "frame": {
+          "x": 1293,
+          "y": 320,
+          "w": 120,
+          "h": 120
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 120,
+          "h": 120
+        },
+        "sourceSize": {
+          "w": 120,
+          "h": 120
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_a_4_0.png": {
+        "frame": {
+          "x": 1413,
+          "y": 320,
+          "w": 120,
+          "h": 120
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 120,
+          "h": 120
+        },
+        "sourceSize": {
+          "w": 120,
+          "h": 120
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_e_2_1.png": {
+        "frame": {
+          "x": 1533,
+          "y": 320,
+          "w": 105,
+          "h": 102
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 105,
+          "h": 102
+        },
+        "sourceSize": {
+          "w": 105,
+          "h": 102
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_e_4_1.png": {
+        "frame": {
+          "x": 1638,
+          "y": 320,
+          "w": 105,
+          "h": 102
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 105,
+          "h": 102
+        },
+        "sourceSize": {
+          "w": 105,
+          "h": 102
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_0.png": {
+        "frame": {
+          "x": 1743,
+          "y": 320,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_1.png": {
+        "frame": {
+          "x": 1831,
+          "y": 320,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_2.png": {
+        "frame": {
+          "x": 1919,
+          "y": 320,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_3.png": {
+        "frame": {
+          "x": 1743,
+          "y": 408,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_4.png": {
+        "frame": {
+          "x": 1533,
+          "y": 422,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_2_5.png": {
+        "frame": {
+          "x": 1621,
+          "y": 422,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_0.png": {
+        "frame": {
+          "x": 1831,
+          "y": 408,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_1.png": {
+        "frame": {
+          "x": 1919,
+          "y": 408,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_2.png": {
+        "frame": {
+          "x": 1293,
+          "y": 440,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_3.png": {
+        "frame": {
+          "x": 1152,
+          "y": 465,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_4.png": {
+        "frame": {
+          "x": 1152,
+          "y": 553,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_b_4_5.png": {
+        "frame": {
+          "x": 1381,
+          "y": 440,
+          "w": 88,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 88,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 88,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_f_2_0.png": {
+        "frame": {
+          "x": 872,
+          "y": 466,
+          "w": 85,
+          "h": 89
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 85,
+          "h": 89
+        },
+        "sourceSize": {
+          "w": 85,
+          "h": 89
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_f_4_0.png": {
+        "frame": {
+          "x": 957,
+          "y": 466,
+          "w": 85,
+          "h": 89
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 85,
+          "h": 89
+        },
+        "sourceSize": {
+          "w": 85,
+          "h": 89
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_7.png": {
+        "frame": {
+          "x": 1042,
+          "y": 466,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_2.png": {
+        "frame": {
+          "x": 1042,
+          "y": 536,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_3.png": {
+        "frame": {
+          "x": 556,
+          "y": 467,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_4.png": {
+        "frame": {
+          "x": 403,
+          "y": 495,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_5.png": {
+        "frame": {
+          "x": 472,
+          "y": 495,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_6.png": {
+        "frame": {
+          "x": 625,
+          "y": 467,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_7.png": {
+        "frame": {
+          "x": 694,
+          "y": 467,
+          "w": 69,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_a_2_1.png": {
+        "frame": {
+          "x": 1986,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_a_4_1.png": {
+        "frame": {
+          "x": 1986,
+          "y": 51,
+          "w": 60,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_2_1.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_c_4_1.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_d_2_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_d_2_1.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_d_4_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_d_4_1.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_e_2_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_e_4_0.png": {
+        "frame": {
+          "x": 2046,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_f_2_1.png": {
+        "frame": {
+          "x": 872,
+          "y": 466,
+          "w": 85,
+          "h": 89
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 85,
+          "h": 89
+        },
+        "sourceSize": {
+          "w": 85,
+          "h": 89
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_32_f_4_1.png": {
+        "frame": {
+          "x": 957,
+          "y": 466,
+          "w": 85,
+          "h": 89
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 85,
+          "h": 89
+        },
+        "sourceSize": {
+          "w": 85,
+          "h": 89
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_a_2_1.png": {
+        "frame": {
+          "x": 1293,
+          "y": 320,
+          "w": 120,
+          "h": 120
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 120,
+          "h": 120
+        },
+        "sourceSize": {
+          "w": 120,
+          "h": 120
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_a_4_1.png": {
+        "frame": {
+          "x": 1413,
+          "y": 320,
+          "w": 120,
+          "h": 120
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 120,
+          "h": 120
+        },
+        "sourceSize": {
+          "w": 120,
+          "h": 120
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_c_4_0.png": {
+        "frame": {
+          "x": 2047,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_e_2_0.png": {
+        "frame": {
+          "x": 2047,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_e_4_0.png": {
+        "frame": {
+          "x": 2047,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_d_2_1.png": {
+        "frame": {
+          "x": 874,
+          "y": 175,
+          "w": 140,
+          "h": 146
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 146
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 146
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_d_4_1.png": {
+        "frame": {
+          "x": 1014,
+          "y": 175,
+          "w": 140,
+          "h": 146
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 140,
+          "h": 146
+        },
+        "sourceSize": {
+          "w": 140,
+          "h": 146
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_f_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 384,
+          "w": 167,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 167,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 167,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_tv_chocapic_02_64_f_4_1.png": {
+        "frame": {
+          "x": 167,
+          "y": 384,
+          "w": 167,
+          "h": 175
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 167,
+          "h": 175
+        },
+        "sourceSize": {
+          "w": 167,
+          "h": 175
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 2048,
+        "h": 641
+      },
+      "scale": 1
+    }
+  }
+}

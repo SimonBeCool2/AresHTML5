@@ -1,0 +1,135 @@
+{
+  "frames": {
+    "ads_cheetos_hotdog_64_a_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 76,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 76,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 76,
+        "h": 120
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_cheetos_hotdog_32_a_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 120,
+        "w": 40,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 61
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_cheetos_hotdog_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 181,
+        "w": 21,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 30
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_cheetos_hotdog_64_sd_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 211,
+        "w": 58,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_cheetos_hotdog_32_sd_0_0.png": {
+      "frame": {
+        "x": 21,
+        "y": 181,
+        "w": 29,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 29,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 29,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 76,
+      "h": 240
+    },
+    "scale": 1
+  }
+}

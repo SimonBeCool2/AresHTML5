@@ -1,0 +1,181 @@
+{
+  "assets": {
+    "arabian_rug_64_a_0_0": {
+      "name": "arabian_rug_64_a_0_0",
+      "x": 159,
+      "y": 17,
+      "exists": true
+    },
+    "arabian_rug_64_a_2_0": {
+      "name": "arabian_rug_64_a_2_0",
+      "flipH": 1,
+      "source": "arabian_rug_64_a_0_0",
+      "x": 159,
+      "y": 17,
+      "exists": false
+    },
+    "arabian_rug_icon_a": {
+      "name": "arabian_rug_icon_a",
+      "x": 14,
+      "y": 7,
+      "exists": true
+    },
+    "arabian_rug_32_a_0_0": {
+      "name": "arabian_rug_32_a_0_0",
+      "x": 81,
+      "y": 9,
+      "exists": true
+    },
+    "arabian_rug_32_a_2_0": {
+      "name": "arabian_rug_32_a_2_0",
+      "flipH": 1,
+      "source": "arabian_rug_32_a_0_0",
+      "x": 81,
+      "y": 9,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 3,
+      "y": 5,
+      "z": 0
+    },
+    "directions": [
+      0,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -2000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -2000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "arabian_rug",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "arabian_rug_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 255,
+          "h": 131
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 255,
+          "h": 131
+        },
+        "sourceSize": {
+          "w": 255,
+          "h": 131
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_rug_32_a_0_0.png": {
+        "frame": {
+          "x": 255,
+          "y": 0,
+          "w": 129,
+          "h": 66
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 129,
+          "h": 66
+        },
+        "sourceSize": {
+          "w": 129,
+          "h": 66
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_rug_icon_a.png": {
+        "frame": {
+          "x": 384,
+          "y": 0,
+          "w": 28,
+          "h": 15
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 15
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 15
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 412,
+        "h": 131
+      },
+      "scale": 1
+    }
+  }
+}

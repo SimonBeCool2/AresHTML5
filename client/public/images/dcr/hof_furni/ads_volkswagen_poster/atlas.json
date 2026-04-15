@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "ads_volkswagen_poster_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 108,
+        "h": 124
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_volkswagen_poster_32_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 124,
+        "w": 55,
+        "h": 63
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 63
+      },
+      "sourceSize": {
+        "w": 55,
+        "h": 63
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_volkswagen_poster_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 187,
+        "w": 24,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 26
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 108,
+      "h": 213
+    },
+    "scale": 1
+  }
+}

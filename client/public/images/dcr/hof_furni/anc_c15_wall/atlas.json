@@ -1,0 +1,111 @@
+{
+  "frames": {
+    "anc_c15_wall_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 259
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 259
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_c15_wall_64_a_2_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 259,
+        "w": 70,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 259
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 259
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_c15_wall_64_a_2_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 518,
+        "w": 70,
+        "h": 259
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 259
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 259
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_c15_wall_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 777,
+        "w": 10,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 30
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 70,
+      "h": 807
+    },
+    "scale": 1
+  }
+}

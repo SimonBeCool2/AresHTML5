@@ -1,0 +1,135 @@
+{
+  "frames": {
+    "african_tree1_64_a_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 162,
+        "h": 158
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "african_tree1_64_sd_0_0.png": {
+      "frame": {
+        "x": 162,
+        "y": 0,
+        "w": 75,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 75,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 75,
+        "h": 39
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "african_tree1_32_a_0_0.png": {
+      "frame": {
+        "x": 237,
+        "y": 0,
+        "w": 69,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 72
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "african_tree1_32_sd_0_0.png": {
+      "frame": {
+        "x": 162,
+        "y": 39,
+        "w": 38,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 20
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "african_tree1_icon_a.png": {
+      "frame": {
+        "x": 200,
+        "y": 39,
+        "w": 30,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 306,
+      "h": 158
+    },
+    "scale": 1
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "frames": {
+    "anc_waterfall_64_a_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 74,
+        "h": 663
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 74,
+        "h": 663
+      },
+      "sourceSize": {
+        "w": 74,
+        "h": 663
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 663,
+        "w": 71,
+        "h": 660
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 71,
+        "h": 660
+      },
+      "sourceSize": {
+        "w": 71,
+        "h": 660
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_64_a_4_3.png": {
+      "frame": {
+        "x": 0,
+        "y": 1323,
+        "w": 75,
+        "h": 655
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 75,
+        "h": 655
+      },
+      "sourceSize": {
+        "w": 75,
+        "h": 655
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_64_a_4_2.png": {
+      "frame": {
+        "x": 71,
+        "y": 663,
+        "w": 73,
+        "h": 655
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 73,
+        "h": 655
+      },
+      "sourceSize": {
+        "w": 73,
+        "h": 655
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 1978,
+        "w": 20,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_32_a_4_0.png": {
+      "frame": {
+        "x": 74,
+        "y": 0,
+        "w": 36,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_32_a_4_1.png": {
+      "frame": {
+        "x": 74,
+        "y": 330,
+        "w": 35,
+        "h": 330
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 330
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 330
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_32_a_4_3.png": {
+      "frame": {
+        "x": 109,
+        "y": 330,
+        "w": 37,
+        "h": 328
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 37,
+        "h": 328
+      },
+      "sourceSize": {
+        "w": 37,
+        "h": 328
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_waterfall_32_a_4_2.png": {
+      "frame": {
+        "x": 110,
+        "y": 0,
+        "w": 36,
+        "h": 328
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 328
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 328
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 146,
+      "h": 2007
+    },
+    "scale": 1
+  }
+}

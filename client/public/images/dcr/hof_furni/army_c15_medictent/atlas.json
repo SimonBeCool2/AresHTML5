@@ -1,0 +1,1215 @@
+{
+  "frames": {
+    "army_c15_medictent_64_sd_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 226,
+        "h": 113
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 226,
+        "h": 113
+      },
+      "sourceSize": {
+        "w": 226,
+        "h": 113
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_0.png": {
+      "frame": {
+        "x": 226,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 113,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_3.png": {
+      "frame": {
+        "x": 194,
+        "y": 113,
+        "w": 30,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_0.png": {
+      "frame": {
+        "x": 224,
+        "y": 113,
+        "w": 1,
+        "h": 1
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 1
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_2.png": {
+      "frame": {
+        "x": 420,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_3.png": {
+      "frame": {
+        "x": 614,
+        "y": 0,
+        "w": 192,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_4.png": {
+      "frame": {
+        "x": 224,
+        "y": 134,
+        "w": 192,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_4.png": {
+      "frame": {
+        "x": 194,
+        "y": 184,
+        "w": 30,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_5.png": {
+      "frame": {
+        "x": 0,
+        "y": 247,
+        "w": 192,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_5.png": {
+      "frame": {
+        "x": 192,
+        "y": 255,
+        "w": 30,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_0.png": {
+      "frame": {
+        "x": 416,
+        "y": 134,
+        "w": 192,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 137
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_1.png": {
+      "frame": {
+        "x": 806,
+        "y": 0,
+        "w": 192,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 137
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_d_2_2.png": {
+      "frame": {
+        "x": 998,
+        "y": 0,
+        "w": 192,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 137
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_0.png": {
+      "frame": {
+        "x": 1190,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_1.png": {
+      "frame": {
+        "x": 1318,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_2.png": {
+      "frame": {
+        "x": 1446,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_3.png": {
+      "frame": {
+        "x": 1574,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_4.png": {
+      "frame": {
+        "x": 1700,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_5.png": {
+      "frame": {
+        "x": 1826,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 148
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_0.png": {
+      "frame": {
+        "x": 1952,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_icon_a.png": {
+      "frame": {
+        "x": 2018,
+        "y": 0,
+        "w": 29,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 29,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 29,
+        "h": 26
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_1.png": {
+      "frame": {
+        "x": 1952,
+        "y": 17,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_0.png": {
+      "frame": {
+        "x": 2018,
+        "y": 26,
+        "w": 7,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_2.png": {
+      "frame": {
+        "x": 1952,
+        "y": 34,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_0.png": {
+      "frame": {
+        "x": 1952,
+        "y": 51,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_1.png": {
+      "frame": {
+        "x": 2025,
+        "y": 26,
+        "w": 7,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_h_2_2.png": {
+      "frame": {
+        "x": 2032,
+        "y": 26,
+        "w": 7,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 7,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 7,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_0.png": {
+      "frame": {
+        "x": 1190,
+        "y": 33,
+        "w": 126,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_1.png": {
+      "frame": {
+        "x": 1316,
+        "y": 33,
+        "w": 126,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_e_2_2.png": {
+      "frame": {
+        "x": 1442,
+        "y": 33,
+        "w": 126,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_1.png": {
+      "frame": {
+        "x": 1190,
+        "y": 106,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_2.png": {
+      "frame": {
+        "x": 1252,
+        "y": 106,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_3.png": {
+      "frame": {
+        "x": 1314,
+        "y": 106,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_4.png": {
+      "frame": {
+        "x": 1376,
+        "y": 106,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_f_2_5.png": {
+      "frame": {
+        "x": 1438,
+        "y": 106,
+        "w": 62,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 147
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_3.png": {
+      "frame": {
+        "x": 1500,
+        "y": 106,
+        "w": 42,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 42
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_4.png": {
+      "frame": {
+        "x": 806,
+        "y": 137,
+        "w": 42,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 42
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_5.png": {
+      "frame": {
+        "x": 608,
+        "y": 148,
+        "w": 42,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 42
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_3.png": {
+      "frame": {
+        "x": 1952,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_4.png": {
+      "frame": {
+        "x": 1952,
+        "y": 17,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_a_2_5.png": {
+      "frame": {
+        "x": 1952,
+        "y": 34,
+        "w": 66,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_3.png": {
+      "frame": {
+        "x": 1190,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_4.png": {
+      "frame": {
+        "x": 1318,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_b_2_5.png": {
+      "frame": {
+        "x": 1446,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 33
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 33
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_3.png": {
+      "frame": {
+        "x": 226,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_4.png": {
+      "frame": {
+        "x": 0,
+        "y": 113,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_c_2_5.png": {
+      "frame": {
+        "x": 420,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 194,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 194,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_1.png": {
+      "frame": {
+        "x": 224,
+        "y": 113,
+        "w": 1,
+        "h": 1
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 1
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_medictent_64_g_2_2.png": {
+      "frame": {
+        "x": 224,
+        "y": 113,
+        "w": 1,
+        "h": 1
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 1
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2047,
+      "h": 395
+    },
+    "scale": 1
+  }
+}

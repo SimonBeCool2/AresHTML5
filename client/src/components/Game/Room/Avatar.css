@@ -1,0 +1,7 @@
+.avatar.sitting .avaimg {
+    background-position-y: 14px !important;
+}
+
+.avatar.sitting {
+    cursor: default;
+}

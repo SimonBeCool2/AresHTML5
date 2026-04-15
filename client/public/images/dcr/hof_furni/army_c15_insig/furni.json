@@ -1,0 +1,135 @@
+{
+  "assets": {
+    "army_c15_insig_64_a_4_0": {
+      "name": "army_c15_insig_64_a_4_0",
+      "x": 42,
+      "y": 44,
+      "exists": true
+    },
+    "army_c15_insig_icon_a": {
+      "name": "army_c15_insig_icon_a",
+      "x": 14,
+      "y": 14,
+      "exists": true
+    },
+    "army_c15_insig_64_a_2_0": {
+      "name": "army_c15_insig_64_a_2_0",
+      "flipH": 1,
+      "source": "army_c15_insig_64_a_4_0",
+      "x": 42,
+      "y": 44,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 2,
+      "y": 0.2,
+      "z": 2
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -2000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "army_c15_insig",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_insig_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 86,
+          "h": 90
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 86,
+          "h": 90
+        },
+        "sourceSize": {
+          "w": 86,
+          "h": 90
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_insig_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 90,
+          "w": 30,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 86,
+        "h": 120
+      },
+      "scale": 1
+    }
+  }
+}

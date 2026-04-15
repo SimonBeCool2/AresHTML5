@@ -1,0 +1,211 @@
+{
+  "assets": {
+    "ads_liisu_icon_a": {
+      "name": "ads_liisu_icon_a",
+      "x": 7,
+      "y": 21,
+      "exists": true
+    },
+    "ads_liisu_64_a_2_0": {
+      "name": "ads_liisu_64_a_2_0",
+      "x": 24,
+      "y": 99,
+      "exists": true
+    },
+    "ads_liisu_64_a_4_0": {
+      "name": "ads_liisu_64_a_4_0",
+      "x": 24,
+      "y": 99,
+      "exists": true
+    },
+    "ads_liisu_32_a_2_0": {
+      "name": "ads_liisu_32_a_2_0",
+      "x": 11,
+      "y": 50,
+      "exists": true
+    },
+    "ads_liisu_32_a_4_0": {
+      "name": "ads_liisu_32_a_4_0",
+      "x": 13,
+      "y": 50,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_liisu",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_liisu_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 111
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 111
+        },
+        "sourceSize": {
+          "w": 48,
+          "h": 111
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_liisu_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 111,
+          "w": 48,
+          "h": 111
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 111
+        },
+        "sourceSize": {
+          "w": 48,
+          "h": 111
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_liisu_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 222,
+          "w": 25,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_liisu_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 279,
+          "w": 25,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_liisu_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 336,
+          "w": 13,
+          "h": 31
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 13,
+          "h": 31
+        },
+        "sourceSize": {
+          "w": 13,
+          "h": 31
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 48,
+        "h": 367
+      },
+      "scale": 1
+    }
+  }
+}

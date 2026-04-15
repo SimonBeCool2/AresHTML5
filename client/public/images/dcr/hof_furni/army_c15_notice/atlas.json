@@ -1,0 +1,207 @@
+{
+  "frames": {
+    "army_c15_notice_64_b_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 102
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 102,
+        "w": 42,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 88
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_d_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 190,
+        "w": 22,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 61
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_d_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 251,
+        "w": 22,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 59
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_c_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 310,
+        "w": 23,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 54
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_c_4_0.png": {
+      "frame": {
+        "x": 22,
+        "y": 190,
+        "w": 27,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 49
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_64_sd_4_0.png": {
+      "frame": {
+        "x": 22,
+        "y": 239,
+        "w": 64,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 31
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_notice_icon_a.png": {
+      "frame": {
+        "x": 22,
+        "y": 270,
+        "w": 21,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 86,
+      "h": 364
+    },
+    "scale": 1
+  }
+}

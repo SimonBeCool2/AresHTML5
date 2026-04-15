@@ -1,0 +1,1304 @@
+{
+  "assets": {
+    "america_r17_beaver_64_sd_4_0": {
+      "name": "america_r17_beaver_64_sd_4_0",
+      "x": 22,
+      "y": 9,
+      "exists": true
+    },
+    "america_r17_beaver_64_a_4_0": {
+      "name": "america_r17_beaver_64_a_4_0",
+      "x": 27,
+      "y": 6,
+      "exists": true
+    },
+    "america_r17_beaver_64_b_4_0": {
+      "name": "america_r17_beaver_64_b_4_0",
+      "x": -13,
+      "y": 29,
+      "exists": true
+    },
+    "america_r17_beaver_64_b_4_1": {
+      "name": "america_r17_beaver_64_b_4_1",
+      "x": -12,
+      "y": 29,
+      "exists": true
+    },
+    "america_r17_beaver_64_b_4_2": {
+      "name": "america_r17_beaver_64_b_4_2",
+      "x": -15,
+      "y": 23,
+      "exists": true
+    },
+    "america_r17_beaver_64_b_4_3": {
+      "name": "america_r17_beaver_64_b_4_3",
+      "x": -14,
+      "y": 16,
+      "exists": true
+    },
+    "america_r17_beaver_64_c_4_0": {
+      "name": "america_r17_beaver_64_c_4_0",
+      "x": 25,
+      "y": 24,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_0": {
+      "name": "america_r17_beaver_64_d_4_0",
+      "x": 22,
+      "y": 21,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_1": {
+      "name": "america_r17_beaver_64_d_4_1",
+      "x": 22,
+      "y": 21,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_2": {
+      "name": "america_r17_beaver_64_d_4_2",
+      "x": 21,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_3": {
+      "name": "america_r17_beaver_64_d_4_3",
+      "x": 21,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_4": {
+      "name": "america_r17_beaver_64_d_4_4",
+      "x": 23,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_5": {
+      "name": "america_r17_beaver_64_d_4_5",
+      "x": 26,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_6": {
+      "name": "america_r17_beaver_64_d_4_6",
+      "x": 33,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_d_4_7": {
+      "name": "america_r17_beaver_64_d_4_7",
+      "x": 37,
+      "y": 20,
+      "exists": true
+    },
+    "america_r17_beaver_64_e_4_0": {
+      "name": "america_r17_beaver_64_e_4_0",
+      "x": 31,
+      "y": 13,
+      "exists": true
+    },
+    "america_r17_beaver_icon_a": {
+      "name": "america_r17_beaver_icon_a",
+      "x": 10,
+      "y": 8,
+      "exists": true
+    },
+    "america_r17_beaver_64_sd_2_0": {
+      "name": "america_r17_beaver_64_sd_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_sd_4_0",
+      "x": 22,
+      "y": 9,
+      "exists": false
+    },
+    "america_r17_beaver_64_a_2_0": {
+      "name": "america_r17_beaver_64_a_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_a_4_0",
+      "x": 27,
+      "y": 6,
+      "exists": false
+    },
+    "america_r17_beaver_64_b_2_0": {
+      "name": "america_r17_beaver_64_b_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_b_4_0",
+      "x": -13,
+      "y": 29,
+      "exists": false
+    },
+    "america_r17_beaver_64_b_2_1": {
+      "name": "america_r17_beaver_64_b_2_1",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_b_4_1",
+      "x": -12,
+      "y": 29,
+      "exists": false
+    },
+    "america_r17_beaver_64_b_2_2": {
+      "name": "america_r17_beaver_64_b_2_2",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_b_4_2",
+      "x": -15,
+      "y": 23,
+      "exists": false
+    },
+    "america_r17_beaver_64_b_2_3": {
+      "name": "america_r17_beaver_64_b_2_3",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_b_4_3",
+      "x": -14,
+      "y": 16,
+      "exists": false
+    },
+    "america_r17_beaver_64_c_2_0": {
+      "name": "america_r17_beaver_64_c_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_c_4_0",
+      "x": 25,
+      "y": 24,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_0": {
+      "name": "america_r17_beaver_64_d_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_0",
+      "x": 22,
+      "y": 21,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_1": {
+      "name": "america_r17_beaver_64_d_2_1",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_1",
+      "x": 22,
+      "y": 21,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_2": {
+      "name": "america_r17_beaver_64_d_2_2",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_2",
+      "x": 21,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_3": {
+      "name": "america_r17_beaver_64_d_2_3",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_3",
+      "x": 21,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_4": {
+      "name": "america_r17_beaver_64_d_2_4",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_4",
+      "x": 23,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_5": {
+      "name": "america_r17_beaver_64_d_2_5",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_5",
+      "x": 26,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_6": {
+      "name": "america_r17_beaver_64_d_2_6",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_6",
+      "x": 33,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_d_2_7": {
+      "name": "america_r17_beaver_64_d_2_7",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_d_4_7",
+      "x": 37,
+      "y": 20,
+      "exists": false
+    },
+    "america_r17_beaver_64_e_2_0": {
+      "name": "america_r17_beaver_64_e_2_0",
+      "flipH": 1,
+      "source": "america_r17_beaver_64_e_4_0",
+      "x": 31,
+      "y": 13,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {},
+      "animations": {
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            }
+          ]
+        }
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 5,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  1,
+                  2,
+                  3,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  4,
+                  5,
+                  6,
+                  7,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            },
+            {
+              "layerId": 3,
+              "frameSequence": []
+            },
+            {
+              "layerId": 4,
+              "frameSequence": []
+            }
+          ]
+        },
+        "3": {
+          "id": 3,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1
+        },
+        {
+          "layerId": 2
+        },
+        {
+          "layerId": 3
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "america_r17_beaver",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "america_r17_beaver_64_e_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 26
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 26
+        },
+        "sourceSize": {
+          "w": 64,
+          "h": 26
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_a_4_0.png": {
+        "frame": {
+          "x": 64,
+          "y": 0,
+          "w": 55,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 55,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 55,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_7.png": {
+        "frame": {
+          "x": 119,
+          "y": 0,
+          "w": 44,
+          "h": 36
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 36
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 36
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_c_4_0.png": {
+        "frame": {
+          "x": 64,
+          "y": 21,
+          "w": 43,
+          "h": 36
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 43,
+          "h": 36
+        },
+        "sourceSize": {
+          "w": 43,
+          "h": 36
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_b_4_1.png": {
+        "frame": {
+          "x": 107,
+          "y": 21,
+          "w": 12,
+          "h": 25
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 25
+        },
+        "sourceSize": {
+          "w": 12,
+          "h": 25
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_sd_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 26,
+          "w": 40,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_4.png": {
+        "frame": {
+          "x": 40,
+          "y": 26,
+          "w": 22,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_0.png": {
+        "frame": {
+          "x": 40,
+          "y": 45,
+          "w": 21,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_6.png": {
+        "frame": {
+          "x": 0,
+          "y": 46,
+          "w": 33,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 33,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 33,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_5.png": {
+        "frame": {
+          "x": 163,
+          "y": 0,
+          "w": 25,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_1.png": {
+        "frame": {
+          "x": 188,
+          "y": 0,
+          "w": 21,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_2.png": {
+        "frame": {
+          "x": 209,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 18
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_d_4_3.png": {
+        "frame": {
+          "x": 230,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 18
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_b_4_3.png": {
+        "frame": {
+          "x": 251,
+          "y": 0,
+          "w": 17,
+          "h": 14
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 17,
+          "h": 14
+        },
+        "sourceSize": {
+          "w": 17,
+          "h": 14
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_b_4_2.png": {
+        "frame": {
+          "x": 268,
+          "y": 0,
+          "w": 14,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_64_b_4_0.png": {
+        "frame": {
+          "x": 251,
+          "y": 14,
+          "w": 13,
+          "h": 25
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 13,
+          "h": 25
+        },
+        "sourceSize": {
+          "w": 13,
+          "h": 25
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_beaver_icon_a.png": {
+        "frame": {
+          "x": 209,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 18
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 18
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 282,
+        "h": 76
+      },
+      "scale": 1
+    }
+  }
+}

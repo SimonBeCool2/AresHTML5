@@ -1,0 +1,401 @@
+{
+  "assets": {
+    "ads_cmusic_icon_a": {
+      "name": "ads_cmusic_icon_a",
+      "x": 16,
+      "y": 16,
+      "exists": true
+    },
+    "ads_cmusic_64_a_2_0": {
+      "name": "ads_cmusic_64_a_2_0",
+      "x": 74,
+      "y": 70,
+      "exists": true
+    },
+    "ads_cmusic_64_b_2_0": {
+      "name": "ads_cmusic_64_b_2_0",
+      "x": 75,
+      "y": 64,
+      "exists": true
+    },
+    "ads_cmusic_64_a_4_0": {
+      "name": "ads_cmusic_64_a_4_0",
+      "x": 66,
+      "y": 70,
+      "exists": true
+    },
+    "ads_cmusic_64_b_4_0": {
+      "name": "ads_cmusic_64_b_4_0",
+      "x": 57,
+      "y": 64,
+      "exists": true
+    },
+    "ads_cmusic_32_a_2_0": {
+      "name": "ads_cmusic_32_a_2_0",
+      "x": 34,
+      "y": 36,
+      "exists": true
+    },
+    "ads_cmusic_32_b_2_0": {
+      "name": "ads_cmusic_32_b_2_0",
+      "x": 35,
+      "y": 32,
+      "exists": true
+    },
+    "ads_cmusic_32_a_4_0": {
+      "name": "ads_cmusic_32_a_4_0",
+      "x": 30,
+      "y": 36,
+      "exists": true
+    },
+    "ads_cmusic_32_b_4_0": {
+      "name": "ads_cmusic_32_b_4_0",
+      "x": 26,
+      "y": 32,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 3.5625,
+      "y": 0.2,
+      "z": 2.5313
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 2,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 2,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "ads_cmusic",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_cmusic_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 122,
+          "h": 135
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 122,
+          "h": 135
+        },
+        "sourceSize": {
+          "w": 122,
+          "h": 135
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 135,
+          "w": 122,
+          "h": 135
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 122,
+          "h": 135
+        },
+        "sourceSize": {
+          "w": 122,
+          "h": 135
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_64_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 270,
+          "w": 114,
+          "h": 135
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 135
+        },
+        "sourceSize": {
+          "w": 114,
+          "h": 135
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_64_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 405,
+          "w": 114,
+          "h": 135
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 135
+        },
+        "sourceSize": {
+          "w": 114,
+          "h": 135
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 540,
+          "w": 60,
+          "h": 68
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 68
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 68
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 608,
+          "w": 60,
+          "h": 68
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 68
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 68
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_32_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 676,
+          "w": 57,
+          "h": 67
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 67
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 67
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_32_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 743,
+          "w": 57,
+          "h": 67
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 67
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 67
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_cmusic_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 810,
+          "w": 28,
+          "h": 31
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 31
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 31
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 122,
+        "h": 841
+      },
+      "scale": 1
+    }
+  }
+}

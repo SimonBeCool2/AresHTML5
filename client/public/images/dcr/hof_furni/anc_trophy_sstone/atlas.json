@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "anc_trophy_sstone_64_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 127
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_32_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 127,
+        "w": 33,
+        "h": 63
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 63
+      },
+      "sourceSize": {
+        "w": 33,
+        "h": 63
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 190,
+        "w": 74,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 74,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 74,
+        "h": 55
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_64_sd_2_0.png": {
+      "frame": {
+        "x": 33,
+        "y": 127,
+        "w": 70,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 37
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_32_sd_2_0.png": {
+      "frame": {
+        "x": 33,
+        "y": 164,
+        "w": 35,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 18
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_icon_a.png": {
+      "frame": {
+        "x": 70,
+        "y": 0,
+        "w": 15,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 15,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_trophy_sstone_32_a_2_0.png": {
+      "frame": {
+        "x": 70,
+        "y": 32,
+        "w": 38,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 28
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 108,
+      "h": 245
+    },
+    "scale": 1
+  }
+}

@@ -1,0 +1,97 @@
+/* client/src/components/Game/UI/FurniInfoBox.css */
+.item_info {
+    width: 190px;
+    background-color: #3d3d3d;
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    padding: 10px;
+    border: 1px solid #19181c;
+    border-radius: 5px;
+    box-sizing: border-box;
+    color: #eeeeee;
+    font-size: 9px;
+    font-family: 'Volter', Arial, sans-serif;
+    z-index: 1000000;
+}
+
+.item_info.no_buttons {
+    bottom: 70px;
+}
+
+.item_info .title {
+    font: inherit;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+}
+
+.item_info hr {
+    border: none;
+    border-top: 1px solid #333333;
+    margin: 5px 0;
+}
+
+.item_info .image_container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+.item_info .image_container img {
+    max-width: 150px;
+    max-height: 300px;
+}
+
+.item_info p {
+    margin: 5px 0;
+    color: #9d9ca0;
+    word-break: break-word;
+}
+
+.item_info button.close {
+    position: absolute;
+    font: inherit;
+    top: 5px;
+    right: 5px;
+    color: #eeeeee;
+    min-width: 20px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.item_info button.close:hover {
+    background-color: #383739;
+}
+
+.item_info_button_container {
+    position: absolute;
+    bottom: 65px;
+    right: 25px;
+    display: flex;
+    gap: 5px;
+}
+
+.item_info_button_container button {
+    min-width: 35px;
+    height: 25px;
+    background-color: #3d3d3d;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    display: flex;
+    color: #ffffff;
+    font-family: 'Volter', Arial, sans-serif;
+    font-size: 9px;
+    padding: 0 9px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.item_info_button_container button:hover {
+    background-color: #5d5d5d;
+}

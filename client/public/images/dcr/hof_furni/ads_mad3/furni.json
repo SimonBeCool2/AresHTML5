@@ -1,0 +1,331 @@
+{
+  "assets": {
+    "ads_mad3_icon_a": {
+      "name": "ads_mad3_icon_a",
+      "x": 14,
+      "y": 14,
+      "exists": true
+    },
+    "ads_mad3_64_sd_2_0": {
+      "name": "ads_mad3_64_sd_2_0",
+      "x": 30,
+      "y": 6,
+      "exists": true
+    },
+    "ads_mad3_64_a_2_0": {
+      "name": "ads_mad3_64_a_2_0",
+      "x": 35,
+      "y": 167,
+      "exists": true
+    },
+    "ads_mad3_32_sd_2_0": {
+      "name": "ads_mad3_32_sd_2_0",
+      "x": 15,
+      "y": 3,
+      "exists": true
+    },
+    "ads_mad3_32_a_2_0": {
+      "name": "ads_mad3_32_a_2_0",
+      "x": 18,
+      "y": 83,
+      "exists": true
+    },
+    "ads_mad3_64_sd_4_0": {
+      "name": "ads_mad3_64_sd_4_0",
+      "x": 30,
+      "y": 6,
+      "exists": true
+    },
+    "ads_mad3_64_a_4_0": {
+      "name": "ads_mad3_64_a_4_0",
+      "x": 58,
+      "y": 167,
+      "exists": true
+    },
+    "ads_mad3_32_sd_4_0": {
+      "name": "ads_mad3_32_sd_4_0",
+      "x": 15,
+      "y": 3,
+      "exists": true
+    },
+    "ads_mad3_32_a_4_0": {
+      "name": "ads_mad3_32_a_4_0",
+      "x": 29,
+      "y": 83,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_mad3",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_mad3_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 94,
+          "h": 174
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 94,
+          "h": 174
+        },
+        "sourceSize": {
+          "w": 94,
+          "h": 174
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 174,
+          "w": 94,
+          "h": 174
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 94,
+          "h": 174
+        },
+        "sourceSize": {
+          "w": 94,
+          "h": 174
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 348,
+          "w": 48,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 48,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 436,
+          "w": 48,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 48,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 524,
+          "w": 30,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_64_sd_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 554,
+          "w": 61,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 61,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 61,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_32_sd_2_0.png": {
+        "frame": {
+          "x": 30,
+          "y": 524,
+          "w": 31,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 31,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 31,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_32_sd_4_0.png": {
+        "frame": {
+          "x": 30,
+          "y": 524,
+          "w": 31,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 31,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 31,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_mad3_64_sd_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 554,
+          "w": 61,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 61,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 61,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 94,
+        "h": 573
+      },
+      "scale": 1
+    }
+  }
+}

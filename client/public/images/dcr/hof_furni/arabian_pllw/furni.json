@@ -1,0 +1,303 @@
+{
+  "assets": {
+    "arabian_pllw_64_a_0_0": {
+      "name": "arabian_pllw_64_a_0_0",
+      "x": 40,
+      "y": 25,
+      "exists": true
+    },
+    "arabian_pllw_64_a_2_0": {
+      "name": "arabian_pllw_64_a_2_0",
+      "source": "arabian_pllw_64_a_0_0",
+      "x": 40,
+      "y": 25,
+      "exists": false
+    },
+    "arabian_pllw_64_a_4_0": {
+      "name": "arabian_pllw_64_a_4_0",
+      "source": "arabian_pllw_64_a_0_0",
+      "x": 40,
+      "y": 25,
+      "exists": false
+    },
+    "arabian_pllw_64_a_6_0": {
+      "name": "arabian_pllw_64_a_6_0",
+      "source": "arabian_pllw_64_a_0_0",
+      "x": 40,
+      "y": 25,
+      "exists": false
+    },
+    "arabian_pllw_64_sd_0_0": {
+      "name": "arabian_pllw_64_sd_0_0",
+      "x": 35,
+      "y": 4,
+      "exists": true
+    },
+    "arabian_pllw_64_sd_2_0": {
+      "name": "arabian_pllw_64_sd_2_0",
+      "source": "arabian_pllw_64_sd_0_0",
+      "x": 35,
+      "y": 4,
+      "exists": false
+    },
+    "arabian_pllw_64_sd_4_0": {
+      "name": "arabian_pllw_64_sd_4_0",
+      "source": "arabian_pllw_64_sd_0_0",
+      "x": 35,
+      "y": 4,
+      "exists": false
+    },
+    "arabian_pllw_64_sd_6_0": {
+      "name": "arabian_pllw_64_sd_6_0",
+      "source": "arabian_pllw_64_sd_0_0",
+      "x": 35,
+      "y": 4,
+      "exists": false
+    },
+    "arabian_pllw_icon_a": {
+      "name": "arabian_pllw_icon_a",
+      "x": 14,
+      "y": 9,
+      "exists": true
+    },
+    "arabian_pllw_32_a_0_0": {
+      "name": "arabian_pllw_32_a_0_0",
+      "x": 23,
+      "y": 11,
+      "exists": true
+    },
+    "arabian_pllw_32_a_2_0": {
+      "name": "arabian_pllw_32_a_2_0",
+      "source": "arabian_pllw_32_a_0_0",
+      "x": 23,
+      "y": 11,
+      "exists": false
+    },
+    "arabian_pllw_32_a_4_0": {
+      "name": "arabian_pllw_32_a_4_0",
+      "source": "arabian_pllw_32_a_0_0",
+      "x": 23,
+      "y": 11,
+      "exists": false
+    },
+    "arabian_pllw_32_a_6_0": {
+      "name": "arabian_pllw_32_a_6_0",
+      "source": "arabian_pllw_32_a_0_0",
+      "x": 23,
+      "y": 11,
+      "exists": false
+    },
+    "arabian_pllw_32_sd_0_0": {
+      "name": "arabian_pllw_32_sd_0_0",
+      "x": 20,
+      "y": -2,
+      "exists": true
+    },
+    "arabian_pllw_32_sd_2_0": {
+      "name": "arabian_pllw_32_sd_2_0",
+      "source": "arabian_pllw_32_sd_0_0",
+      "x": 20,
+      "y": -2,
+      "exists": false
+    },
+    "arabian_pllw_32_sd_4_0": {
+      "name": "arabian_pllw_32_sd_4_0",
+      "source": "arabian_pllw_32_sd_0_0",
+      "x": 20,
+      "y": -2,
+      "exists": false
+    },
+    "arabian_pllw_32_sd_6_0": {
+      "name": "arabian_pllw_32_sd_6_0",
+      "source": "arabian_pllw_32_sd_0_0",
+      "x": 20,
+      "y": -2,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "arabian_pllw",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "arabian_pllw_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 82,
+          "h": 44
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 82,
+          "h": 44
+        },
+        "sourceSize": {
+          "w": 82,
+          "h": 44
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_pllw_64_sd_0_0.png": {
+        "frame": {
+          "x": 82,
+          "y": 0,
+          "w": 72,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 72,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_pllw_32_a_0_0.png": {
+        "frame": {
+          "x": 154,
+          "y": 0,
+          "w": 42,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 42,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 42,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_pllw_32_sd_0_0.png": {
+        "frame": {
+          "x": 82,
+          "y": 22,
+          "w": 36,
+          "h": 8
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 8
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 8
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "arabian_pllw_icon_a.png": {
+        "frame": {
+          "x": 118,
+          "y": 22,
+          "w": 28,
+          "h": 18
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 18
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 18
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 196,
+        "h": 44
+      },
+      "scale": 1
+    }
+  }
+}

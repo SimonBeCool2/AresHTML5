@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "ads_target_wall_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 280
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 280
+      },
+      "sourceSize": {
+        "w": 147,
+        "h": 280
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_target_wall_32_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 280,
+        "w": 73,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 73,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 73,
+        "h": 140
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_target_wall_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 420,
+        "w": 19,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 19,
+        "h": 30
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 147,
+      "h": 450
+    },
+    "scale": 1
+  }
+}

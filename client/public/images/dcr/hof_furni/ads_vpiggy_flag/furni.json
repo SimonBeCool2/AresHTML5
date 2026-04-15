@@ -1,0 +1,819 @@
+{
+  "assets": {
+    "ads_vpiggy_flag_32_sd_0_0": {
+      "name": "ads_vpiggy_flag_32_sd_0_0",
+      "x": 4,
+      "y": 2,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_0": {
+      "name": "ads_vpiggy_flag_32_a_0_0",
+      "x": 4,
+      "y": 70,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_1": {
+      "name": "ads_vpiggy_flag_32_a_0_1",
+      "x": 4,
+      "y": 69,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_2": {
+      "name": "ads_vpiggy_flag_32_a_0_2",
+      "x": 4,
+      "y": 68,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_3": {
+      "name": "ads_vpiggy_flag_32_a_0_3",
+      "x": 4,
+      "y": 68,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_4": {
+      "name": "ads_vpiggy_flag_32_a_0_4",
+      "x": 4,
+      "y": 68,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_5": {
+      "name": "ads_vpiggy_flag_32_a_0_5",
+      "x": 4,
+      "y": 68,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_6": {
+      "name": "ads_vpiggy_flag_32_a_0_6",
+      "x": 4,
+      "y": 69,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_a_0_7": {
+      "name": "ads_vpiggy_flag_32_a_0_7",
+      "x": 4,
+      "y": 69,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_sd_0_0": {
+      "name": "ads_vpiggy_flag_64_sd_0_0",
+      "x": 7,
+      "y": 4,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_0": {
+      "name": "ads_vpiggy_flag_64_a_0_0",
+      "x": 7,
+      "y": 140,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_1": {
+      "name": "ads_vpiggy_flag_64_a_0_1",
+      "x": 7,
+      "y": 139,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_2": {
+      "name": "ads_vpiggy_flag_64_a_0_2",
+      "x": 7,
+      "y": 138,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_3": {
+      "name": "ads_vpiggy_flag_64_a_0_3",
+      "x": 7,
+      "y": 137,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_4": {
+      "name": "ads_vpiggy_flag_64_a_0_4",
+      "x": 7,
+      "y": 136,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_5": {
+      "name": "ads_vpiggy_flag_64_a_0_5",
+      "x": 7,
+      "y": 136,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_6": {
+      "name": "ads_vpiggy_flag_64_a_0_6",
+      "x": 7,
+      "y": 137,
+      "exists": true
+    },
+    "ads_vpiggy_flag_64_a_0_7": {
+      "name": "ads_vpiggy_flag_64_a_0_7",
+      "x": 7,
+      "y": 138,
+      "exists": true
+    },
+    "ads_vpiggy_flag_icon_a": {
+      "name": "ads_vpiggy_flag_icon_a",
+      "x": 8,
+      "y": 14,
+      "exists": true
+    },
+    "ads_vpiggy_flag_32_sd_2_0": {
+      "name": "ads_vpiggy_flag_32_sd_2_0",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_sd_0_0",
+      "x": 4,
+      "y": 2,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_0": {
+      "name": "ads_vpiggy_flag_32_a_2_0",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_0",
+      "x": 4,
+      "y": 70,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_1": {
+      "name": "ads_vpiggy_flag_32_a_2_1",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_1",
+      "x": 4,
+      "y": 69,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_2": {
+      "name": "ads_vpiggy_flag_32_a_2_2",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_2",
+      "x": 4,
+      "y": 68,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_3": {
+      "name": "ads_vpiggy_flag_32_a_2_3",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_3",
+      "x": 4,
+      "y": 68,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_4": {
+      "name": "ads_vpiggy_flag_32_a_2_4",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_4",
+      "x": 4,
+      "y": 68,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_5": {
+      "name": "ads_vpiggy_flag_32_a_2_5",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_5",
+      "x": 4,
+      "y": 68,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_6": {
+      "name": "ads_vpiggy_flag_32_a_2_6",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_6",
+      "x": 4,
+      "y": 69,
+      "exists": false
+    },
+    "ads_vpiggy_flag_32_a_2_7": {
+      "name": "ads_vpiggy_flag_32_a_2_7",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_32_a_0_7",
+      "x": 4,
+      "y": 69,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_sd_2_0": {
+      "name": "ads_vpiggy_flag_64_sd_2_0",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_sd_0_0",
+      "x": 7,
+      "y": 4,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_0": {
+      "name": "ads_vpiggy_flag_64_a_2_0",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_0",
+      "x": 7,
+      "y": 140,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_1": {
+      "name": "ads_vpiggy_flag_64_a_2_1",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_1",
+      "x": 7,
+      "y": 139,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_2": {
+      "name": "ads_vpiggy_flag_64_a_2_2",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_2",
+      "x": 7,
+      "y": 138,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_3": {
+      "name": "ads_vpiggy_flag_64_a_2_3",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_3",
+      "x": 7,
+      "y": 137,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_4": {
+      "name": "ads_vpiggy_flag_64_a_2_4",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_4",
+      "x": 7,
+      "y": 136,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_5": {
+      "name": "ads_vpiggy_flag_64_a_2_5",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_5",
+      "x": 7,
+      "y": 136,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_6": {
+      "name": "ads_vpiggy_flag_64_a_2_6",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_6",
+      "x": 7,
+      "y": 137,
+      "exists": false
+    },
+    "ads_vpiggy_flag_64_a_2_7": {
+      "name": "ads_vpiggy_flag_64_a_2_7",
+      "flipH": 1,
+      "source": "ads_vpiggy_flag_64_a_0_7",
+      "x": 7,
+      "y": 138,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      0,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_vpiggy_flag",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_vpiggy_flag_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 144
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 144
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 144
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 144,
+          "w": 69,
+          "h": 143
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 143
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 143
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 287,
+          "w": 69,
+          "h": 142
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 142
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 142
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_7.png": {
+        "frame": {
+          "x": 0,
+          "y": 429,
+          "w": 69,
+          "h": 142
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 142
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 142
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_3.png": {
+        "frame": {
+          "x": 0,
+          "y": 571,
+          "w": 69,
+          "h": 141
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 141
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 141
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_6.png": {
+        "frame": {
+          "x": 0,
+          "y": 712,
+          "w": 69,
+          "h": 141
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 141
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 141
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 853,
+          "w": 69,
+          "h": 140
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 140
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 140
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_a_0_5.png": {
+        "frame": {
+          "x": 0,
+          "y": 993,
+          "w": 69,
+          "h": 140
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 140
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 140
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1133,
+          "w": 35,
+          "h": 73
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 73
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 73
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1206,
+          "w": 35,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_6.png": {
+        "frame": {
+          "x": 0,
+          "y": 1278,
+          "w": 35,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_7.png": {
+        "frame": {
+          "x": 0,
+          "y": 1350,
+          "w": 35,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 1422,
+          "w": 35,
+          "h": 71
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 71
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 71
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_3.png": {
+        "frame": {
+          "x": 0,
+          "y": 1493,
+          "w": 35,
+          "h": 71
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 71
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 71
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 1564,
+          "w": 35,
+          "h": 71
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 71
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 71
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_a_0_5.png": {
+        "frame": {
+          "x": 0,
+          "y": 1635,
+          "w": 35,
+          "h": 71
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 71
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 71
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 1706,
+          "w": 20,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 20,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 20,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_64_sd_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1736,
+          "w": 15,
+          "h": 8
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 15,
+          "h": 8
+        },
+        "sourceSize": {
+          "w": 15,
+          "h": 8
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_vpiggy_flag_32_sd_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1744,
+          "w": 8,
+          "h": 5
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 8,
+          "h": 5
+        },
+        "sourceSize": {
+          "w": 8,
+          "h": 5
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 69,
+        "h": 1749
+      },
+      "scale": 1
+    }
+  }
+}

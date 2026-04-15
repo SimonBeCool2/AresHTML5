@@ -1,0 +1,1289 @@
+{
+  "assets": {
+    "america_r17_armadillo_64_sd_4_0": {
+      "name": "america_r17_armadillo_64_sd_4_0",
+      "x": 18,
+      "y": 8,
+      "exists": true
+    },
+    "america_r17_armadillo_64_a_4_0": {
+      "name": "america_r17_armadillo_64_a_4_0",
+      "x": 34,
+      "y": 41,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_0": {
+      "name": "america_r17_armadillo_64_b_4_0",
+      "x": 26,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_1": {
+      "name": "america_r17_armadillo_64_b_4_1",
+      "x": 26,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_2": {
+      "name": "america_r17_armadillo_64_b_4_2",
+      "x": 26,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_3": {
+      "name": "america_r17_armadillo_64_b_4_3",
+      "x": 28,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_4": {
+      "name": "america_r17_armadillo_64_b_4_4",
+      "x": 29,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_5": {
+      "name": "america_r17_armadillo_64_b_4_5",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_6": {
+      "name": "america_r17_armadillo_64_b_4_6",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_7": {
+      "name": "america_r17_armadillo_64_b_4_7",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_8": {
+      "name": "america_r17_armadillo_64_b_4_8",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_9": {
+      "name": "america_r17_armadillo_64_b_4_9",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_10": {
+      "name": "america_r17_armadillo_64_b_4_10",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_11": {
+      "name": "america_r17_armadillo_64_b_4_11",
+      "x": 25,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_12": {
+      "name": "america_r17_armadillo_64_b_4_12",
+      "x": 26,
+      "y": 28,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_13": {
+      "name": "america_r17_armadillo_64_b_4_13",
+      "x": 26,
+      "y": 27,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_14": {
+      "name": "america_r17_armadillo_64_b_4_14",
+      "x": 26,
+      "y": 25,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_15": {
+      "name": "america_r17_armadillo_64_b_4_15",
+      "x": 24,
+      "y": 23,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_16": {
+      "name": "america_r17_armadillo_64_b_4_16",
+      "x": 18,
+      "y": 24,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_17": {
+      "name": "america_r17_armadillo_64_b_4_17",
+      "x": 17,
+      "y": 21,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_18": {
+      "name": "america_r17_armadillo_64_b_4_18",
+      "x": 16,
+      "y": 21,
+      "exists": true
+    },
+    "america_r17_armadillo_64_b_4_19": {
+      "name": "america_r17_armadillo_64_b_4_19",
+      "x": 18,
+      "y": 21,
+      "exists": true
+    },
+    "america_r17_armadillo_64_c_4_0": {
+      "name": "america_r17_armadillo_64_c_4_0",
+      "x": 10,
+      "y": 17,
+      "exists": true
+    },
+    "america_r17_armadillo_icon_a": {
+      "name": "america_r17_armadillo_icon_a",
+      "x": 14,
+      "y": 9,
+      "exists": true
+    },
+    "america_r17_armadillo_64_sd_2_0": {
+      "name": "america_r17_armadillo_64_sd_2_0",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_sd_4_0",
+      "x": 18,
+      "y": 8,
+      "exists": false
+    },
+    "america_r17_armadillo_64_a_2_0": {
+      "name": "america_r17_armadillo_64_a_2_0",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_a_4_0",
+      "x": 34,
+      "y": 41,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_0": {
+      "name": "america_r17_armadillo_64_b_2_0",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_0",
+      "x": 26,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_1": {
+      "name": "america_r17_armadillo_64_b_2_1",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_1",
+      "x": 26,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_2": {
+      "name": "america_r17_armadillo_64_b_2_2",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_2",
+      "x": 26,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_3": {
+      "name": "america_r17_armadillo_64_b_2_3",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_3",
+      "x": 28,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_4": {
+      "name": "america_r17_armadillo_64_b_2_4",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_4",
+      "x": 29,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_5": {
+      "name": "america_r17_armadillo_64_b_2_5",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_5",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_6": {
+      "name": "america_r17_armadillo_64_b_2_6",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_6",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_7": {
+      "name": "america_r17_armadillo_64_b_2_7",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_7",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_8": {
+      "name": "america_r17_armadillo_64_b_2_8",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_8",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_9": {
+      "name": "america_r17_armadillo_64_b_2_9",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_9",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_10": {
+      "name": "america_r17_armadillo_64_b_2_10",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_10",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_11": {
+      "name": "america_r17_armadillo_64_b_2_11",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_11",
+      "x": 25,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_12": {
+      "name": "america_r17_armadillo_64_b_2_12",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_12",
+      "x": 26,
+      "y": 28,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_13": {
+      "name": "america_r17_armadillo_64_b_2_13",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_13",
+      "x": 26,
+      "y": 27,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_14": {
+      "name": "america_r17_armadillo_64_b_2_14",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_14",
+      "x": 26,
+      "y": 25,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_15": {
+      "name": "america_r17_armadillo_64_b_2_15",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_15",
+      "x": 24,
+      "y": 23,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_16": {
+      "name": "america_r17_armadillo_64_b_2_16",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_16",
+      "x": 18,
+      "y": 24,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_17": {
+      "name": "america_r17_armadillo_64_b_2_17",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_17",
+      "x": 17,
+      "y": 21,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_18": {
+      "name": "america_r17_armadillo_64_b_2_18",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_18",
+      "x": 16,
+      "y": 21,
+      "exists": false
+    },
+    "america_r17_armadillo_64_b_2_19": {
+      "name": "america_r17_armadillo_64_b_2_19",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_b_4_19",
+      "x": 18,
+      "y": 21,
+      "exists": false
+    },
+    "america_r17_armadillo_64_c_2_0": {
+      "name": "america_r17_armadillo_64_c_2_0",
+      "flipH": 1,
+      "source": "america_r17_armadillo_64_c_4_0",
+      "x": 10,
+      "y": 17,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  12,
+                  13,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  12,
+                  13,
+                  2,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  0,
+                  3,
+                  3,
+                  3,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  3,
+                  3,
+                  3,
+                  0,
+                  2,
+                  0,
+                  2,
+                  0,
+                  12,
+                  13,
+                  1,
+                  0,
+                  0,
+                  0,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  10,
+                  9,
+                  10,
+                  11,
+                  10,
+                  9,
+                  8,
+                  7,
+                  6,
+                  5,
+                  0,
+                  0,
+                  1,
+                  0,
+                  12,
+                  13,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  14,
+                  15,
+                  16,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  18,
+                  17,
+                  19,
+                  17,
+                  18,
+                  17,
+                  19,
+                  17,
+                  16,
+                  15,
+                  14
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  12,
+                  13,
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  12,
+                  13,
+                  2,
+                  0,
+                  0,
+                  2,
+                  0,
+                  0,
+                  0,
+                  3,
+                  3,
+                  3,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  3,
+                  3,
+                  3,
+                  0,
+                  2,
+                  0,
+                  2,
+                  0,
+                  12,
+                  13,
+                  1,
+                  0,
+                  0,
+                  0,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  10,
+                  9,
+                  10,
+                  11,
+                  10,
+                  9,
+                  8,
+                  7,
+                  6,
+                  5,
+                  0,
+                  0,
+                  1,
+                  0,
+                  12,
+                  13,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  14,
+                  15,
+                  16,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  17,
+                  18,
+                  17,
+                  19,
+                  17,
+                  18,
+                  17,
+                  19,
+                  17,
+                  16,
+                  15,
+                  14
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            }
+          ]
+        },
+        "3": {
+          "id": 3,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "america_r17_armadillo",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "america_r17_armadillo_64_b_4_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 60,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 60,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_3.png": {
+        "frame": {
+          "x": 60,
+          "y": 0,
+          "w": 59,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 59,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 59,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_0.png": {
+        "frame": {
+          "x": 119,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_1.png": {
+        "frame": {
+          "x": 176,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_2.png": {
+        "frame": {
+          "x": 233,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_a_4_0.png": {
+        "frame": {
+          "x": 290,
+          "y": 0,
+          "w": 56,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_10.png": {
+        "frame": {
+          "x": 0,
+          "y": 38,
+          "w": 56,
+          "h": 40
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 40
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 40
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_11.png": {
+        "frame": {
+          "x": 56,
+          "y": 38,
+          "w": 56,
+          "h": 40
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 40
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 40
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_9.png": {
+        "frame": {
+          "x": 112,
+          "y": 38,
+          "w": 56,
+          "h": 40
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 40
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 40
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_8.png": {
+        "frame": {
+          "x": 168,
+          "y": 38,
+          "w": 56,
+          "h": 39
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 39
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 39
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_5.png": {
+        "frame": {
+          "x": 224,
+          "y": 38,
+          "w": 56,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_6.png": {
+        "frame": {
+          "x": 346,
+          "y": 0,
+          "w": 56,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_7.png": {
+        "frame": {
+          "x": 402,
+          "y": 0,
+          "w": 56,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 56,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 56,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_13.png": {
+        "frame": {
+          "x": 458,
+          "y": 0,
+          "w": 53,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 53,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 53,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_12.png": {
+        "frame": {
+          "x": 511,
+          "y": 0,
+          "w": 51,
+          "h": 39
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 51,
+          "h": 39
+        },
+        "sourceSize": {
+          "w": 51,
+          "h": 39
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_14.png": {
+        "frame": {
+          "x": 346,
+          "y": 38,
+          "w": 51,
+          "h": 36
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 51,
+          "h": 36
+        },
+        "sourceSize": {
+          "w": 51,
+          "h": 36
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_15.png": {
+        "frame": {
+          "x": 280,
+          "y": 51,
+          "w": 46,
+          "h": 34
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 46,
+          "h": 34
+        },
+        "sourceSize": {
+          "w": 46,
+          "h": 34
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_c_4_0.png": {
+        "frame": {
+          "x": 224,
+          "y": 76,
+          "w": 44,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_16.png": {
+        "frame": {
+          "x": 168,
+          "y": 77,
+          "w": 37,
+          "h": 34
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 37,
+          "h": 34
+        },
+        "sourceSize": {
+          "w": 37,
+          "h": 34
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_17.png": {
+        "frame": {
+          "x": 397,
+          "y": 38,
+          "w": 34,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_sd_4_0.png": {
+        "frame": {
+          "x": 431,
+          "y": 38,
+          "w": 34,
+          "h": 17
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 17
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 17
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_icon_a.png": {
+        "frame": {
+          "x": 465,
+          "y": 38,
+          "w": 30,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_18.png": {
+        "frame": {
+          "x": 397,
+          "y": 38,
+          "w": 34,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "america_r17_armadillo_64_b_4_19.png": {
+        "frame": {
+          "x": 397,
+          "y": 38,
+          "w": 34,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 562,
+        "h": 111
+      },
+      "scale": 1
+    }
+  }
+}

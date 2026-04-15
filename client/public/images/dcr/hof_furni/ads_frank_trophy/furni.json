@@ -1,0 +1,211 @@
+{
+  "assets": {
+    "ads_frank_trophy_64_a_4_0": {
+      "name": "ads_frank_trophy_64_a_4_0",
+      "x": 21,
+      "y": 187,
+      "exists": true
+    },
+    "ads_frank_trophy_64_a_2_0": {
+      "name": "ads_frank_trophy_64_a_2_0",
+      "x": 21,
+      "y": 187,
+      "exists": true
+    },
+    "ads_frank_trophy_icon_a": {
+      "name": "ads_frank_trophy_icon_a",
+      "x": 10,
+      "y": 22,
+      "exists": true
+    },
+    "ads_frank_trophy_32_a_4_0": {
+      "name": "ads_frank_trophy_32_a_4_0",
+      "x": 10,
+      "y": 94,
+      "exists": true
+    },
+    "ads_frank_trophy_32_a_2_0": {
+      "name": "ads_frank_trophy_32_a_2_0",
+      "x": 10,
+      "y": 94,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_frank_trophy",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_frank_trophy_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 201
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 201
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 201
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_frank_trophy_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 201,
+          "w": 44,
+          "h": 201
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 201
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 201
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_frank_trophy_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 402,
+          "w": 22,
+          "h": 100
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 100
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 100
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_frank_trophy_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 502,
+          "w": 22,
+          "h": 100
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 100
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 100
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_frank_trophy_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 602,
+          "w": 20,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 20,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 20,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 44,
+        "h": 631
+      },
+      "scale": 1
+    }
+  }
+}

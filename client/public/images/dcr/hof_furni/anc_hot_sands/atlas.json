@@ -1,0 +1,423 @@
+{
+  "frames": {
+    "anc_hot_sands_64_a_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_a_2_0.png": {
+      "frame": {
+        "x": 129,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_b_0_0.png": {
+      "frame": {
+        "x": 258,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 68
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_b_2_0.png": {
+      "frame": {
+        "x": 385,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 68
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_b_4_0.png": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 68
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_b_6_0.png": {
+      "frame": {
+        "x": 639,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 68
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_a_0_0.png": {
+      "frame": {
+        "x": 766,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 65,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_a_2_0.png": {
+      "frame": {
+        "x": 831,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 65,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_b_0_0.png": {
+      "frame": {
+        "x": 896,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 34
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_b_2_0.png": {
+      "frame": {
+        "x": 959,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 34
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_b_4_0.png": {
+      "frame": {
+        "x": 1022,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 34
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_b_6_0.png": {
+      "frame": {
+        "x": 1085,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 63,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 34
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_icon_a.png": {
+      "frame": {
+        "x": 1148,
+        "y": 0,
+        "w": 29,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 29,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 29,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_a_4_0.png": {
+      "frame": {
+        "x": 766,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 65,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_32_a_6_0.png": {
+      "frame": {
+        "x": 831,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 65,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 65,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_hot_sands_64_a_6_0.png": {
+      "frame": {
+        "x": 129,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 70
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1177,
+      "h": 70
+    },
+    "scale": 1
+  }
+}

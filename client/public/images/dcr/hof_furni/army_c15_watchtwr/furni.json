@@ -1,0 +1,770 @@
+{
+  "assets": {
+    "army_c15_watchtwr_64_sd_0_0": {
+      "name": "army_c15_watchtwr_64_sd_0_0",
+      "x": 33,
+      "y": 16,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_a_0_0": {
+      "name": "army_c15_watchtwr_64_a_0_0",
+      "x": 31,
+      "y": 138,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_b_0_0": {
+      "name": "army_c15_watchtwr_64_b_0_0",
+      "x": 39,
+      "y": 180,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_0_0": {
+      "name": "army_c15_watchtwr_64_c_0_0",
+      "x": 25,
+      "y": 93,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_0_1": {
+      "name": "army_c15_watchtwr_64_c_0_1",
+      "x": 27,
+      "y": 98,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_sd_4_0": {
+      "name": "army_c15_watchtwr_64_sd_4_0",
+      "x": 33,
+      "y": 16,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_a_4_0": {
+      "name": "army_c15_watchtwr_64_a_4_0",
+      "x": 31,
+      "y": 138,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_b_4_0": {
+      "name": "army_c15_watchtwr_64_b_4_0",
+      "x": 39,
+      "y": 180,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_4_0": {
+      "name": "army_c15_watchtwr_64_c_4_0",
+      "x": 25,
+      "y": 93,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_4_1": {
+      "name": "army_c15_watchtwr_64_c_4_1",
+      "x": 27,
+      "y": 98,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_sd_2_0": {
+      "name": "army_c15_watchtwr_64_sd_2_0",
+      "x": 33,
+      "y": 16,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_a_2_0": {
+      "name": "army_c15_watchtwr_64_a_2_0",
+      "x": 31,
+      "y": 138,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_b_2_0": {
+      "name": "army_c15_watchtwr_64_b_2_0",
+      "x": 39,
+      "y": 180,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_2_0": {
+      "name": "army_c15_watchtwr_64_c_2_0",
+      "x": -24,
+      "y": 93,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_2_1": {
+      "name": "army_c15_watchtwr_64_c_2_1",
+      "x": -4,
+      "y": 98,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_sd_6_0": {
+      "name": "army_c15_watchtwr_64_sd_6_0",
+      "x": 33,
+      "y": 16,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_a_6_0": {
+      "name": "army_c15_watchtwr_64_a_6_0",
+      "x": 31,
+      "y": 138,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_b_6_0": {
+      "name": "army_c15_watchtwr_64_b_6_0",
+      "x": 39,
+      "y": 180,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_6_0": {
+      "name": "army_c15_watchtwr_64_c_6_0",
+      "x": -24,
+      "y": 93,
+      "exists": true
+    },
+    "army_c15_watchtwr_64_c_6_1": {
+      "name": "army_c15_watchtwr_64_c_6_1",
+      "x": -4,
+      "y": 98,
+      "exists": true
+    },
+    "army_c15_watchtwr_icon_a": {
+      "name": "army_c15_watchtwr_icon_a",
+      "x": 8,
+      "y": 14,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 3.2
+    },
+    "directions": [
+      0,
+      180,
+      90,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1,
+          "z": 500
+        },
+        {
+          "layerId": 2,
+          "z": 500
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "army_c15_watchtwr",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_watchtwr_64_b_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 200
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 200
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 200
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 200,
+          "w": 78,
+          "h": 200
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 200
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 200
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 400,
+          "w": 78,
+          "h": 200
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 200
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 200
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_b_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 600,
+          "w": 78,
+          "h": 200
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 200
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 200
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 800,
+          "w": 62,
+          "h": 134
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 62,
+          "h": 134
+        },
+        "sourceSize": {
+          "w": 62,
+          "h": 134
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_a_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 934,
+          "w": 62,
+          "h": 134
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 62,
+          "h": 134
+        },
+        "sourceSize": {
+          "w": 62,
+          "h": 134
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1068,
+          "w": 62,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 62,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 62,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1106,
+          "w": 62,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 62,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 62,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_sd_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1144,
+          "w": 66,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_icon_a.png": {
+        "frame": {
+          "x": 62,
+          "y": 800,
+          "w": 17,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 17,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 17,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_0_1.png": {
+        "frame": {
+          "x": 62,
+          "y": 830,
+          "w": 23,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_2_1.png": {
+        "frame": {
+          "x": 62,
+          "y": 850,
+          "w": 23,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_0_0.png": {
+        "frame": {
+          "x": 62,
+          "y": 870,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_2_0.png": {
+        "frame": {
+          "x": 62,
+          "y": 871,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_4_0.png": {
+        "frame": {
+          "x": 62,
+          "y": 870,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_4_1.png": {
+        "frame": {
+          "x": 62,
+          "y": 830,
+          "w": 23,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_6_0.png": {
+        "frame": {
+          "x": 62,
+          "y": 871,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_c_6_1.png": {
+        "frame": {
+          "x": 62,
+          "y": 850,
+          "w": 23,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_sd_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1144,
+          "w": 66,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_sd_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1144,
+          "w": 66,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_watchtwr_64_sd_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1144,
+          "w": 66,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 85,
+        "h": 1177
+      },
+      "scale": 1
+    }
+  }
+}

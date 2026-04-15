@@ -1,0 +1,284 @@
+{
+  "assets": {
+    "art_c20_clotheshanger_64_sd_0_0": {
+      "name": "art_c20_clotheshanger_64_sd_0_0",
+      "x": 33,
+      "y": 16,
+      "exists": true
+    },
+    "art_c20_clotheshanger_64_a_0_0": {
+      "name": "art_c20_clotheshanger_64_a_0_0",
+      "x": 30,
+      "y": 97,
+      "exists": true
+    },
+    "art_c20_clotheshanger_64_a_0_1": {
+      "name": "art_c20_clotheshanger_64_a_0_1",
+      "x": 34,
+      "y": 97,
+      "exists": true
+    },
+    "art_c20_clotheshanger_64_a_0_2": {
+      "name": "art_c20_clotheshanger_64_a_0_2",
+      "x": 34,
+      "y": 97,
+      "exists": true
+    },
+    "art_c20_clotheshanger_icon_a": {
+      "name": "art_c20_clotheshanger_icon_a",
+      "x": 9,
+      "y": 14,
+      "exists": true
+    },
+    "art_c20_clotheshanger_64_sd_2_0": {
+      "name": "art_c20_clotheshanger_64_sd_2_0",
+      "flipH": 1,
+      "source": "art_c20_clotheshanger_64_sd_0_0",
+      "x": 33,
+      "y": 16,
+      "exists": false
+    },
+    "art_c20_clotheshanger_64_a_2_0": {
+      "name": "art_c20_clotheshanger_64_a_2_0",
+      "flipH": 1,
+      "source": "art_c20_clotheshanger_64_a_0_0",
+      "x": 30,
+      "y": 97,
+      "exists": false
+    },
+    "art_c20_clotheshanger_64_a_2_1": {
+      "name": "art_c20_clotheshanger_64_a_2_1",
+      "flipH": 1,
+      "source": "art_c20_clotheshanger_64_a_0_1",
+      "x": 34,
+      "y": 97,
+      "exists": false
+    },
+    "art_c20_clotheshanger_64_a_2_2": {
+      "name": "art_c20_clotheshanger_64_a_2_2",
+      "flipH": 1,
+      "source": "art_c20_clotheshanger_64_a_0_2",
+      "x": 34,
+      "y": 97,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    "directions": [
+      0,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "art_c20_clotheshanger",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "art_c20_clotheshanger_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 79
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 79
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 79
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clotheshanger_64_a_0_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 79,
+          "w": 47,
+          "h": 65
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 47,
+          "h": 65
+        },
+        "sourceSize": {
+          "w": 47,
+          "h": 65
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clotheshanger_64_a_0_1.png": {
+        "frame": {
+          "x": 44,
+          "y": 0,
+          "w": 47,
+          "h": 61
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 47,
+          "h": 61
+        },
+        "sourceSize": {
+          "w": 47,
+          "h": 61
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clotheshanger_64_sd_0_0.png": {
+        "frame": {
+          "x": 44,
+          "y": 61,
+          "w": 36,
+          "h": 18
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 18
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 18
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clotheshanger_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 144,
+          "w": 23,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 91,
+        "h": 174
+      },
+      "scale": 1
+    }
+  }
+}

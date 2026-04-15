@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "army_c15_carpet_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 128,
+        "h": 36
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_carpet_64_b_4_0.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 126,
+        "h": 67
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 67
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 67
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_carpet_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 36,
+        "w": 28,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 254,
+      "h": 67
+    },
+    "scale": 1
+  }
+}

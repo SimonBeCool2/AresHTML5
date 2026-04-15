@@ -1,0 +1,1565 @@
+{
+  "assets": {
+    "ads_idol_tele_64_a_0_0": {
+      "name": "ads_idol_tele_64_a_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_a_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_tele_64_a_0_1": {
+      "name": "ads_idol_tele_64_a_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_a_6_1",
+      "x": 26,
+      "y": 50,
+      "exists": false
+    },
+    "ads_idol_tele_64_a_2_0": {
+      "name": "ads_idol_tele_64_a_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_a_4_0",
+      "x": 1,
+      "y": 103,
+      "exists": false
+    },
+    "ads_idol_tele_64_a_2_1": {
+      "name": "ads_idol_tele_64_a_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_a_4_1",
+      "x": 0,
+      "y": 103,
+      "exists": false
+    },
+    "ads_idol_tele_64_a_4_0": {
+      "name": "ads_idol_tele_64_a_4_0",
+      "x": 1,
+      "y": 103,
+      "exists": true
+    },
+    "ads_idol_tele_64_a_4_1": {
+      "name": "ads_idol_tele_64_a_4_1",
+      "x": 0,
+      "y": 103,
+      "exists": true
+    },
+    "ads_idol_tele_64_a_6_0": {
+      "name": "ads_idol_tele_64_a_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_tele_64_a_6_1": {
+      "name": "ads_idol_tele_64_a_6_1",
+      "x": 26,
+      "y": 50,
+      "exists": true
+    },
+    "ads_idol_tele_64_b_0_0": {
+      "name": "ads_idol_tele_64_b_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_b_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_tele_64_b_0_1": {
+      "name": "ads_idol_tele_64_b_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_b_6_1",
+      "x": 31,
+      "y": 79,
+      "exists": false
+    },
+    "ads_idol_tele_64_b_2_0": {
+      "name": "ads_idol_tele_64_b_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_b_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": false
+    },
+    "ads_idol_tele_64_b_2_1": {
+      "name": "ads_idol_tele_64_b_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_b_4_1",
+      "x": -3,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_64_b_4_0": {
+      "name": "ads_idol_tele_64_b_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": true
+    },
+    "ads_idol_tele_64_b_4_1": {
+      "name": "ads_idol_tele_64_b_4_1",
+      "x": -3,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_64_b_6_0": {
+      "name": "ads_idol_tele_64_b_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_tele_64_b_6_1": {
+      "name": "ads_idol_tele_64_b_6_1",
+      "x": 31,
+      "y": 79,
+      "exists": true
+    },
+    "ads_idol_tele_64_c_0_0": {
+      "name": "ads_idol_tele_64_c_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_c_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_tele_64_c_0_1": {
+      "name": "ads_idol_tele_64_c_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_c_6_1",
+      "x": 36,
+      "y": 87,
+      "exists": false
+    },
+    "ads_idol_tele_64_c_2_0": {
+      "name": "ads_idol_tele_64_c_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_c_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": false
+    },
+    "ads_idol_tele_64_c_2_1": {
+      "name": "ads_idol_tele_64_c_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_c_4_1",
+      "x": -4,
+      "y": 79,
+      "exists": false
+    },
+    "ads_idol_tele_64_c_4_0": {
+      "name": "ads_idol_tele_64_c_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": true
+    },
+    "ads_idol_tele_64_c_4_1": {
+      "name": "ads_idol_tele_64_c_4_1",
+      "x": -4,
+      "y": 79,
+      "exists": true
+    },
+    "ads_idol_tele_64_c_6_0": {
+      "name": "ads_idol_tele_64_c_6_0",
+      "x": -2,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_tele_64_c_6_1": {
+      "name": "ads_idol_tele_64_c_6_1",
+      "x": 36,
+      "y": 87,
+      "exists": true
+    },
+    "ads_idol_tele_64_d_0_0": {
+      "name": "ads_idol_tele_64_d_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_d_6_0",
+      "x": 2,
+      "y": 87,
+      "exists": false
+    },
+    "ads_idol_tele_64_d_0_1": {
+      "name": "ads_idol_tele_64_d_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_d_6_1",
+      "x": 2,
+      "y": 87,
+      "exists": false
+    },
+    "ads_idol_tele_64_d_2_0": {
+      "name": "ads_idol_tele_64_d_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_d_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": false
+    },
+    "ads_idol_tele_64_d_2_1": {
+      "name": "ads_idol_tele_64_d_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_64_d_4_1",
+      "x": 1,
+      "y": 87,
+      "exists": false
+    },
+    "ads_idol_tele_64_d_4_0": {
+      "name": "ads_idol_tele_64_d_4_0",
+      "x": -3,
+      "y": 97,
+      "exists": true
+    },
+    "ads_idol_tele_64_d_4_1": {
+      "name": "ads_idol_tele_64_d_4_1",
+      "x": 1,
+      "y": 87,
+      "exists": true
+    },
+    "ads_idol_tele_64_d_6_0": {
+      "name": "ads_idol_tele_64_d_6_0",
+      "x": 2,
+      "y": 87,
+      "exists": true
+    },
+    "ads_idol_tele_64_d_6_1": {
+      "name": "ads_idol_tele_64_d_6_1",
+      "x": 2,
+      "y": 87,
+      "exists": true
+    },
+    "ads_idol_tele_icon_a": {
+      "name": "ads_idol_tele_icon_a",
+      "x": 6,
+      "y": 16,
+      "exists": true
+    },
+    "ads_idol_tele_32_a_0_0": {
+      "name": "ads_idol_tele_32_a_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_a_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": false
+    },
+    "ads_idol_tele_32_a_2_0": {
+      "name": "ads_idol_tele_32_a_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_a_4_0",
+      "x": 1,
+      "y": 51,
+      "exists": false
+    },
+    "ads_idol_tele_32_a_2_1": {
+      "name": "ads_idol_tele_32_a_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_a_4_1",
+      "x": -1,
+      "y": 50,
+      "exists": false
+    },
+    "ads_idol_tele_32_a_4_0": {
+      "name": "ads_idol_tele_32_a_4_0",
+      "x": 1,
+      "y": 51,
+      "exists": true
+    },
+    "ads_idol_tele_32_a_4_1": {
+      "name": "ads_idol_tele_32_a_4_1",
+      "x": -1,
+      "y": 50,
+      "exists": true
+    },
+    "ads_idol_tele_32_a_6_0": {
+      "name": "ads_idol_tele_32_a_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": true
+    },
+    "ads_idol_tele_32_a_6_1": {
+      "name": "ads_idol_tele_32_a_6_1",
+      "x": 11,
+      "y": 24,
+      "exists": true
+    },
+    "ads_idol_tele_32_b_0_0": {
+      "name": "ads_idol_tele_32_b_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_b_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": false
+    },
+    "ads_idol_tele_32_b_0_1": {
+      "name": "ads_idol_tele_32_b_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_b_6_1",
+      "x": 15,
+      "y": 38,
+      "exists": false
+    },
+    "ads_idol_tele_32_b_2_0": {
+      "name": "ads_idol_tele_32_b_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_b_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_b_2_1": {
+      "name": "ads_idol_tele_32_b_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_b_4_1",
+      "x": -1,
+      "y": 22,
+      "exists": false
+    },
+    "ads_idol_tele_32_b_4_0": {
+      "name": "ads_idol_tele_32_b_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_32_b_4_1": {
+      "name": "ads_idol_tele_32_b_4_1",
+      "x": -1,
+      "y": 22,
+      "exists": true
+    },
+    "ads_idol_tele_32_b_6_0": {
+      "name": "ads_idol_tele_32_b_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": true
+    },
+    "ads_idol_tele_32_b_6_1": {
+      "name": "ads_idol_tele_32_b_6_1",
+      "x": 15,
+      "y": 38,
+      "exists": true
+    },
+    "ads_idol_tele_32_c_0_0": {
+      "name": "ads_idol_tele_32_c_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_c_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": false
+    },
+    "ads_idol_tele_32_c_0_1": {
+      "name": "ads_idol_tele_32_c_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_c_6_1",
+      "x": 18,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_c_2_0": {
+      "name": "ads_idol_tele_32_c_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_c_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_c_2_1": {
+      "name": "ads_idol_tele_32_c_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_c_4_1",
+      "x": -3,
+      "y": 39,
+      "exists": false
+    },
+    "ads_idol_tele_32_c_4_0": {
+      "name": "ads_idol_tele_32_c_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_32_c_4_1": {
+      "name": "ads_idol_tele_32_c_4_1",
+      "x": -3,
+      "y": 39,
+      "exists": true
+    },
+    "ads_idol_tele_32_c_6_0": {
+      "name": "ads_idol_tele_32_c_6_0",
+      "x": -15,
+      "y": 40,
+      "exists": true
+    },
+    "ads_idol_tele_32_c_6_1": {
+      "name": "ads_idol_tele_32_c_6_1",
+      "x": 18,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_32_d_0_0": {
+      "name": "ads_idol_tele_32_d_0_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_d_6_0",
+      "x": 1,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_d_0_1": {
+      "name": "ads_idol_tele_32_d_0_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_d_6_1",
+      "x": 1,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_d_2_0": {
+      "name": "ads_idol_tele_32_d_2_0",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_d_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": false
+    },
+    "ads_idol_tele_32_d_2_1": {
+      "name": "ads_idol_tele_32_d_2_1",
+      "flipH": 1,
+      "source": "ads_idol_tele_32_d_4_1",
+      "x": 1,
+      "y": 44,
+      "exists": false
+    },
+    "ads_idol_tele_32_d_4_0": {
+      "name": "ads_idol_tele_32_d_4_0",
+      "x": -17,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_32_d_4_1": {
+      "name": "ads_idol_tele_32_d_4_1",
+      "x": 1,
+      "y": 44,
+      "exists": true
+    },
+    "ads_idol_tele_32_d_6_0": {
+      "name": "ads_idol_tele_32_d_6_0",
+      "x": 1,
+      "y": 43,
+      "exists": true
+    },
+    "ads_idol_tele_32_d_6_1": {
+      "name": "ads_idol_tele_32_d_6_1",
+      "x": 1,
+      "y": 43,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    "directions": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 4,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 204,
+          "z": 540
+        },
+        {
+          "layerId": 2,
+          "alpha": 204,
+          "z": 540
+        },
+        {
+          "layerId": 3,
+          "z": 540
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 4,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 204,
+          "z": 540
+        },
+        {
+          "layerId": 2,
+          "alpha": 204,
+          "z": 540
+        },
+        {
+          "layerId": 3,
+          "z": 540
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "ads_idol_tele",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_idol_tele_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_c_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 104,
+          "w": 36,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_d_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 208,
+          "w": 36,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_d_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 312,
+          "w": 36,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_a_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 416,
+          "w": 33,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 33,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 33,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_b_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 520,
+          "w": 26,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_c_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 608,
+          "w": 26,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 696,
+          "w": 19,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_c_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 749,
+          "w": 19,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_d_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 802,
+          "w": 19,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_d_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 855,
+          "w": 19,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_a_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 908,
+          "w": 16,
+          "h": 51
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 51
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 51
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_b_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 959,
+          "w": 12,
+          "h": 43
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 43
+        },
+        "sourceSize": {
+          "w": 12,
+          "h": 43
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_c_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1002,
+          "w": 12,
+          "h": 43
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 43
+        },
+        "sourceSize": {
+          "w": 12,
+          "h": 43
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 1045,
+          "w": 12,
+          "h": 31
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 31
+        },
+        "sourceSize": {
+          "w": 12,
+          "h": 31
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_a_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1076,
+          "w": 5,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 5,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 5,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_a_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1098,
+          "w": 4,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 4,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_b_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1109,
+          "w": 4,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 4,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 4,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_a_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_b_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_c_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_c_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_d_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_a_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_b_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_b_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_c_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_c_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_d_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1120,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_32_d_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 855,
+          "w": 19,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_tele_64_d_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 312,
+          "w": 36,
+          "h": 104
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 104
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 104
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 36,
+        "h": 1121
+      },
+      "scale": 1
+    }
+  }
+}

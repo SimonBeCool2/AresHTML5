@@ -1,0 +1,1503 @@
+{
+  "frames": {
+    "zengarden_r18_fountain_64_a_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_b_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 106,
+        "w": 52,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 52,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 52,
+        "h": 106
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_p_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 212,
+        "w": 21,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 86
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_l_0_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 298,
+        "w": 28,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 78
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_l_0_1.png": {
+      "frame": {
+        "x": 21,
+        "y": 212,
+        "w": 28,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 78
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_o_0_1.png": {
+      "frame": {
+        "x": 21,
+        "y": 290,
+        "w": 1,
+        "h": 1
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 1
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_l_0_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 376,
+        "w": 28,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 78
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_n_0_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 454,
+        "w": 34,
+        "h": 77
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 77
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 77
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_n_0_2.png": {
+      "frame": {
+        "x": 28,
+        "y": 290,
+        "w": 34,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 76
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_n_0_0.png": {
+      "frame": {
+        "x": 49,
+        "y": 212,
+        "w": 33,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 33,
+        "h": 76
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_o_0_0.png": {
+      "frame": {
+        "x": 28,
+        "y": 366,
+        "w": 62,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_f_0_0.png": {
+      "frame": {
+        "x": 28,
+        "y": 439,
+        "w": 34,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_k_0_0.png": {
+      "frame": {
+        "x": 62,
+        "y": 288,
+        "w": 18,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_k_0_1.png": {
+      "frame": {
+        "x": 80,
+        "y": 288,
+        "w": 18,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_k_0_2.png": {
+      "frame": {
+        "x": 52,
+        "y": 106,
+        "w": 18,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 73
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_r_0_0.png": {
+      "frame": {
+        "x": 52,
+        "y": 179,
+        "w": 55,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 55,
+        "h": 31
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_m_0_2.png": {
+      "frame": {
+        "x": 82,
+        "y": 210,
+        "w": 24,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 72
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_m_0_0.png": {
+      "frame": {
+        "x": 56,
+        "y": 0,
+        "w": 23,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 72
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_q_0_0.png": {
+      "frame": {
+        "x": 56,
+        "y": 72,
+        "w": 34,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 31
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_m_0_1.png": {
+      "frame": {
+        "x": 79,
+        "y": 0,
+        "w": 23,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 71
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_sd_0_0.png": {
+      "frame": {
+        "x": 70,
+        "y": 103,
+        "w": 98,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 98,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 98,
+        "h": 49
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_3.png": {
+      "frame": {
+        "x": 70,
+        "y": 152,
+        "w": 45,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 25
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_icon_a.png": {
+      "frame": {
+        "x": 90,
+        "y": 71,
+        "w": 23,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 28
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_2.png": {
+      "frame": {
+        "x": 102,
+        "y": 0,
+        "w": 44,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 25
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_5.png": {
+      "frame": {
+        "x": 102,
+        "y": 25,
+        "w": 45,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_1.png": {
+      "frame": {
+        "x": 102,
+        "y": 49,
+        "w": 44,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 22
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_6.png": {
+      "frame": {
+        "x": 146,
+        "y": 0,
+        "w": 45,
+        "h": 23
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 23
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 23
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_4.png": {
+      "frame": {
+        "x": 113,
+        "y": 71,
+        "w": 44,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 22
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_d_0_0.png": {
+      "frame": {
+        "x": 146,
+        "y": 49,
+        "w": 42,
+        "h": 22
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 22
+      },
+      "sourceSize": {
+        "w": 42,
+        "h": 22
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_0.png": {
+      "frame": {
+        "x": 147,
+        "y": 23,
+        "w": 45,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 45,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 45,
+        "h": 21
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_7.png": {
+      "frame": {
+        "x": 191,
+        "y": 0,
+        "w": 44,
+        "h": 21
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 21
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 21
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_h_0_8.png": {
+      "frame": {
+        "x": 157,
+        "y": 71,
+        "w": 44,
+        "h": 20
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 20
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 20
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_5.png": {
+      "frame": {
+        "x": 157,
+        "y": 91,
+        "w": 34,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 11
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_2.png": {
+      "frame": {
+        "x": 188,
+        "y": 44,
+        "w": 34,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 34,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 34,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_1.png": {
+      "frame": {
+        "x": 201,
+        "y": 21,
+        "w": 33,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 33,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_7.png": {
+      "frame": {
+        "x": 0,
+        "y": 531,
+        "w": 30,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_8.png": {
+      "frame": {
+        "x": 0,
+        "y": 548,
+        "w": 30,
+        "h": 17
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 17
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 17
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_4.png": {
+      "frame": {
+        "x": 0,
+        "y": 565,
+        "w": 31,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_5.png": {
+      "frame": {
+        "x": 30,
+        "y": 531,
+        "w": 31,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_e_0_0.png": {
+      "frame": {
+        "x": 30,
+        "y": 547,
+        "w": 28,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_5.png": {
+      "frame": {
+        "x": 34,
+        "y": 454,
+        "w": 28,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_c_0_0.png": {
+      "frame": {
+        "x": 34,
+        "y": 470,
+        "w": 32,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_1.png": {
+      "frame": {
+        "x": 62,
+        "y": 439,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_2.png": {
+      "frame": {
+        "x": 62,
+        "y": 454,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_3.png": {
+      "frame": {
+        "x": 34,
+        "y": 485,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_6.png": {
+      "frame": {
+        "x": 34,
+        "y": 500,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_7.png": {
+      "frame": {
+        "x": 34,
+        "y": 515,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_8.png": {
+      "frame": {
+        "x": 90,
+        "y": 361,
+        "w": 31,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_0.png": {
+      "frame": {
+        "x": 90,
+        "y": 376,
+        "w": 29,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 29,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 29,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_1.png": {
+      "frame": {
+        "x": 90,
+        "y": 391,
+        "w": 29,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 29,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 29,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_2.png": {
+      "frame": {
+        "x": 90,
+        "y": 406,
+        "w": 28,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_4.png": {
+      "frame": {
+        "x": 90,
+        "y": 421,
+        "w": 28,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_3.png": {
+      "frame": {
+        "x": 98,
+        "y": 282,
+        "w": 27,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_6.png": {
+      "frame": {
+        "x": 106,
+        "y": 297,
+        "w": 27,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_7.png": {
+      "frame": {
+        "x": 98,
+        "y": 312,
+        "w": 27,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_i_0_8.png": {
+      "frame": {
+        "x": 98,
+        "y": 327,
+        "w": 27,
+        "h": 15
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 15
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 15
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_3.png": {
+      "frame": {
+        "x": 98,
+        "y": 342,
+        "w": 32,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 14
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_g_0_0.png": {
+      "frame": {
+        "x": 125,
+        "y": 312,
+        "w": 31,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 14
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_0.png": {
+      "frame": {
+        "x": 125,
+        "y": 326,
+        "w": 31,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 14
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_4.png": {
+      "frame": {
+        "x": 106,
+        "y": 210,
+        "w": 33,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 33,
+        "h": 11
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_j_0_6.png": {
+      "frame": {
+        "x": 107,
+        "y": 177,
+        "w": 30,
+        "h": 11
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 11
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 11
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "zengarden_r18_fountain_64_p_0_1.png": {
+      "frame": {
+        "x": 21,
+        "y": 290,
+        "w": 1,
+        "h": 1
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "sourceSize": {
+        "w": 1,
+        "h": 1
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 235,
+      "h": 581
+    },
+    "scale": 1
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "assets": {
+    "army_c15_notice_64_sd_4_0": {
+      "name": "army_c15_notice_64_sd_4_0",
+      "x": 17,
+      "y": 8,
+      "exists": true
+    },
+    "army_c15_notice_64_b_4_0": {
+      "name": "army_c15_notice_64_b_4_0",
+      "x": -17,
+      "y": 73,
+      "exists": true
+    },
+    "army_c15_notice_64_a_4_0": {
+      "name": "army_c15_notice_64_a_4_0",
+      "x": 25,
+      "y": 89,
+      "exists": true
+    },
+    "army_c15_notice_64_d_4_0": {
+      "name": "army_c15_notice_64_d_4_0",
+      "x": -17,
+      "y": 61,
+      "exists": true
+    },
+    "army_c15_notice_64_c_4_0": {
+      "name": "army_c15_notice_64_c_4_0",
+      "x": 10,
+      "y": 65,
+      "exists": true
+    },
+    "army_c15_notice_64_d_4_1": {
+      "name": "army_c15_notice_64_d_4_1",
+      "x": -17,
+      "y": 63,
+      "exists": true
+    },
+    "army_c15_notice_64_c_4_1": {
+      "name": "army_c15_notice_64_c_4_1",
+      "x": 6,
+      "y": 67,
+      "exists": true
+    },
+    "army_c15_notice_icon_a": {
+      "name": "army_c15_notice_icon_a",
+      "x": 9,
+      "y": 13,
+      "exists": true
+    },
+    "army_c15_notice_64_sd_2_0": {
+      "name": "army_c15_notice_64_sd_2_0",
+      "flipH": 1,
+      "source": "army_c15_notice_64_sd_4_0",
+      "x": 17,
+      "y": 8,
+      "exists": false
+    },
+    "army_c15_notice_64_b_2_0": {
+      "name": "army_c15_notice_64_b_2_0",
+      "flipH": 1,
+      "source": "army_c15_notice_64_b_4_0",
+      "x": -17,
+      "y": 73,
+      "exists": false
+    },
+    "army_c15_notice_64_a_2_0": {
+      "name": "army_c15_notice_64_a_2_0",
+      "flipH": 1,
+      "source": "army_c15_notice_64_a_4_0",
+      "x": 25,
+      "y": 89,
+      "exists": false
+    },
+    "army_c15_notice_64_d_2_0": {
+      "name": "army_c15_notice_64_d_2_0",
+      "flipH": 1,
+      "source": "army_c15_notice_64_d_4_0",
+      "x": -17,
+      "y": 61,
+      "exists": false
+    },
+    "army_c15_notice_64_c_2_0": {
+      "name": "army_c15_notice_64_c_2_0",
+      "flipH": 1,
+      "source": "army_c15_notice_64_c_4_0",
+      "x": 10,
+      "y": 65,
+      "exists": false
+    },
+    "army_c15_notice_64_d_2_1": {
+      "name": "army_c15_notice_64_d_2_1",
+      "flipH": 1,
+      "source": "army_c15_notice_64_d_4_1",
+      "x": -17,
+      "y": 63,
+      "exists": false
+    },
+    "army_c15_notice_64_c_2_1": {
+      "name": "army_c15_notice_64_c_2_1",
+      "flipH": 1,
+      "source": "army_c15_notice_64_c_4_1",
+      "x": 6,
+      "y": 67,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 2,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {},
+      "animations": {
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            }
+          ]
+        }
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 4,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            },
+            {
+              "layerId": 3,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1,
+          "z": 1000
+        },
+        {
+          "layerId": 2
+        },
+        {
+          "layerId": 3,
+          "z": 1000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "army_c15_notice",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_notice_64_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 102
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 102
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 102
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 102,
+          "w": 42,
+          "h": 88
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 42,
+          "h": 88
+        },
+        "sourceSize": {
+          "w": 42,
+          "h": 88
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_d_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 190,
+          "w": 22,
+          "h": 61
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 61
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 61
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_d_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 251,
+          "w": 22,
+          "h": 59
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 59
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 59
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_c_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 310,
+          "w": 23,
+          "h": 54
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 54
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 54
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_c_4_0.png": {
+        "frame": {
+          "x": 22,
+          "y": 190,
+          "w": 27,
+          "h": 49
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 27,
+          "h": 49
+        },
+        "sourceSize": {
+          "w": 27,
+          "h": 49
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_64_sd_4_0.png": {
+        "frame": {
+          "x": 22,
+          "y": 239,
+          "w": 64,
+          "h": 31
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 31
+        },
+        "sourceSize": {
+          "w": 64,
+          "h": 31
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_notice_icon_a.png": {
+        "frame": {
+          "x": 22,
+          "y": 270,
+          "w": 21,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 86,
+        "h": 364
+      },
+      "scale": 1
+    }
+  }
+}

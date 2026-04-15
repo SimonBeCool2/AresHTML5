@@ -1,0 +1,12 @@
+Header always set Access-Control-Allow-Credentials "true" env=ORIGIN
+
+Header always set Access-Control-Allow-Origin "*"
+
+# Always set Vary: Origin when it's possible you may send CORS headers
+Header merge Vary Origin
+
+<IfModule mod_deflate.c>
+    <filesMatch "\.(js|css|html|php|json|xml)$">
+        SetOutputFilter DEFLATE
+    </filesMatch>
+</IfModule>

@@ -1,0 +1,337 @@
+{
+  "assets": {
+    "anc_pyramid_block_64_a_0_0": {
+      "name": "anc_pyramid_block_64_a_0_0",
+      "x": 40,
+      "y": 60,
+      "exists": true
+    },
+    "anc_pyramid_block_64_a_2_0": {
+      "name": "anc_pyramid_block_64_a_2_0",
+      "x": 40,
+      "y": 60,
+      "exists": true
+    },
+    "anc_pyramid_block_64_a_4_0": {
+      "name": "anc_pyramid_block_64_a_4_0",
+      "x": 40,
+      "y": 60,
+      "exists": true
+    },
+    "anc_pyramid_block_64_a_6_0": {
+      "name": "anc_pyramid_block_64_a_6_0",
+      "x": 40,
+      "y": 60,
+      "exists": true
+    },
+    "anc_pyramid_block_32_a_0_0": {
+      "name": "anc_pyramid_block_32_a_0_0",
+      "x": 19,
+      "y": 31,
+      "exists": true
+    },
+    "anc_pyramid_block_32_a_2_0": {
+      "name": "anc_pyramid_block_32_a_2_0",
+      "x": 19,
+      "y": 31,
+      "exists": true
+    },
+    "anc_pyramid_block_32_a_4_0": {
+      "name": "anc_pyramid_block_32_a_4_0",
+      "x": 19,
+      "y": 31,
+      "exists": true
+    },
+    "anc_pyramid_block_32_a_6_0": {
+      "name": "anc_pyramid_block_32_a_6_0",
+      "x": 19,
+      "y": 31,
+      "exists": true
+    },
+    "anc_pyramid_block_icon_a": {
+      "name": "anc_pyramid_block_icon_a",
+      "x": 14,
+      "y": 16,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1.22
+    },
+    "directions": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "anc_pyramid_block",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "anc_pyramid_block_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 81
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 81
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 81
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 81,
+          "w": 78,
+          "h": 81
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 81
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 81
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 162,
+          "w": 78,
+          "h": 81
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 81
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 81
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_64_a_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 243,
+          "w": 78,
+          "h": 81
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 81
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 81
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_32_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 324,
+          "w": 40,
+          "h": 44
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 44
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 44
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 368,
+          "w": 40,
+          "h": 44
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 44
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 44
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 412,
+          "w": 40,
+          "h": 44
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 44
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 44
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_32_a_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 456,
+          "w": 40,
+          "h": 44
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 44
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 44
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pyramid_block_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 500,
+          "w": 29,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 29,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 29,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 78,
+        "h": 532
+      },
+      "scale": 1
+    }
+  }
+}

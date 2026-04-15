@@ -1,0 +1,267 @@
+{
+  "assets": {
+    "ads_nokia_x6_icon_a": {
+      "name": "ads_nokia_x6_icon_a",
+      "x": 10,
+      "y": 15,
+      "exists": true
+    },
+    "ads_nokia_x6_64_a_2_0": {
+      "name": "ads_nokia_x6_64_a_2_0",
+      "x": 20,
+      "y": 32,
+      "exists": true
+    },
+    "ads_nokia_x6_64_b_2_0": {
+      "name": "ads_nokia_x6_64_b_2_0",
+      "x": 19,
+      "y": 18,
+      "exists": true
+    },
+    "ads_nokia_x6_64_a_4_0": {
+      "name": "ads_nokia_x6_64_a_4_0",
+      "flipH": 1,
+      "source": "ads_nokia_x6_64_a_2_0",
+      "x": 20,
+      "y": 32,
+      "exists": false
+    },
+    "ads_nokia_x6_64_b_4_0": {
+      "name": "ads_nokia_x6_64_b_4_0",
+      "flipH": 1,
+      "source": "ads_nokia_x6_64_b_2_0",
+      "x": 19,
+      "y": 18,
+      "exists": false
+    },
+    "ads_nokia_x6_32_a_2_0": {
+      "name": "ads_nokia_x6_32_a_2_0",
+      "x": 10,
+      "y": 16,
+      "exists": true
+    },
+    "ads_nokia_x6_32_b_2_0": {
+      "name": "ads_nokia_x6_32_b_2_0",
+      "x": 10,
+      "y": 8,
+      "exists": true
+    },
+    "ads_nokia_x6_32_a_4_0": {
+      "name": "ads_nokia_x6_32_a_4_0",
+      "flipH": 1,
+      "source": "ads_nokia_x6_32_a_2_0",
+      "x": 10,
+      "y": 16,
+      "exists": false
+    },
+    "ads_nokia_x6_32_b_4_0": {
+      "name": "ads_nokia_x6_32_b_4_0",
+      "flipH": 1,
+      "source": "ads_nokia_x6_32_b_2_0",
+      "x": 10,
+      "y": 8,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1.25,
+      "y": 0.2,
+      "z": 1.375
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 2,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 2,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        },
+        {
+          "layerId": 1,
+          "alpha": 41,
+          "z": -3000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_nokia_x6",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_nokia_x6_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 64
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 64
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 64
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_nokia_x6_64_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 64,
+          "w": 10,
+          "h": 49
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 10,
+          "h": 49
+        },
+        "sourceSize": {
+          "w": 10,
+          "h": 49
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_nokia_x6_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 113,
+          "w": 21,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_nokia_x6_icon_a.png": {
+        "frame": {
+          "x": 10,
+          "y": 64,
+          "w": 21,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_nokia_x6_32_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 146,
+          "w": 6,
+          "h": 26
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 6,
+          "h": 26
+        },
+        "sourceSize": {
+          "w": 6,
+          "h": 26
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 40,
+        "h": 172
+      },
+      "scale": 1
+    }
+  }
+}

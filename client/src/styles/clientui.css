@@ -1,0 +1,117 @@
+.hotelview{
+	margin: 0 auto;
+	background: url(../../public/images/Hotelview/left.png) left bottom 50px no-repeat, url(../../public/images/Hotelview/right.png) right bottom 50px no-repeat, linear-gradient(to top, #30cfd0 0%, #330867 100%), url(http://habboo-a.akamaihd.net/c_images/reception/meter_level_1_vip_icon_lympix.png);
+	cursor: auto;
+}
+
+#nav{
+	background: #323232;
+	height: 52px;
+	width: 100%;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	border-top: 1px solid #00000082;
+	z-index: 1000000000;
+	box-shadow: inset 0px 2px 1px #00000038;
+}
+#nav > .left{
+	height: 100%;
+	width: 355px;
+	float:  left;
+}
+#nav > .left > .tab{
+	float:left;
+	height: 100%;
+	width: 65px;
+}
+#nav > .left > .tab:hover{
+	filter: drop-shadow(0px 0px 2px #ffffff);
+}
+#nav > .left > .home{
+	background: url(../../public/images/Navigation/hotelview_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .left > .rooms{
+	background: url(../../public/images/Navigation/rooms_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .left > .kata{
+	background: url(../../public/images/Katalog/kata_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .left > .bc{
+	background: url(../../public/images/Navigation/bc_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .left > .user{
+	background-repeat: no-repeat !important;
+	background-position: 6px -6px!important;
+}
+#nav > .right {
+	height: 100%;
+	width: 430px;
+	float: right;
+}
+#nav > .right > .tab{
+	height: 100%;
+	width: 130px;
+	float: right;
+}
+#nav > .right > .tab:hover{
+	filter: drop-shadow(0px 0px 2px #ffffff);
+}
+#nav > .right > .addnewfriend{
+	background: url(../../public/images/Navigation/friend_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .nextright{
+	float:right;
+	height: 100%;
+	width: 100px;
+}
+#nav > .nextright > .tab{
+	height: 100%;
+	width: 41px;
+	float: right;
+}
+#nav > .nextright > .tab:hover{
+	filter: drop-shadow(0px 0px 2px #ffffff);
+}
+#nav > .nextright > .friendview{
+	background: url(../../public/images/Navigation/friendstream_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .nextright > .friendsearch{
+	background: url(../../public/images/Navigation/friendsearch_icon.png)center;
+	background-repeat: no-repeat;
+}
+#nav > .beforeright{
+	float: right;
+    	height: 100%;
+    	width: 35px;
+}
+#nav > .beforeright > .arrowin{
+	height: 100%;
+	width: 13px;
+	float: right;
+	background: url(../../public/images/Navigation/friendarrow_icon.png)center;
+	margin-left: 10px;
+	margin-right: 10px;
+	background-repeat: no-repeat;
+}
+#nav > .afterright{
+	float: right;
+    	height: 100%;
+    	width: 35px;
+}
+#nav > .afterright > .arrowin{
+	height: 100%;
+	width: 13px;
+	float: right;
+	background: url(../../public/images/Navigation/friendarrowafter_icon.png)center;
+	margin-left: 10px;
+	margin-right: 10px;
+	background-repeat: no-repeat;
+}
+

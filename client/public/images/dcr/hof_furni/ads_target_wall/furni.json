@@ -1,0 +1,209 @@
+{
+  "assets": {
+    "ads_target_wall_32_a_4_0": {
+      "name": "ads_target_wall_32_a_4_0",
+      "x": 32,
+      "y": 70,
+      "exists": true
+    },
+    "ads_target_wall_64_a_4_0": {
+      "name": "ads_target_wall_64_a_4_0",
+      "x": 65,
+      "y": 143,
+      "exists": true
+    },
+    "ads_target_wall_icon_a": {
+      "name": "ads_target_wall_icon_a",
+      "x": 9,
+      "y": 14,
+      "exists": true
+    },
+    "ads_target_wall_32_a_2_0": {
+      "name": "ads_target_wall_32_a_2_0",
+      "flipH": 1,
+      "source": "ads_target_wall_32_a_4_0",
+      "x": 32,
+      "y": 70,
+      "exists": false
+    },
+    "ads_target_wall_64_a_2_0": {
+      "name": "ads_target_wall_64_a_2_0",
+      "flipH": 1,
+      "source": "ads_target_wall_64_a_4_0",
+      "x": 65,
+      "y": 143,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 3.35,
+      "y": 0.2,
+      "z": 1.75
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_target_wall",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_target_wall_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 147,
+          "h": 280
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 147,
+          "h": 280
+        },
+        "sourceSize": {
+          "w": 147,
+          "h": 280
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_target_wall_32_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 280,
+          "w": 73,
+          "h": 140
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 73,
+          "h": 140
+        },
+        "sourceSize": {
+          "w": 73,
+          "h": 140
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_target_wall_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 420,
+          "w": 19,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 147,
+        "h": 450
+      },
+      "scale": 1
+    }
+  }
+}

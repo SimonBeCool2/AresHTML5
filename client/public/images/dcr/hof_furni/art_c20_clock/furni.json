@@ -1,0 +1,167 @@
+{
+  "assets": {
+    "art_c20_clock_64_sd_4_0": {
+      "name": "art_c20_clock_64_sd_4_0",
+      "x": 20,
+      "y": 14,
+      "exists": true
+    },
+    "art_c20_clock_64_a_4_0": {
+      "name": "art_c20_clock_64_a_4_0",
+      "x": 25,
+      "y": 106,
+      "exists": true
+    },
+    "art_c20_clock_icon_a": {
+      "name": "art_c20_clock_icon_a",
+      "x": 9,
+      "y": 14,
+      "exists": true
+    },
+    "art_c20_clock_64_sd_2_0": {
+      "name": "art_c20_clock_64_sd_2_0",
+      "flipH": 1,
+      "source": "art_c20_clock_64_sd_4_0",
+      "x": 20,
+      "y": 14,
+      "exists": false
+    },
+    "art_c20_clock_64_a_2_0": {
+      "name": "art_c20_clock_64_a_2_0",
+      "flipH": 1,
+      "source": "art_c20_clock_64_a_4_0",
+      "x": 25,
+      "y": 106,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 3.1
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "art_c20_clock",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "art_c20_clock_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 61,
+          "h": 106
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 61,
+          "h": 106
+        },
+        "sourceSize": {
+          "w": 61,
+          "h": 106
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clock_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 106,
+          "w": 22,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "art_c20_clock_64_sd_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 135,
+          "w": 49,
+          "h": 25
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 25
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 25
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 61,
+        "h": 160
+      },
+      "scale": 1
+    }
+  }
+}

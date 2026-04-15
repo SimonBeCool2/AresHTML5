@@ -1,0 +1,167 @@
+{
+  "assets": {
+    "army_c15_compass_64_sd_4_0": {
+      "name": "army_c15_compass_64_sd_4_0",
+      "x": 16,
+      "y": 10,
+      "exists": true
+    },
+    "army_c15_compass_64_a_4_0": {
+      "name": "army_c15_compass_64_a_4_0",
+      "x": 16,
+      "y": 28,
+      "exists": true
+    },
+    "army_c15_compass_icon_a": {
+      "name": "army_c15_compass_icon_a",
+      "x": 9,
+      "y": 10,
+      "exists": true
+    },
+    "army_c15_compass_64_sd_2_0": {
+      "name": "army_c15_compass_64_sd_2_0",
+      "flipH": 1,
+      "source": "army_c15_compass_64_sd_4_0",
+      "x": 16,
+      "y": 10,
+      "exists": false
+    },
+    "army_c15_compass_64_a_2_0": {
+      "name": "army_c15_compass_64_a_2_0",
+      "flipH": 1,
+      "source": "army_c15_compass_64_a_4_0",
+      "x": 16,
+      "y": 28,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "army_c15_compass",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_compass_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 42
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 40,
+          "h": 42
+        },
+        "sourceSize": {
+          "w": 40,
+          "h": 42
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_compass_64_sd_4_0.png": {
+        "frame": {
+          "x": 40,
+          "y": 0,
+          "w": 36,
+          "h": 24
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 24
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 24
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_compass_icon_a.png": {
+        "frame": {
+          "x": 76,
+          "y": 0,
+          "w": 21,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 97,
+        "h": 42
+      },
+      "scale": 1
+    }
+  }
+}

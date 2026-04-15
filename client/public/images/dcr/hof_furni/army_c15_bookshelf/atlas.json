@@ -1,0 +1,231 @@
+{
+  "frames": {
+    "army_c15_bookshelf_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 57,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 57,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 57,
+        "h": 129
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_b_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 129,
+        "w": 56,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 129
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_d_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 258,
+        "w": 27,
+        "h": 99
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 99
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 99
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_d_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 357,
+        "w": 27,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 97
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_d_4_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 454,
+        "w": 27,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 97
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_c_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 551,
+        "w": 23,
+        "h": 97
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 97
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 97
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_c_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 648,
+        "w": 23,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_64_c_4_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 744,
+        "w": 23,
+        "h": 95
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 95
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 95
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_bookshelf_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 839,
+        "w": 21,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 21,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 21,
+        "h": 30
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 57,
+      "h": 869
+    },
+    "scale": 1
+  }
+}

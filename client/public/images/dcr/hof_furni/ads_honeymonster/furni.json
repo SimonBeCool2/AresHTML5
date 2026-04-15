@@ -1,0 +1,1165 @@
+{
+  "assets": {
+    "ads_honeymonster_32_sd_4_0": {
+      "name": "ads_honeymonster_32_sd_4_0",
+      "x": 7,
+      "y": 4,
+      "exists": true
+    },
+    "ads_honeymonster_32_a_4_0": {
+      "name": "ads_honeymonster_32_a_4_0",
+      "x": 18,
+      "y": 44,
+      "exists": true
+    },
+    "ads_honeymonster_32_a_4_1": {
+      "name": "ads_honeymonster_32_a_4_1",
+      "x": 19,
+      "y": 45,
+      "exists": true
+    },
+    "ads_honeymonster_32_b_4_1": {
+      "name": "ads_honeymonster_32_b_4_1",
+      "x": 21,
+      "y": 42,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_1": {
+      "name": "ads_honeymonster_32_c_4_1",
+      "x": 14,
+      "y": 32,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_2": {
+      "name": "ads_honeymonster_32_c_4_2",
+      "x": 14,
+      "y": 35,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_3": {
+      "name": "ads_honeymonster_32_c_4_3",
+      "x": 17,
+      "y": 39,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_4": {
+      "name": "ads_honeymonster_32_c_4_4",
+      "x": 20,
+      "y": 43,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_5": {
+      "name": "ads_honeymonster_32_c_4_5",
+      "x": 24,
+      "y": 46,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_6": {
+      "name": "ads_honeymonster_32_c_4_6",
+      "x": 28,
+      "y": 47,
+      "exists": true
+    },
+    "ads_honeymonster_32_c_4_7": {
+      "name": "ads_honeymonster_32_c_4_7",
+      "x": 32,
+      "y": 46,
+      "exists": true
+    },
+    "ads_honeymonster_64_sd_4_0": {
+      "name": "ads_honeymonster_64_sd_4_0",
+      "x": 13,
+      "y": 10,
+      "exists": true
+    },
+    "ads_honeymonster_64_a_4_0": {
+      "name": "ads_honeymonster_64_a_4_0",
+      "x": 35,
+      "y": 86,
+      "exists": true
+    },
+    "ads_honeymonster_64_a_4_1": {
+      "name": "ads_honeymonster_64_a_4_1",
+      "x": 39,
+      "y": 88,
+      "exists": true
+    },
+    "ads_honeymonster_64_b_4_0": {
+      "name": "ads_honeymonster_64_b_4_0",
+      "x": 27,
+      "y": 48,
+      "exists": true
+    },
+    "ads_honeymonster_64_b_4_1": {
+      "name": "ads_honeymonster_64_b_4_1",
+      "x": 43,
+      "y": 80,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_1": {
+      "name": "ads_honeymonster_64_c_4_1",
+      "x": 27,
+      "y": 60,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_2": {
+      "name": "ads_honeymonster_64_c_4_2",
+      "x": 27,
+      "y": 67,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_3": {
+      "name": "ads_honeymonster_64_c_4_3",
+      "x": 33,
+      "y": 75,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_4": {
+      "name": "ads_honeymonster_64_c_4_4",
+      "x": 40,
+      "y": 82,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_5": {
+      "name": "ads_honeymonster_64_c_4_5",
+      "x": 46,
+      "y": 87,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_6": {
+      "name": "ads_honeymonster_64_c_4_6",
+      "x": 50,
+      "y": 92,
+      "exists": true
+    },
+    "ads_honeymonster_64_c_4_7": {
+      "name": "ads_honeymonster_64_c_4_7",
+      "x": 53,
+      "y": 95,
+      "exists": true
+    },
+    "ads_honeymonster_64_a_2_0": {
+      "name": "ads_honeymonster_64_a_2_0",
+      "x": 34,
+      "y": 86,
+      "exists": true
+    },
+    "ads_honeymonster_64_a_2_1": {
+      "name": "ads_honeymonster_64_a_2_1",
+      "x": 34,
+      "y": 88,
+      "exists": true
+    },
+    "ads_honeymonster_icon_a": {
+      "name": "ads_honeymonster_icon_a",
+      "x": 10,
+      "y": 11,
+      "exists": true
+    },
+    "ads_honeymonster_32_b_4_0": {
+      "name": "ads_honeymonster_32_b_4_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": -12,
+      "y": 10,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_4_0": {
+      "name": "ads_honeymonster_32_c_4_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": -12,
+      "y": 10,
+      "exists": false
+    },
+    "ads_honeymonster_32_sd_2_0": {
+      "name": "ads_honeymonster_32_sd_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_sd_4_0",
+      "x": 9,
+      "y": 4,
+      "exists": false
+    },
+    "ads_honeymonster_32_a_2_0": {
+      "name": "ads_honeymonster_32_a_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_a_4_0",
+      "x": 20,
+      "y": 44,
+      "exists": false
+    },
+    "ads_honeymonster_32_a_2_1": {
+      "name": "ads_honeymonster_32_a_2_1",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_a_4_1",
+      "x": 21,
+      "y": 45,
+      "exists": false
+    },
+    "ads_honeymonster_32_b_2_0": {
+      "name": "ads_honeymonster_32_b_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": 15,
+      "y": 10,
+      "exists": false
+    },
+    "ads_honeymonster_32_b_2_1": {
+      "name": "ads_honeymonster_32_b_2_1",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_b_4_1",
+      "x": 23,
+      "y": 42,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_0": {
+      "name": "ads_honeymonster_32_c_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": 15,
+      "y": 10,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_1": {
+      "name": "ads_honeymonster_32_c_2_1",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_1",
+      "x": 16,
+      "y": 32,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_2": {
+      "name": "ads_honeymonster_32_c_2_2",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_2",
+      "x": 16,
+      "y": 35,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_3": {
+      "name": "ads_honeymonster_32_c_2_3",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_3",
+      "x": 19,
+      "y": 39,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_4": {
+      "name": "ads_honeymonster_32_c_2_4",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_4",
+      "x": 22,
+      "y": 43,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_5": {
+      "name": "ads_honeymonster_32_c_2_5",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_5",
+      "x": 26,
+      "y": 46,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_6": {
+      "name": "ads_honeymonster_32_c_2_6",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_6",
+      "x": 30,
+      "y": 47,
+      "exists": false
+    },
+    "ads_honeymonster_32_c_2_7": {
+      "name": "ads_honeymonster_32_c_2_7",
+      "flipH": 1,
+      "source": "ads_honeymonster_32_c_4_7",
+      "x": 34,
+      "y": 46,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_4_0": {
+      "name": "ads_honeymonster_64_c_4_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": -26,
+      "y": 48,
+      "exists": false
+    },
+    "ads_honeymonster_64_sd_2_0": {
+      "name": "ads_honeymonster_64_sd_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_sd_4_0",
+      "x": 13,
+      "y": 10,
+      "exists": false
+    },
+    "ads_honeymonster_64_b_2_0": {
+      "name": "ads_honeymonster_64_b_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": 27,
+      "y": 48,
+      "exists": false
+    },
+    "ads_honeymonster_64_b_2_1": {
+      "name": "ads_honeymonster_64_b_2_1",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_1",
+      "x": 43,
+      "y": 80,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_0": {
+      "name": "ads_honeymonster_64_c_2_0",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_b_4_0",
+      "x": 27,
+      "y": 48,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_1": {
+      "name": "ads_honeymonster_64_c_2_1",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_1",
+      "x": 27,
+      "y": 60,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_2": {
+      "name": "ads_honeymonster_64_c_2_2",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_2",
+      "x": 27,
+      "y": 67,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_3": {
+      "name": "ads_honeymonster_64_c_2_3",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_3",
+      "x": 33,
+      "y": 75,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_4": {
+      "name": "ads_honeymonster_64_c_2_4",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_4",
+      "x": 40,
+      "y": 82,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_5": {
+      "name": "ads_honeymonster_64_c_2_5",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_5",
+      "x": 46,
+      "y": 87,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_6": {
+      "name": "ads_honeymonster_64_c_2_6",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_6",
+      "x": 50,
+      "y": 92,
+      "exists": false
+    },
+    "ads_honeymonster_64_c_2_7": {
+      "name": "ads_honeymonster_64_c_2_7",
+      "flipH": 1,
+      "source": "ads_honeymonster_64_c_4_7",
+      "x": 53,
+      "y": 95,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": []
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1,
+          "ink": "ADD"
+        },
+        {
+          "layerId": 2
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": []
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1,
+          "ink": "ADD"
+        },
+        {
+          "layerId": 2
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "ads_honeymonster",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_honeymonster_64_a_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 73,
+          "h": 92
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 73,
+          "h": 92
+        },
+        "sourceSize": {
+          "w": 73,
+          "h": 92
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_a_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 92,
+          "w": 73,
+          "h": 92
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 73,
+          "h": 92
+        },
+        "sourceSize": {
+          "w": 73,
+          "h": 92
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 184,
+          "w": 69,
+          "h": 90
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 90
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 90
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 274,
+          "w": 69,
+          "h": 90
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 90
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 90
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_7.png": {
+        "frame": {
+          "x": 0,
+          "y": 364,
+          "w": 49,
+          "h": 77
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 77
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 77
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_6.png": {
+        "frame": {
+          "x": 0,
+          "y": 441,
+          "w": 44,
+          "h": 74
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 74
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 74
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_5.png": {
+        "frame": {
+          "x": 0,
+          "y": 515,
+          "w": 38,
+          "h": 69
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 38,
+          "h": 69
+        },
+        "sourceSize": {
+          "w": 38,
+          "h": 69
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 584,
+          "w": 31,
+          "h": 64
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 31,
+          "h": 64
+        },
+        "sourceSize": {
+          "w": 31,
+          "h": 64
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_3.png": {
+        "frame": {
+          "x": 0,
+          "y": 648,
+          "w": 23,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 23,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 23,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 705,
+          "w": 16,
+          "h": 49
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 49
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 49
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_a_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 754,
+          "w": 36,
+          "h": 47
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 47
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 47
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_a_4_0.png": {
+        "frame": {
+          "x": 16,
+          "y": 705,
+          "w": 35,
+          "h": 46
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 46
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 46
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_b_4_0.png": {
+        "frame": {
+          "x": 16,
+          "y": 751,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_c_4_1.png": {
+        "frame": {
+          "x": 23,
+          "y": 648,
+          "w": 16,
+          "h": 42
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 42
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 42
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_7.png": {
+        "frame": {
+          "x": 23,
+          "y": 690,
+          "w": 39,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 39,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 39,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_b_4_1.png": {
+        "frame": {
+          "x": 39,
+          "y": 648,
+          "w": 44,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_2.png": {
+        "frame": {
+          "x": 39,
+          "y": 680,
+          "w": 9,
+          "h": 10
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 9,
+          "h": 10
+        },
+        "sourceSize": {
+          "w": 9,
+          "h": 10
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_sd_4_0.png": {
+        "frame": {
+          "x": 48,
+          "y": 680,
+          "w": 17,
+          "h": 8
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 17,
+          "h": 8
+        },
+        "sourceSize": {
+          "w": 17,
+          "h": 8
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_1.png": {
+        "frame": {
+          "x": 31,
+          "y": 584,
+          "w": 9,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 9,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 9,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_icon_a.png": {
+        "frame": {
+          "x": 31,
+          "y": 607,
+          "w": 22,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_64_sd_4_0.png": {
+        "frame": {
+          "x": 31,
+          "y": 628,
+          "w": 34,
+          "h": 17
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 17
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 17
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_b_4_1.png": {
+        "frame": {
+          "x": 65,
+          "y": 584,
+          "w": 22,
+          "h": 16
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 16
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 16
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_5.png": {
+        "frame": {
+          "x": 40,
+          "y": 515,
+          "w": 25,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_4.png": {
+        "frame": {
+          "x": 44,
+          "y": 441,
+          "w": 18,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 18,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 18,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_3.png": {
+        "frame": {
+          "x": 44,
+          "y": 454,
+          "w": 13,
+          "h": 12
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 13,
+          "h": 12
+        },
+        "sourceSize": {
+          "w": 13,
+          "h": 12
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_honeymonster_32_c_4_6.png": {
+        "frame": {
+          "x": 53,
+          "y": 600,
+          "w": 32,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 32,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 87,
+        "h": 801
+      },
+      "scale": 1
+    }
+  }
+}

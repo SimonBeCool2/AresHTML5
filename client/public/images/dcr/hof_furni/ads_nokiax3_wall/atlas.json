@@ -1,0 +1,471 @@
+{
+  "frames": {
+    "ads_nokiax3_wall_64_c_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 131
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 131
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 131
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_c_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 131,
+        "w": 44,
+        "h": 131
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 131
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 131
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_c_4_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 262,
+        "w": 33,
+        "h": 131
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 33,
+        "h": 131
+      },
+      "sourceSize": {
+        "w": 33,
+        "h": 131
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_b_4_2.png": {
+      "frame": {
+        "x": 0,
+        "y": 393,
+        "w": 32,
+        "h": 131
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 131
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 131
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_b_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 524,
+        "w": 48,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_a_4_1.png": {
+      "frame": {
+        "x": 32,
+        "y": 393,
+        "w": 35,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_a_4_2.png": {
+      "frame": {
+        "x": 33,
+        "y": 262,
+        "w": 31,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_a_4_0.png": {
+      "frame": {
+        "x": 64,
+        "y": 262,
+        "w": 40,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 126
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_64_b_4_1.png": {
+      "frame": {
+        "x": 44,
+        "y": 131,
+        "w": 53,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 53,
+        "h": 125
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_b_4_0.png": {
+      "frame": {
+        "x": 46,
+        "y": 0,
+        "w": 24,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_c_4_1.png": {
+      "frame": {
+        "x": 46,
+        "y": 65,
+        "w": 23,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_c_4_0.png": {
+      "frame": {
+        "x": 69,
+        "y": 65,
+        "w": 22,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_a_4_2.png": {
+      "frame": {
+        "x": 70,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_a_4_1.png": {
+      "frame": {
+        "x": 86,
+        "y": 0,
+        "w": 19,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 19,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 19,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_b_4_1.png": {
+      "frame": {
+        "x": 91,
+        "y": 64,
+        "w": 31,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 31,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 31,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_a_4_0.png": {
+      "frame": {
+        "x": 105,
+        "y": 0,
+        "w": 20,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_icon_a.png": {
+      "frame": {
+        "x": 97,
+        "y": 126,
+        "w": 18,
+        "h": 19
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 19
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 19
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_b_4_2.png": {
+      "frame": {
+        "x": 70,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_wall_32_c_4_2.png": {
+      "frame": {
+        "x": 70,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 65
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 125,
+      "h": 654
+    },
+    "scale": 1
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "assets": {
+    "army_c15_light_64_sd_4_0": {
+      "name": "army_c15_light_64_sd_4_0",
+      "x": 12,
+      "y": 6,
+      "exists": true
+    },
+    "army_c15_light_64_b_4_1": {
+      "name": "army_c15_light_64_b_4_1",
+      "x": 47,
+      "y": 145,
+      "exists": true
+    },
+    "army_c15_light_64_b_4_0": {
+      "name": "army_c15_light_64_b_4_0",
+      "x": 3,
+      "y": 149,
+      "exists": true
+    },
+    "army_c15_light_64_a_4_0": {
+      "name": "army_c15_light_64_a_4_0",
+      "x": 17,
+      "y": 219,
+      "exists": true
+    },
+    "army_c15_light_icon_a": {
+      "name": "army_c15_light_icon_a",
+      "x": 7,
+      "y": 12,
+      "exists": true
+    },
+    "army_c15_light_64_sd_2_0": {
+      "name": "army_c15_light_64_sd_2_0",
+      "flipH": 1,
+      "source": "army_c15_light_64_sd_4_0",
+      "x": 12,
+      "y": 6,
+      "exists": false
+    },
+    "army_c15_light_64_b_2_1": {
+      "name": "army_c15_light_64_b_2_1",
+      "flipH": 1,
+      "source": "army_c15_light_64_b_4_1",
+      "x": 47,
+      "y": 145,
+      "exists": false
+    },
+    "army_c15_light_64_b_2_0": {
+      "name": "army_c15_light_64_b_2_0",
+      "flipH": 1,
+      "source": "army_c15_light_64_b_4_0",
+      "x": 3,
+      "y": 149,
+      "exists": false
+    },
+    "army_c15_light_64_a_2_0": {
+      "name": "army_c15_light_64_a_2_0",
+      "flipH": 1,
+      "source": "army_c15_light_64_a_4_0",
+      "x": 17,
+      "y": 219,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 2,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1,
+          "ink": "ADD",
+          "z": -25
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "army_c15_light",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_light_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 94
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 94
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 94
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_light_64_b_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 94,
+          "w": 93,
+          "h": 68
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 93,
+          "h": 68
+        },
+        "sourceSize": {
+          "w": 93,
+          "h": 68
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_light_icon_a.png": {
+        "frame": {
+          "x": 34,
+          "y": 0,
+          "w": 17,
+          "h": 24
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 17,
+          "h": 24
+        },
+        "sourceSize": {
+          "w": 17,
+          "h": 24
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_light_64_sd_4_0.png": {
+        "frame": {
+          "x": 34,
+          "y": 24,
+          "w": 26,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_light_64_b_4_0.png": {
+        "frame": {
+          "x": 51,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 93,
+        "h": 162
+      },
+      "scale": 1
+    }
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "assets": {
+    "anc_sunset_wall_64_a_2_0": {
+      "name": "anc_sunset_wall_64_a_2_0",
+      "x": 76,
+      "y": 228,
+      "exists": true
+    },
+    "anc_sunset_wall_64_a_2_1": {
+      "name": "anc_sunset_wall_64_a_2_1",
+      "x": 69,
+      "y": 229,
+      "exists": true
+    },
+    "anc_sunset_wall_32_a_2_0": {
+      "name": "anc_sunset_wall_32_a_2_0",
+      "x": 38,
+      "y": 113,
+      "exists": true
+    },
+    "anc_sunset_wall_32_a_2_1": {
+      "name": "anc_sunset_wall_32_a_2_1",
+      "x": 34,
+      "y": 114,
+      "exists": true
+    },
+    "anc_sunset_wall_64_a_4_0": {
+      "name": "anc_sunset_wall_64_a_4_0",
+      "flipH": 1,
+      "source": "anc_sunset_wall_64_a_2_0",
+      "x": 76,
+      "y": 228,
+      "exists": false
+    },
+    "anc_sunset_wall_64_a_4_1": {
+      "name": "anc_sunset_wall_64_a_4_1",
+      "flipH": 1,
+      "source": "anc_sunset_wall_64_a_2_1",
+      "x": 69,
+      "y": 229,
+      "exists": false
+    },
+    "anc_sunset_wall_32_a_4_0": {
+      "name": "anc_sunset_wall_32_a_4_0",
+      "flipH": 1,
+      "source": "anc_sunset_wall_32_a_2_0",
+      "x": 38,
+      "y": 113,
+      "exists": false
+    },
+    "anc_sunset_wall_32_a_4_1": {
+      "name": "anc_sunset_wall_32_a_4_1",
+      "flipH": 1,
+      "source": "anc_sunset_wall_32_a_2_1",
+      "x": 34,
+      "y": 114,
+      "exists": false
+    },
+    "anc_sunset_wall_icon_a": {
+      "name": "anc_sunset_wall_icon_a",
+      "x": 6,
+      "y": 15,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 3,
+      "y": 1,
+      "z": 3
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -10100
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -10100
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "anc_sunset_wall",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "anc_sunset_wall_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 164,
+          "h": 325
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 164,
+          "h": 325
+        },
+        "sourceSize": {
+          "w": 164,
+          "h": 325
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_sunset_wall_64_a_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 325,
+          "w": 144,
+          "h": 325
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 144,
+          "h": 325
+        },
+        "sourceSize": {
+          "w": 144,
+          "h": 325
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_sunset_wall_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 650,
+          "w": 81,
+          "h": 163
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 81,
+          "h": 163
+        },
+        "sourceSize": {
+          "w": 81,
+          "h": 163
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_sunset_wall_32_a_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 813,
+          "w": 72,
+          "h": 163
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 163
+        },
+        "sourceSize": {
+          "w": 72,
+          "h": 163
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_sunset_wall_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 976,
+          "w": 14,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 164,
+        "h": 1008
+      },
+      "scale": 1
+    }
+  }
+}

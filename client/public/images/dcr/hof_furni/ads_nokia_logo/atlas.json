@@ -1,0 +1,327 @@
+{
+  "frames": {
+    "ads_nokia_logo_64_c_4_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 170,
+        "h": 117
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_64_c_2_1.png": {
+      "frame": {
+        "x": 170,
+        "y": 0,
+        "w": 170,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 170,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 170,
+        "h": 109
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_64_b_4_0.png": {
+      "frame": {
+        "x": 340,
+        "y": 0,
+        "w": 165,
+        "h": 109
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 165,
+        "h": 109
+      },
+      "sourceSize": {
+        "w": 165,
+        "h": 109
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_64_a_4_0.png": {
+      "frame": {
+        "x": 505,
+        "y": 0,
+        "w": 165,
+        "h": 87
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 165,
+        "h": 87
+      },
+      "sourceSize": {
+        "w": 165,
+        "h": 87
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_64_b_2_0.png": {
+      "frame": {
+        "x": 670,
+        "y": 0,
+        "w": 164,
+        "h": 101
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 101
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 101
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_64_a_2_0.png": {
+      "frame": {
+        "x": 505,
+        "y": 87,
+        "w": 164,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 81
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_c_4_1.png": {
+      "frame": {
+        "x": 170,
+        "y": 109,
+        "w": 85,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 85,
+        "h": 59
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_c_2_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 117,
+        "w": 85,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 85,
+        "h": 55
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_b_4_0.png": {
+      "frame": {
+        "x": 85,
+        "y": 117,
+        "w": 83,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 55
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_b_2_0.png": {
+      "frame": {
+        "x": 255,
+        "y": 109,
+        "w": 83,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 51
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_a_2_0.png": {
+      "frame": {
+        "x": 338,
+        "y": 109,
+        "w": 83,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 42
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_32_a_4_0.png": {
+      "frame": {
+        "x": 421,
+        "y": 109,
+        "w": 83,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 42
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokia_logo_icon_a.png": {
+      "frame": {
+        "x": 338,
+        "y": 151,
+        "w": 23,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 23,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 23,
+        "h": 25
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 834,
+      "h": 176
+    },
+    "scale": 1
+  }
+}

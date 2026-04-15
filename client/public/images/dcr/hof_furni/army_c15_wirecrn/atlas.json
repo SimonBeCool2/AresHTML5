@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "army_c15_wirecrn_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 9,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 9,
+        "h": 153
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_wirecrn_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 153,
+        "w": 70,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 121
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "army_c15_wirecrn_icon_a.png": {
+      "frame": {
+        "x": 9,
+        "y": 0,
+        "w": 14,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 14,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 14,
+        "h": 25
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 70,
+      "h": 274
+    },
+    "scale": 1
+  }
+}

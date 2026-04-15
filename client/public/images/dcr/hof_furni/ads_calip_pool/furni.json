@@ -1,0 +1,714 @@
+{
+  "assets": {
+    "ads_calip_pool_64_a_0_0": {
+      "name": "ads_calip_pool_64_a_0_0",
+      "x": 28,
+      "y": 33,
+      "exists": true
+    },
+    "ads_calip_pool_64_b_0_0": {
+      "name": "ads_calip_pool_64_b_0_0",
+      "x": -29,
+      "y": 6,
+      "exists": true
+    },
+    "ads_calip_pool_64_c_0_0": {
+      "name": "ads_calip_pool_64_c_0_0",
+      "x": 62,
+      "y": 6,
+      "exists": true
+    },
+    "ads_calip_pool_64_d_0_0": {
+      "name": "ads_calip_pool_64_d_0_0",
+      "x": 34,
+      "y": -10,
+      "exists": true
+    },
+    "ads_calip_pool_64_e_0_0": {
+      "name": "ads_calip_pool_64_e_0_0",
+      "x": 24,
+      "y": 27,
+      "exists": true
+    },
+    "ads_calip_pool_64_f_0_0": {
+      "name": "ads_calip_pool_64_f_0_0",
+      "x": 52,
+      "y": 16,
+      "exists": true
+    },
+    "ads_calip_pool_64_g_0_0": {
+      "name": "ads_calip_pool_64_g_0_0",
+      "x": 53,
+      "y": 2,
+      "exists": true
+    },
+    "ads_calip_pool_64_h_0_0": {
+      "name": "ads_calip_pool_64_h_0_0",
+      "x": 27,
+      "y": -11,
+      "exists": true
+    },
+    "ads_calip_pool_64_i_0_0": {
+      "name": "ads_calip_pool_64_i_0_0",
+      "x": 57,
+      "y": 21,
+      "exists": true
+    },
+    "ads_calip_pool_icon_a": {
+      "name": "ads_calip_pool_icon_a",
+      "x": 13,
+      "y": 9,
+      "exists": true
+    },
+    "ads_calip_pool_32_a_0_0": {
+      "name": "ads_calip_pool_32_a_0_0",
+      "x": 14,
+      "y": 16,
+      "exists": true
+    },
+    "ads_calip_pool_32_b_0_0": {
+      "name": "ads_calip_pool_32_b_0_0",
+      "x": -15,
+      "y": 2,
+      "exists": true
+    },
+    "ads_calip_pool_32_c_0_0": {
+      "name": "ads_calip_pool_32_c_0_0",
+      "x": 30,
+      "y": 2,
+      "exists": true
+    },
+    "ads_calip_pool_32_d_0_0": {
+      "name": "ads_calip_pool_32_d_0_0",
+      "x": 16,
+      "y": -5,
+      "exists": true
+    },
+    "ads_calip_pool_32_e_0_0": {
+      "name": "ads_calip_pool_32_e_0_0",
+      "x": 12,
+      "y": 12,
+      "exists": true
+    },
+    "ads_calip_pool_32_f_0_0": {
+      "name": "ads_calip_pool_32_f_0_0",
+      "x": 23,
+      "y": 7,
+      "exists": true
+    },
+    "ads_calip_pool_32_g_0_0": {
+      "name": "ads_calip_pool_32_g_0_0",
+      "x": 25,
+      "y": 1,
+      "exists": true
+    },
+    "ads_calip_pool_32_h_0_0": {
+      "name": "ads_calip_pool_32_h_0_0",
+      "x": 11,
+      "y": -6,
+      "exists": true
+    },
+    "ads_calip_pool_32_i_0_0": {
+      "name": "ads_calip_pool_32_i_0_0",
+      "x": 28,
+      "y": 10,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 2,
+      "y": 2,
+      "z": 0
+    },
+    "directions": [
+      0
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 9,
+      "size": 32,
+      "directions": {
+        "0": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -60
+        },
+        {
+          "layerId": 1,
+          "z": 1060
+        },
+        {
+          "layerId": 2,
+          "z": 1061
+        },
+        {
+          "layerId": 3,
+          "z": 2061
+        },
+        {
+          "layerId": 4,
+          "alpha": 204,
+          "z": -59
+        },
+        {
+          "layerId": 5,
+          "alpha": 204,
+          "z": 500
+        },
+        {
+          "layerId": 6,
+          "alpha": 204,
+          "z": 1060
+        },
+        {
+          "layerId": 7,
+          "alpha": 204,
+          "z": 2060
+        },
+        {
+          "layerId": 8,
+          "z": 400
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 9,
+      "size": 64,
+      "directions": {
+        "0": []
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -60
+        },
+        {
+          "layerId": 1,
+          "z": 1060
+        },
+        {
+          "layerId": 2,
+          "z": 1061
+        },
+        {
+          "layerId": 3,
+          "z": 2061
+        },
+        {
+          "layerId": 4,
+          "alpha": 204,
+          "z": -59
+        },
+        {
+          "layerId": 5,
+          "alpha": 204,
+          "z": 500
+        },
+        {
+          "layerId": 6,
+          "alpha": 204,
+          "z": 1060
+        },
+        {
+          "layerId": 7,
+          "alpha": 204,
+          "z": 2060
+        },
+        {
+          "layerId": 8,
+          "z": 400
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_calip_pool",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_calip_pool_64_i_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 45
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 114,
+          "h": 45
+        },
+        "sourceSize": {
+          "w": 114,
+          "h": 45
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_g_0_0.png": {
+        "frame": {
+          "x": 114,
+          "y": 0,
+          "w": 106,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 106,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 106,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_f_0_0.png": {
+        "frame": {
+          "x": 220,
+          "y": 0,
+          "w": 104,
+          "h": 24
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 104,
+          "h": 24
+        },
+        "sourceSize": {
+          "w": 104,
+          "h": 24
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_d_0_0.png": {
+        "frame": {
+          "x": 114,
+          "y": 23,
+          "w": 66,
+          "h": 35
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 35
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 35
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_b_0_0.png": {
+        "frame": {
+          "x": 180,
+          "y": 23,
+          "w": 33,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 33,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 33,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_a_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 45,
+          "w": 57,
+          "h": 45
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 45
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 45
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_i_0_0.png": {
+        "frame": {
+          "x": 57,
+          "y": 45,
+          "w": 57,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_h_0_0.png": {
+        "frame": {
+          "x": 114,
+          "y": 58,
+          "w": 54,
+          "h": 13
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 54,
+          "h": 13
+        },
+        "sourceSize": {
+          "w": 54,
+          "h": 13
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_g_0_0.png": {
+        "frame": {
+          "x": 57,
+          "y": 67,
+          "w": 51,
+          "h": 12
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 51,
+          "h": 12
+        },
+        "sourceSize": {
+          "w": 51,
+          "h": 12
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_e_0_0.png": {
+        "frame": {
+          "x": 324,
+          "y": 0,
+          "w": 48,
+          "h": 21
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 21
+        },
+        "sourceSize": {
+          "w": 48,
+          "h": 21
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_f_0_0.png": {
+        "frame": {
+          "x": 372,
+          "y": 0,
+          "w": 46,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 46,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 46,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_d_0_0.png": {
+        "frame": {
+          "x": 418,
+          "y": 0,
+          "w": 32,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 32,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_64_c_0_0.png": {
+        "frame": {
+          "x": 372,
+          "y": 11,
+          "w": 31,
+          "h": 36
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 31,
+          "h": 36
+        },
+        "sourceSize": {
+          "w": 31,
+          "h": 36
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_a_0_0.png": {
+        "frame": {
+          "x": 324,
+          "y": 21,
+          "w": 31,
+          "h": 25
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 31,
+          "h": 25
+        },
+        "sourceSize": {
+          "w": 31,
+          "h": 25
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_b_0_0.png": {
+        "frame": {
+          "x": 355,
+          "y": 21,
+          "w": 16,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_c_0_0.png": {
+        "frame": {
+          "x": 355,
+          "y": 40,
+          "w": 16,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_icon_a.png": {
+        "frame": {
+          "x": 213,
+          "y": 24,
+          "w": 27,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 27,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 27,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_h_0_0.png": {
+        "frame": {
+          "x": 240,
+          "y": 24,
+          "w": 25,
+          "h": 6
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 6
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 6
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_pool_32_e_0_0.png": {
+        "frame": {
+          "x": 265,
+          "y": 24,
+          "w": 24,
+          "h": 10
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 10
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 10
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 450,
+        "h": 90
+      },
+      "scale": 1
+    }
+  }
+}

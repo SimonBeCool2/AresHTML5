@@ -1,0 +1,279 @@
+{
+  "frames": {
+    "ads_mall_winspo_64_d_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_d_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 146,
+        "w": 120,
+        "h": 146
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 146
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 292,
+        "w": 118,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_a_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 436,
+        "w": 118,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 580,
+        "w": 110,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_b_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 710,
+        "w": 110,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_c_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 840,
+        "w": 110,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_c_4_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 970,
+        "w": 110,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 130
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_e_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 1100,
+        "w": 120,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 86
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_64_e_4_0.png": {
+      "frame": {
+        "x": 110,
+        "y": 580,
+        "w": 120,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 86
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_mall_winspo_icon_a.png": {
+      "frame": {
+        "x": 118,
+        "y": 292,
+        "w": 27,
+        "h": 29
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 29
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 29
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 230,
+      "h": 1186
+    },
+    "scale": 1
+  }
+}

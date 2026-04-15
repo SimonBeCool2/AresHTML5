@@ -1,0 +1,2629 @@
+{
+  "assets": {
+    "ads_idol_voting_ch_64_a_0_0": {
+      "name": "ads_idol_voting_ch_64_a_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_6_0",
+      "x": 22,
+      "y": 52,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_0_1": {
+      "name": "ads_idol_voting_ch_64_a_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_6_1",
+      "x": 22,
+      "y": 52,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_0_2": {
+      "name": "ads_idol_voting_ch_64_a_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_6_2",
+      "x": 22,
+      "y": 52,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_2_0": {
+      "name": "ads_idol_voting_ch_64_a_2_0",
+      "x": 27,
+      "y": 69,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_a_2_1": {
+      "name": "ads_idol_voting_ch_64_a_2_1",
+      "x": 27,
+      "y": 69,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_a_2_2": {
+      "name": "ads_idol_voting_ch_64_a_2_2",
+      "x": 27,
+      "y": 69,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_a_4_0": {
+      "name": "ads_idol_voting_ch_64_a_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_2_0",
+      "x": 27,
+      "y": 69,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_4_1": {
+      "name": "ads_idol_voting_ch_64_a_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_2_1",
+      "x": 27,
+      "y": 69,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_4_2": {
+      "name": "ads_idol_voting_ch_64_a_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_a_2_2",
+      "x": 27,
+      "y": 69,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_a_6_0": {
+      "name": "ads_idol_voting_ch_64_a_6_0",
+      "x": 22,
+      "y": 52,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_a_6_1": {
+      "name": "ads_idol_voting_ch_64_a_6_1",
+      "x": 22,
+      "y": 52,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_a_6_2": {
+      "name": "ads_idol_voting_ch_64_a_6_2",
+      "x": 22,
+      "y": 52,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_0_0": {
+      "name": "ads_idol_voting_ch_64_b_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_6_0",
+      "x": 19,
+      "y": 30,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_0_1": {
+      "name": "ads_idol_voting_ch_64_b_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_6_1",
+      "x": 19,
+      "y": 30,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_0_2": {
+      "name": "ads_idol_voting_ch_64_b_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_6_2",
+      "x": 19,
+      "y": 30,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_2_0": {
+      "name": "ads_idol_voting_ch_64_b_2_0",
+      "x": 22,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_2_1": {
+      "name": "ads_idol_voting_ch_64_b_2_1",
+      "x": 22,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_2_2": {
+      "name": "ads_idol_voting_ch_64_b_2_2",
+      "x": 22,
+      "y": 67,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_4_0": {
+      "name": "ads_idol_voting_ch_64_b_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_2_0",
+      "x": 22,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_4_1": {
+      "name": "ads_idol_voting_ch_64_b_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_2_1",
+      "x": 22,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_4_2": {
+      "name": "ads_idol_voting_ch_64_b_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_b_2_2",
+      "x": 22,
+      "y": 67,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_b_6_0": {
+      "name": "ads_idol_voting_ch_64_b_6_0",
+      "x": 19,
+      "y": 30,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_6_1": {
+      "name": "ads_idol_voting_ch_64_b_6_1",
+      "x": 19,
+      "y": 30,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_b_6_2": {
+      "name": "ads_idol_voting_ch_64_b_6_2",
+      "x": 19,
+      "y": 30,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_c_0_0": {
+      "name": "ads_idol_voting_ch_64_c_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_c_6_0",
+      "x": 33,
+      "y": 1,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_c_0_1": {
+      "name": "ads_idol_voting_ch_64_c_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_c_6_1",
+      "x": 31,
+      "y": 66,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_c_2_0": {
+      "name": "ads_idol_voting_ch_64_c_2_0",
+      "x": 33,
+      "y": 1,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_c_2_1": {
+      "name": "ads_idol_voting_ch_64_c_2_1",
+      "x": 34,
+      "y": 76,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_c_2_2": {
+      "name": "ads_idol_voting_ch_64_c_2_2",
+      "x": 34,
+      "y": 76,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_c_4_0": {
+      "name": "ads_idol_voting_ch_64_c_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_c_2_0",
+      "x": 33,
+      "y": 1,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_c_4_1": {
+      "name": "ads_idol_voting_ch_64_c_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_c_2_1",
+      "x": 34,
+      "y": 76,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_c_4_2": {
+      "name": "ads_idol_voting_ch_64_c_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_c_2_2",
+      "x": 34,
+      "y": 76,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_c_6_0": {
+      "name": "ads_idol_voting_ch_64_c_6_0",
+      "x": 33,
+      "y": 1,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_c_6_1": {
+      "name": "ads_idol_voting_ch_64_c_6_1",
+      "x": 31,
+      "y": 66,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_0_0": {
+      "name": "ads_idol_voting_ch_64_d_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_6_0",
+      "x": 27,
+      "y": 58,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_0_1": {
+      "name": "ads_idol_voting_ch_64_d_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_6_1",
+      "x": 27,
+      "y": 58,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_0_2": {
+      "name": "ads_idol_voting_ch_64_d_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_6_2",
+      "x": 27,
+      "y": 58,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_2_0": {
+      "name": "ads_idol_voting_ch_64_d_2_0",
+      "x": 27,
+      "y": 42,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_2_1": {
+      "name": "ads_idol_voting_ch_64_d_2_1",
+      "x": 27,
+      "y": 42,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_2_2": {
+      "name": "ads_idol_voting_ch_64_d_2_2",
+      "x": 27,
+      "y": 42,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_4_0": {
+      "name": "ads_idol_voting_ch_64_d_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_2_0",
+      "x": 27,
+      "y": 42,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_4_1": {
+      "name": "ads_idol_voting_ch_64_d_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_2_1",
+      "x": 27,
+      "y": 42,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_4_2": {
+      "name": "ads_idol_voting_ch_64_d_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_d_2_2",
+      "x": 27,
+      "y": 42,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_d_6_0": {
+      "name": "ads_idol_voting_ch_64_d_6_0",
+      "x": 27,
+      "y": 58,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_6_1": {
+      "name": "ads_idol_voting_ch_64_d_6_1",
+      "x": 27,
+      "y": 58,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_d_6_2": {
+      "name": "ads_idol_voting_ch_64_d_6_2",
+      "x": 27,
+      "y": 58,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_e_0_0": {
+      "name": "ads_idol_voting_ch_64_e_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_6_0",
+      "x": 1,
+      "y": 53,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_0_1": {
+      "name": "ads_idol_voting_ch_64_e_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_6_1",
+      "x": 1,
+      "y": 53,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_0_2": {
+      "name": "ads_idol_voting_ch_64_e_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_6_2",
+      "x": 1,
+      "y": 53,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_2_0": {
+      "name": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_e_2_1": {
+      "name": "ads_idol_voting_ch_64_e_2_1",
+      "source": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_2_2": {
+      "name": "ads_idol_voting_ch_64_e_2_2",
+      "source": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_4_0": {
+      "name": "ads_idol_voting_ch_64_e_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_4_1": {
+      "name": "ads_idol_voting_ch_64_e_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_4_2": {
+      "name": "ads_idol_voting_ch_64_e_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_e_2_0",
+      "x": 20,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_e_6_0": {
+      "name": "ads_idol_voting_ch_64_e_6_0",
+      "x": 1,
+      "y": 53,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_e_6_1": {
+      "name": "ads_idol_voting_ch_64_e_6_1",
+      "x": 1,
+      "y": 53,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_e_6_2": {
+      "name": "ads_idol_voting_ch_64_e_6_2",
+      "x": 1,
+      "y": 53,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_sd_0_0": {
+      "name": "ads_idol_voting_ch_64_sd_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_sd_2_0",
+      "x": 27,
+      "y": 14,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_sd_2_0": {
+      "name": "ads_idol_voting_ch_64_sd_2_0",
+      "x": 27,
+      "y": 14,
+      "exists": true
+    },
+    "ads_idol_voting_ch_64_sd_4_0": {
+      "name": "ads_idol_voting_ch_64_sd_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_64_sd_2_0",
+      "x": 27,
+      "y": 14,
+      "exists": false
+    },
+    "ads_idol_voting_ch_64_sd_6_0": {
+      "name": "ads_idol_voting_ch_64_sd_6_0",
+      "source": "ads_idol_voting_ch_64_sd_2_0",
+      "x": 27,
+      "y": 14,
+      "exists": false
+    },
+    "ads_idol_voting_ch_icon_a": {
+      "name": "ads_idol_voting_ch_icon_a",
+      "x": 9,
+      "y": 14,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_0_0": {
+      "name": "ads_idol_voting_ch_32_a_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_6_0",
+      "x": 13,
+      "y": 29,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_0_1": {
+      "name": "ads_idol_voting_ch_32_a_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_6_1",
+      "x": 13,
+      "y": 29,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_0_2": {
+      "name": "ads_idol_voting_ch_32_a_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_6_2",
+      "x": 13,
+      "y": 29,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_2_0": {
+      "name": "ads_idol_voting_ch_32_a_2_0",
+      "x": 15,
+      "y": 36,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_2_1": {
+      "name": "ads_idol_voting_ch_32_a_2_1",
+      "x": 15,
+      "y": 36,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_2_2": {
+      "name": "ads_idol_voting_ch_32_a_2_2",
+      "x": 15,
+      "y": 36,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_4_0": {
+      "name": "ads_idol_voting_ch_32_a_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_2_0",
+      "x": 15,
+      "y": 36,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_4_1": {
+      "name": "ads_idol_voting_ch_32_a_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_2_1",
+      "x": 15,
+      "y": 36,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_4_2": {
+      "name": "ads_idol_voting_ch_32_a_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_a_2_2",
+      "x": 15,
+      "y": 36,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_a_6_0": {
+      "name": "ads_idol_voting_ch_32_a_6_0",
+      "x": 13,
+      "y": 29,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_6_1": {
+      "name": "ads_idol_voting_ch_32_a_6_1",
+      "x": 13,
+      "y": 29,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_a_6_2": {
+      "name": "ads_idol_voting_ch_32_a_6_2",
+      "x": 13,
+      "y": 29,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_0_0": {
+      "name": "ads_idol_voting_ch_32_b_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_6_0",
+      "x": 11,
+      "y": 16,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_0_1": {
+      "name": "ads_idol_voting_ch_32_b_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_6_1",
+      "x": 11,
+      "y": 16,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_0_2": {
+      "name": "ads_idol_voting_ch_32_b_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_6_2",
+      "x": 11,
+      "y": 16,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_2_0": {
+      "name": "ads_idol_voting_ch_32_b_2_0",
+      "x": 11,
+      "y": 34,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_2_1": {
+      "name": "ads_idol_voting_ch_32_b_2_1",
+      "x": 11,
+      "y": 34,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_2_2": {
+      "name": "ads_idol_voting_ch_32_b_2_2",
+      "x": 11,
+      "y": 34,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_4_0": {
+      "name": "ads_idol_voting_ch_32_b_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_2_0",
+      "x": 11,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_4_1": {
+      "name": "ads_idol_voting_ch_32_b_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_2_1",
+      "x": 11,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_4_2": {
+      "name": "ads_idol_voting_ch_32_b_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_b_2_2",
+      "x": 11,
+      "y": 34,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_b_6_0": {
+      "name": "ads_idol_voting_ch_32_b_6_0",
+      "x": 11,
+      "y": 16,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_6_1": {
+      "name": "ads_idol_voting_ch_32_b_6_1",
+      "x": 11,
+      "y": 16,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_b_6_2": {
+      "name": "ads_idol_voting_ch_32_b_6_2",
+      "x": 11,
+      "y": 16,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_c_0_0": {
+      "name": "ads_idol_voting_ch_32_c_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_c_6_0",
+      "x": 17,
+      "y": 4,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_c_0_1": {
+      "name": "ads_idol_voting_ch_32_c_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_c_6_1",
+      "x": 17,
+      "y": 35,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_c_2_0": {
+      "name": "ads_idol_voting_ch_32_c_2_0",
+      "x": 17,
+      "y": 2,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_c_2_1": {
+      "name": "ads_idol_voting_ch_32_c_2_1",
+      "x": 18,
+      "y": 39,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_c_2_2": {
+      "name": "ads_idol_voting_ch_32_c_2_2",
+      "x": 18,
+      "y": 39,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_c_4_0": {
+      "name": "ads_idol_voting_ch_32_c_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_c_2_0",
+      "x": 17,
+      "y": 2,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_c_4_1": {
+      "name": "ads_idol_voting_ch_32_c_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_c_2_1",
+      "x": 18,
+      "y": 39,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_c_4_2": {
+      "name": "ads_idol_voting_ch_32_c_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_c_2_2",
+      "x": 18,
+      "y": 39,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_c_6_0": {
+      "name": "ads_idol_voting_ch_32_c_6_0",
+      "x": 17,
+      "y": 4,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_c_6_1": {
+      "name": "ads_idol_voting_ch_32_c_6_1",
+      "x": 17,
+      "y": 35,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_0_0": {
+      "name": "ads_idol_voting_ch_32_d_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_6_0",
+      "x": 16,
+      "y": 31,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_0_1": {
+      "name": "ads_idol_voting_ch_32_d_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_6_1",
+      "x": 16,
+      "y": 31,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_0_2": {
+      "name": "ads_idol_voting_ch_32_d_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_6_2",
+      "x": 16,
+      "y": 31,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_2_0": {
+      "name": "ads_idol_voting_ch_32_d_2_0",
+      "x": 13,
+      "y": 22,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_2_1": {
+      "name": "ads_idol_voting_ch_32_d_2_1",
+      "x": 13,
+      "y": 22,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_2_2": {
+      "name": "ads_idol_voting_ch_32_d_2_2",
+      "x": 13,
+      "y": 22,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_4_0": {
+      "name": "ads_idol_voting_ch_32_d_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_2_0",
+      "x": 13,
+      "y": 22,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_4_1": {
+      "name": "ads_idol_voting_ch_32_d_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_2_1",
+      "x": 13,
+      "y": 22,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_4_2": {
+      "name": "ads_idol_voting_ch_32_d_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_d_2_2",
+      "x": 13,
+      "y": 22,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_d_6_0": {
+      "name": "ads_idol_voting_ch_32_d_6_0",
+      "x": 16,
+      "y": 31,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_6_1": {
+      "name": "ads_idol_voting_ch_32_d_6_1",
+      "x": 16,
+      "y": 31,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_d_6_2": {
+      "name": "ads_idol_voting_ch_32_d_6_2",
+      "x": 16,
+      "y": 31,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_e_0_0": {
+      "name": "ads_idol_voting_ch_32_e_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_6_0",
+      "x": 2,
+      "y": 28,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_0_1": {
+      "name": "ads_idol_voting_ch_32_e_0_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_6_1",
+      "x": 2,
+      "y": 28,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_0_2": {
+      "name": "ads_idol_voting_ch_32_e_0_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_6_2",
+      "x": 2,
+      "y": 28,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_2_0": {
+      "name": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_e_2_1": {
+      "name": "ads_idol_voting_ch_32_e_2_1",
+      "source": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_2_2": {
+      "name": "ads_idol_voting_ch_32_e_2_2",
+      "source": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_4_0": {
+      "name": "ads_idol_voting_ch_32_e_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_4_1": {
+      "name": "ads_idol_voting_ch_32_e_4_1",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_4_2": {
+      "name": "ads_idol_voting_ch_32_e_4_2",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_e_2_0",
+      "x": 3,
+      "y": 18,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_e_6_0": {
+      "name": "ads_idol_voting_ch_32_e_6_0",
+      "x": 2,
+      "y": 28,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_e_6_1": {
+      "name": "ads_idol_voting_ch_32_e_6_1",
+      "x": 2,
+      "y": 28,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_e_6_2": {
+      "name": "ads_idol_voting_ch_32_e_6_2",
+      "x": 2,
+      "y": 28,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_sd_0_0": {
+      "name": "ads_idol_voting_ch_32_sd_0_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_sd_2_0",
+      "x": 14,
+      "y": 7,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_sd_2_0": {
+      "name": "ads_idol_voting_ch_32_sd_2_0",
+      "x": 14,
+      "y": 7,
+      "exists": true
+    },
+    "ads_idol_voting_ch_32_sd_4_0": {
+      "name": "ads_idol_voting_ch_32_sd_4_0",
+      "flipH": 1,
+      "source": "ads_idol_voting_ch_32_sd_2_0",
+      "x": 14,
+      "y": 7,
+      "exists": false
+    },
+    "ads_idol_voting_ch_32_sd_6_0": {
+      "name": "ads_idol_voting_ch_32_sd_6_0",
+      "source": "ads_idol_voting_ch_32_sd_2_0",
+      "x": 14,
+      "y": 7,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1.3
+    },
+    "directions": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 5,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 153
+        },
+        {
+          "layerId": 2,
+          "ink": "ADD"
+        },
+        {
+          "layerId": 3,
+          "z": 500
+        },
+        {
+          "layerId": 4,
+          "alpha": 153,
+          "z": 510
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 5,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 3,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 4,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 153
+        },
+        {
+          "layerId": 2,
+          "ink": "ADD"
+        },
+        {
+          "layerId": 3,
+          "z": 500
+        },
+        {
+          "layerId": 4,
+          "alpha": 153,
+          "z": 510
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "ads_idol_voting_ch",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "ads_idol_voting_ch_64_c_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 80
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 80
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 80
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_c_2_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 80,
+          "w": 66,
+          "h": 80
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 66,
+          "h": 80
+        },
+        "sourceSize": {
+          "w": 66,
+          "h": 80
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_6_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 160,
+          "w": 57,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 232,
+          "w": 57,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_6_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 304,
+          "w": 57,
+          "h": 72
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 72
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 72
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 376,
+          "w": 54,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 54,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 54,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 446,
+          "w": 54,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 54,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 54,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_2_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 516,
+          "w": 54,
+          "h": 70
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 54,
+          "h": 70
+        },
+        "sourceSize": {
+          "w": 54,
+          "h": 70
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_c_6_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 586,
+          "w": 69,
+          "h": 69
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 69,
+          "h": 69
+        },
+        "sourceSize": {
+          "w": 69,
+          "h": 69
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_2_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 376,
+          "w": 42,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 42,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 42,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_2_1.png": {
+        "frame": {
+          "x": 54,
+          "y": 433,
+          "w": 42,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 42,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 42,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_2_2.png": {
+        "frame": {
+          "x": 54,
+          "y": 490,
+          "w": 42,
+          "h": 57
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 42,
+          "h": 57
+        },
+        "sourceSize": {
+          "w": 42,
+          "h": 57
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_6_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 547,
+          "w": 30,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_c_2_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 584,
+          "w": 2,
+          "h": 2
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 2
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 2
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_e_2_0.png": {
+        "frame": {
+          "x": 56,
+          "y": 584,
+          "w": 2,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_2_0.png": {
+        "frame": {
+          "x": 57,
+          "y": 160,
+          "w": 47,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 47,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 47,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_2_1.png": {
+        "frame": {
+          "x": 66,
+          "y": 0,
+          "w": 47,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 47,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 47,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_6_0.png": {
+        "frame": {
+          "x": 66,
+          "y": 56,
+          "w": 49,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_6_1.png": {
+        "frame": {
+          "x": 113,
+          "y": 0,
+          "w": 49,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_e_6_0.png": {
+        "frame": {
+          "x": 66,
+          "y": 109,
+          "w": 29,
+          "h": 47
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 29,
+          "h": 47
+        },
+        "sourceSize": {
+          "w": 29,
+          "h": 47
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_e_6_1.png": {
+        "frame": {
+          "x": 95,
+          "y": 109,
+          "w": 29,
+          "h": 47
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 29,
+          "h": 47
+        },
+        "sourceSize": {
+          "w": 29,
+          "h": 47
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_a_6_2.png": {
+        "frame": {
+          "x": 115,
+          "y": 53,
+          "w": 49,
+          "h": 53
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 53
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 53
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_e_6_2.png": {
+        "frame": {
+          "x": 162,
+          "y": 0,
+          "w": 29,
+          "h": 47
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 29,
+          "h": 47
+        },
+        "sourceSize": {
+          "w": 29,
+          "h": 47
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_c_2_1.png": {
+        "frame": {
+          "x": 57,
+          "y": 216,
+          "w": 33,
+          "h": 40
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 33,
+          "h": 40
+        },
+        "sourceSize": {
+          "w": 33,
+          "h": 40
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_c_2_2.png": {
+        "frame": {
+          "x": 57,
+          "y": 256,
+          "w": 33,
+          "h": 40
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 33,
+          "h": 40
+        },
+        "sourceSize": {
+          "w": 33,
+          "h": 40
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_6_1.png": {
+        "frame": {
+          "x": 57,
+          "y": 296,
+          "w": 30,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_6_2.png": {
+        "frame": {
+          "x": 57,
+          "y": 333,
+          "w": 30,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_2_0.png": {
+        "frame": {
+          "x": 87,
+          "y": 296,
+          "w": 28,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_2_1.png": {
+        "frame": {
+          "x": 87,
+          "y": 333,
+          "w": 28,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_2_2.png": {
+        "frame": {
+          "x": 115,
+          "y": 333,
+          "w": 28,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_c_6_1.png": {
+        "frame": {
+          "x": 143,
+          "y": 333,
+          "w": 34,
+          "h": 35
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 35
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 35
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_sd_2_0.png": {
+        "frame": {
+          "x": 90,
+          "y": 216,
+          "w": 54,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 54,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 54,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_2_0.png": {
+        "frame": {
+          "x": 90,
+          "y": 245,
+          "w": 22,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_6_0.png": {
+        "frame": {
+          "x": 90,
+          "y": 274,
+          "w": 43,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 43,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 43,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_2_1.png": {
+        "frame": {
+          "x": 112,
+          "y": 245,
+          "w": 22,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_icon_a.png": {
+        "frame": {
+          "x": 115,
+          "y": 293,
+          "w": 19,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 19,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 19,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_6_1.png": {
+        "frame": {
+          "x": 133,
+          "y": 274,
+          "w": 43,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 43,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 43,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_6_0.png": {
+        "frame": {
+          "x": 134,
+          "y": 245,
+          "w": 26,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_6_1.png": {
+        "frame": {
+          "x": 160,
+          "y": 245,
+          "w": 26,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_6_0.png": {
+        "frame": {
+          "x": 115,
+          "y": 322,
+          "w": 21,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_a_6_2.png": {
+        "frame": {
+          "x": 134,
+          "y": 293,
+          "w": 26,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_6_1.png": {
+        "frame": {
+          "x": 136,
+          "y": 321,
+          "w": 21,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_6_2.png": {
+        "frame": {
+          "x": 157,
+          "y": 321,
+          "w": 21,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 21,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 21,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_2_0.png": {
+        "frame": {
+          "x": 160,
+          "y": 293,
+          "w": 20,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 20,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 20,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_2_1.png": {
+        "frame": {
+          "x": 180,
+          "y": 293,
+          "w": 20,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 20,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 20,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_b_6_2.png": {
+        "frame": {
+          "x": 176,
+          "y": 273,
+          "w": 43,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 43,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 43,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_b_2_2.png": {
+        "frame": {
+          "x": 104,
+          "y": 156,
+          "w": 20,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 20,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 20,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_e_6_0.png": {
+        "frame": {
+          "x": 104,
+          "y": 184,
+          "w": 14,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_e_6_1.png": {
+        "frame": {
+          "x": 118,
+          "y": 184,
+          "w": 14,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_e_6_2.png": {
+        "frame": {
+          "x": 124,
+          "y": 106,
+          "w": 14,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_sd_2_0.png": {
+        "frame": {
+          "x": 124,
+          "y": 129,
+          "w": 28,
+          "h": 15
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 15
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 15
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_c_6_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 584,
+          "w": 2,
+          "h": 2
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 2
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 2
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_c_2_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 584,
+          "w": 2,
+          "h": 2
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 2
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 2
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_c_6_0.png": {
+        "frame": {
+          "x": 54,
+          "y": 584,
+          "w": 2,
+          "h": 2
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 2
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 2
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_32_d_2_2.png": {
+        "frame": {
+          "x": 90,
+          "y": 245,
+          "w": 22,
+          "h": 29
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 29
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 29
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_e_2_0.png": {
+        "frame": {
+          "x": 56,
+          "y": 584,
+          "w": 2,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 2,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_idol_voting_ch_64_d_2_2.png": {
+        "frame": {
+          "x": 57,
+          "y": 160,
+          "w": 47,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 47,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 47,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 219,
+        "h": 655
+      },
+      "scale": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+/* client/src/components/Game/UI/Notifications/Notifications.css */
+.notifications-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none; /* Damit Klicks auf darunterliegende Elemente möglich sind */
+}
+
+.notifications-container > * {
+    pointer-events: auto; /* Aber die Benachrichtigung selbst muss klickbar sein */
+}

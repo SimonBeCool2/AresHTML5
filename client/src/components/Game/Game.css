@@ -1,0 +1,75 @@
+/* client/src/components/Game/Game.css */
+.game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #2c3e50, #1a1a2e);
+}
+
+/* Drag Layer - unsichtbare Schicht für Drag */
+.drag-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 5;
+    cursor: grab;
+    background: transparent;
+}
+
+.drag-layer:active {
+    cursor: grabbing;
+}
+
+/* Room Container */
+#roomContainer {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: default;
+    transition: all 0.2s ease-out;
+    will-change: transform, left, top;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* Wichtig: Tiles, Avatare etc. müssen über dem Drag Layer liegen */
+.tile, .avatar, .furniture, .catalogItem-container, .item, .tab, .close, .button {
+    position: relative;
+    z-index: 20;
+    pointer-events: auto;
+}
+
+/* Zentrieren-Button Hover Effekt */
+.center-room-btn:hover {
+    background: rgba(0,0,0,0.9) !important;
+    transform: scale(1.05);
+}
+
+/* Zoom Button */
+#Zoomouts {
+    position: fixed;
+    left: 20px;
+    top: 132px;
+    z-index: 1000000;
+    cursor: pointer;
+}
+
+#Zoomout {
+    font-weight: 400;
+    font-size: 12px;
+    padding: 8px 15px;
+    color: #fff;
+    background: rgba(0,0,0,0.6);
+    border-radius: 8px;
+    backdrop-filter: blur(5px);
+    transition: all 0.2s;
+}
+
+#Zoomout:hover {
+    background: rgba(0,0,0,0.8);
+    transform: scale(1.05);
+}

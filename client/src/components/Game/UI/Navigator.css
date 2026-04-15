@@ -1,0 +1,424 @@
+/* client/src/components/Game/UI/Navigator.css */
+.nav {
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    width: 320px;
+    height: 470px;
+    background: #418db0;
+    border: 2px groove #69a4c0;
+    box-sizing: border-box;
+    border-radius: 5px;
+    text-align: center;
+    z-index: 200;
+    padding: 4px;
+    font-family: 'Volter', Arial, sans-serif;
+    font-size: 9px;
+}
+
+.nav button.close {
+    position: absolute;
+    top: 4px;
+    right: 2px;
+    width: 2em;
+    padding: 0;
+    color: #ffffff;
+    background: inherit;
+    border: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.nav h2 {
+    font: inherit;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.nav hr {
+    border: 1px solid #69a4c0;
+    border-bottom: none;
+    margin: 3px;
+}
+
+.nav .main_tab_container {
+    display: flex;
+    padding: 0 10px;
+}
+
+.nav .main_tab_container button {
+    background-color: #9fbdcc;
+    width: 100%;
+    height: 20px;
+    box-sizing: border-box;
+    border: 1px solid #3d5059;
+    border-radius: 5px 5px 0 0;
+    font: inherit;
+    color: #000000;
+    cursor: pointer;
+}
+
+.nav .main_tab_container button:hover,
+.nav .main_tab_container button.selected {
+    background: #ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+
+.nav .wrapper {
+    background-color: #ffffff;
+    border-radius: 5px;
+    height: 420px;
+    padding: 2px 8px;
+    box-sizing: border-box;
+    border: 1px solid #567483;
+    border-top: none;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav .wrapper .search_bar {
+    background-color: #cbcbcb;
+    border: 1px solid #979797;
+    border-radius: 5px;
+    height: 27px;
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+}
+
+.nav .wrapper .search_bar form {
+    margin: auto;
+    width: 100%;
+    display: flex;
+}
+
+.nav .wrapper .search_bar input {
+    margin: auto;
+    height: 17px;
+    width: 190px;
+    border: 1px solid #000000;
+    font: inherit;
+    padding: 0 5px;
+}
+
+.nav .wrapper .search_bar ::placeholder {
+    color: #555555;
+}
+
+.nav .wrapper .search_bar button,
+.nav .wrapper .more_rooms button {
+    margin: auto;
+    background: #ffffff;
+    border: 1px solid #000000;
+    height: 20px;
+    padding: 0 8px;
+    border-radius: 3px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.nav .wrapper .search_bar button:hover,
+.nav .wrapper .more_rooms button:hover {
+    background-color: #cbcbcb;
+}
+
+.nav .wrapper .more_rooms {
+    background-color: #cbcbcb;
+    border: 1px solid #979797;
+    border-radius: 5px;
+    height: 27px;
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+}
+
+.nav .wrapper .more_rooms .info {
+    display: flex;
+    margin: auto;
+    margin-left: 5px;
+}
+
+.nav .wrapper .more_rooms .info span {
+    color: #000000;
+    margin: auto 10px;
+}
+
+.nav .wrapper .more_rooms button {
+    margin: auto 10px auto auto;
+}
+
+.nav .wrapper .basic_rooms {
+    margin-top: 5px;
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav .wrapper .basic_rooms .room_button {
+    width: 100%;
+    height: 17px;
+    background: #dee4f2;
+    border: none;
+    font: inherit;
+    padding: 0 8px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav .wrapper .basic_rooms .room_button span {
+    width: 70%;
+    text-align: left;
+    margin: 0;
+    overflow: hidden;
+    color: #000000;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.nav .wrapper .basic_rooms .room_button .icons_container {
+    display: flex;
+    width: 30%;
+    justify-content: flex-end;
+    gap: 2px;
+}
+
+.nav .wrapper .basic_rooms .room_button .icons_container button
+ {
+    border: none;
+    background: none;
+    margin: 0;
+    padding: 0;
+    width: 34px;
+    height: 16px;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.nav .wrapper .basic_rooms .room_button .door_bell {
+    background-image: url('../../../../public/images/navigator/doormode_doorbell_small.png');
+    background-size: contain;
+}
+
+.nav .wrapper .basic_rooms .room_button .door_password {
+    background-image: url('../../../../public/images/navigator/doormode_password_small.png');
+    background-size: contain;
+}
+
+.nav .wrapper .basic_rooms .room_button .make_favourite {
+    background-image: url('../../../../public/images/navigator/make_favourite.png');
+    background-size: contain;
+}
+
+.nav .wrapper .basic_rooms .room_button .make_favourite.favourite,
+.nav .wrapper .basic_rooms .room_button .make_favourite:hover {
+    background-image: url('../../../../public/images/navigator/favourite.png');
+}
+
+.nav .wrapper .basic_rooms .room_button .usercount {
+    font: inherit;
+    text-align: center;
+    color: #ffffff;
+    width: 34px;
+    height: 13px;
+    background-size: cover;
+    line-height: 13px;
+    font-size: 8px;
+    background-repeat: no-repeat;
+}
+
+.nav .wrapper .basic_rooms .room_button .usercount.g {
+    background-image: url('../../../../public/images/navigator/usercount_fixed_g.png');
+}
+.nav .wrapper .basic_rooms .room_button .usercount.o,
+.nav .wrapper .basic_rooms .room_button .usercount.y {
+    background-image: url('../../../../public/images/navigator/usercount_fixed_g.png');
+}
+.nav .wrapper .basic_rooms .room_button .usercount.r {
+    background-image: url('../../../../public/images/navigator/usercount_fixed_r.png');
+}
+
+.nav .wrapper .basic_rooms p {
+    margin: auto;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+}
+
+.nav .wrapper .basic_rooms .room_button:nth-child(even) {
+    background: #ffffff;
+}
+
+.nav .wrapper .basic_rooms .room_button:hover,
+.nav .wrapper .basic_rooms .room_button:nth-child(even):hover {
+    background: #a2d6ea;
+}
+
+/* Scrollbar (optional) */
+.nav .wrapper .basic_rooms::-webkit-scrollbar {
+    width: 6px;
+}
+.nav .wrapper .basic_rooms::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+.nav .wrapper .basic_rooms::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.createroom {
+    position: absolute;
+    left: 20px;
+    right: 0;
+    top: 15px;
+    height: 440px;
+    width: 320px;
+    background: #418db0;
+    border: 2px groove #69a4c0;
+    box-sizing: border-box;
+    border-radius: 5px;
+    text-align: center;
+    z-index: 200;
+    padding: 4px;
+    font-family: 'Volter', Arial, sans-serif;
+    font-size: 9px;
+}
+
+.createroom button.close {
+    position: absolute;
+    top: 4px;
+    right: 2px;
+    width: 2em;
+    padding: 0;
+    color: #ffffff;
+    background: inherit;
+    border: none;
+    font: inherit;
+}
+
+.createroom h2 {
+    font: inherit;
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+.createroom hr {
+    border: 1px solid #69a4c0;
+    border-bottom: none;
+    margin: 3px;
+}
+
+.createroom .wrapper {
+    background-color: #ffffff;
+    border-radius: 5px;
+    height: 390px;
+    padding: 2px 8px;
+    box-sizing: border-box;
+    border: 1px solid #567483;
+    border-top: none;
+}
+
+.createroom .wrapper h2 {
+    font: inherit;
+    text-align: left;
+    font-weight: bold;
+    color: #000000;
+    margin-top: 3px;
+}
+
+.createroom .wrapper .grid {
+    width: 100%;
+    height: 290px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    margin-top: 5px;
+}
+
+.createroom .wrapper .grid button {
+    width: 133px;
+    height: 95px;
+    background: #cbcbcb;
+    border: 1px solid #979797;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin: 1px;
+    font: inherit;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+}
+
+.createroom .wrapper .grid button.selected, .createroom .wrapper .grid button:hover {
+    background: #6e8184;
+}
+
+.createroom .wrapper .grid button img {
+    object-fit: none;
+    margin: auto;
+}
+
+.createroom .wrapper .grid button .tile_count {
+    position: absolute;
+    bottom: 3px;
+    display: flex;
+    width: 80%;
+}
+
+.createroom .wrapper .grid button .tile_count span {
+    margin: auto;
+}
+
+.createroom .wrapper .grid button .tile_count img {
+    margin: auto;
+}
+
+.createroom .wrapper form {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.createroom .wrapper form input {
+    width: 100%;
+    background: none;
+    font: inherit;
+    margin-top: 5px;
+    height: 20px;
+    border: 1px solid #000000;
+    box-sizing: border-box;
+    padding: 5px;
+}
+
+.createroom .wrapper form ::placeholder {
+    color: #777777;
+}
+
+.createroom .wrapper form .button_container {
+    width: 100%;
+    display: flex;
+    margin-top: 7px;
+}
+
+.createroom .wrapper form .button_container button {
+    margin: auto;
+    background: none;
+    border: 1px solid #000000;
+    border-radius: 3px;
+    height: 20px;
+    font: inherit;
+    padding: 0 8px;
+}
+
+.createroom .wrapper form .button_container button:hover {
+    background-color: #cbcbcb;
+}

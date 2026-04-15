@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "arabian_wall_64_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 181
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_64_b_2_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 181,
+        "w": 69,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 181
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 362,
+        "w": 62,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 135
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_32_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 497,
+        "w": 35,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 91
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_32_b_2_1.png": {
+      "frame": {
+        "x": 0,
+        "y": 588,
+        "w": 35,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 35,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 35,
+        "h": 91
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_32_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 679,
+        "w": 30,
+        "h": 69
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 69
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 69
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "arabian_wall_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 748,
+        "w": 12,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 69,
+      "h": 780
+    },
+    "scale": 1
+  }
+}

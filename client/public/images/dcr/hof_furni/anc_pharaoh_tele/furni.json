@@ -1,0 +1,655 @@
+{
+  "assets": {
+    "anc_pharaoh_tele_64_a_2_0": {
+      "name": "anc_pharaoh_tele_64_a_2_0",
+      "x": 42,
+      "y": 122,
+      "exists": true
+    },
+    "anc_pharaoh_tele_64_b_2_0": {
+      "name": "anc_pharaoh_tele_64_b_2_0",
+      "x": 35,
+      "y": 103,
+      "exists": true
+    },
+    "anc_pharaoh_tele_64_c_2_0": {
+      "name": "anc_pharaoh_tele_64_c_2_0",
+      "x": 17,
+      "y": 110,
+      "exists": true
+    },
+    "anc_pharaoh_tele_64_c_2_1": {
+      "name": "anc_pharaoh_tele_64_c_2_1",
+      "x": -15,
+      "y": 109,
+      "exists": true
+    },
+    "anc_pharaoh_tele_64_c_2_2": {
+      "name": "anc_pharaoh_tele_64_c_2_2",
+      "x": 17,
+      "y": 110,
+      "exists": true
+    },
+    "anc_pharaoh_tele_32_a_2_0": {
+      "name": "anc_pharaoh_tele_32_a_2_0",
+      "x": 22,
+      "y": 61,
+      "exists": true
+    },
+    "anc_pharaoh_tele_32_b_2_0": {
+      "name": "anc_pharaoh_tele_32_b_2_0",
+      "x": 19,
+      "y": 51,
+      "exists": true
+    },
+    "anc_pharaoh_tele_32_c_2_0": {
+      "name": "anc_pharaoh_tele_32_c_2_0",
+      "x": 10,
+      "y": 55,
+      "exists": true
+    },
+    "anc_pharaoh_tele_32_c_2_1": {
+      "name": "anc_pharaoh_tele_32_c_2_1",
+      "x": -7,
+      "y": 54,
+      "exists": true
+    },
+    "anc_pharaoh_tele_32_c_2_2": {
+      "name": "anc_pharaoh_tele_32_c_2_2",
+      "x": 10,
+      "y": 55,
+      "exists": true
+    },
+    "anc_pharaoh_tele_icon_a": {
+      "name": "anc_pharaoh_tele_icon_a",
+      "x": 9,
+      "y": 15,
+      "exists": true
+    },
+    "anc_pharaoh_tele_64_a_4_0": {
+      "name": "anc_pharaoh_tele_64_a_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_64_a_2_0",
+      "x": 42,
+      "y": 122,
+      "exists": false
+    },
+    "anc_pharaoh_tele_64_b_4_0": {
+      "name": "anc_pharaoh_tele_64_b_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_64_b_2_0",
+      "x": 35,
+      "y": 103,
+      "exists": false
+    },
+    "anc_pharaoh_tele_64_c_4_0": {
+      "name": "anc_pharaoh_tele_64_c_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_64_c_2_0",
+      "x": 17,
+      "y": 110,
+      "exists": false
+    },
+    "anc_pharaoh_tele_64_c_4_1": {
+      "name": "anc_pharaoh_tele_64_c_4_1",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_64_c_2_1",
+      "x": -15,
+      "y": 109,
+      "exists": false
+    },
+    "anc_pharaoh_tele_64_c_4_2": {
+      "name": "anc_pharaoh_tele_64_c_4_2",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_64_c_2_2",
+      "x": 17,
+      "y": 110,
+      "exists": false
+    },
+    "anc_pharaoh_tele_32_a_4_0": {
+      "name": "anc_pharaoh_tele_32_a_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_32_a_2_0",
+      "x": 22,
+      "y": 61,
+      "exists": false
+    },
+    "anc_pharaoh_tele_32_b_4_0": {
+      "name": "anc_pharaoh_tele_32_b_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_32_b_2_0",
+      "x": 19,
+      "y": 51,
+      "exists": false
+    },
+    "anc_pharaoh_tele_32_c_4_0": {
+      "name": "anc_pharaoh_tele_32_c_4_0",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_32_c_2_0",
+      "x": 10,
+      "y": 55,
+      "exists": false
+    },
+    "anc_pharaoh_tele_32_c_4_1": {
+      "name": "anc_pharaoh_tele_32_c_4_1",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_32_c_2_1",
+      "x": -7,
+      "y": 54,
+      "exists": false
+    },
+    "anc_pharaoh_tele_32_c_4_2": {
+      "name": "anc_pharaoh_tele_32_c_4_2",
+      "flipH": 1,
+      "source": "anc_pharaoh_tele_32_c_2_2",
+      "x": 10,
+      "y": 55,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0.1
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -1
+        },
+        {
+          "layerId": 1,
+          "z": 200
+        },
+        {
+          "layerId": 2,
+          "z": 220
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": []
+            },
+            {
+              "layerId": 1,
+              "frameSequence": []
+            },
+            {
+              "layerId": 2,
+              "frameSequence": []
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -1
+        },
+        {
+          "layerId": 1,
+          "z": 200
+        },
+        {
+          "layerId": 2,
+          "z": 220
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "anc_pharaoh_tele",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "anc_pharaoh_tele_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 134
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 134
+        },
+        "sourceSize": {
+          "w": 74,
+          "h": 134
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_64_c_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 134,
+          "w": 46,
+          "h": 125
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 46,
+          "h": 125
+        },
+        "sourceSize": {
+          "w": 46,
+          "h": 125
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_64_c_2_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 259,
+          "w": 46,
+          "h": 125
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 46,
+          "h": 125
+        },
+        "sourceSize": {
+          "w": 46,
+          "h": 125
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_64_b_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 384,
+          "w": 28,
+          "h": 111
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 28,
+          "h": 111
+        },
+        "sourceSize": {
+          "w": 28,
+          "h": 111
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_64_c_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 495,
+          "w": 24,
+          "h": 110
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 110
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 110
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 605,
+          "w": 39,
+          "h": 73
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 39,
+          "h": 73
+        },
+        "sourceSize": {
+          "w": 39,
+          "h": 73
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_32_c_2_0.png": {
+        "frame": {
+          "x": 24,
+          "y": 495,
+          "w": 24,
+          "h": 63
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 63
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 63
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_icon_a.png": {
+        "frame": {
+          "x": 24,
+          "y": 558,
+          "w": 18,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 18,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 18,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_32_c_2_2.png": {
+        "frame": {
+          "x": 28,
+          "y": 384,
+          "w": 24,
+          "h": 63
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 63
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 63
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_32_b_2_0.png": {
+        "frame": {
+          "x": 46,
+          "y": 134,
+          "w": 13,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 13,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 13,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "anc_pharaoh_tele_32_c_2_1.png": {
+        "frame": {
+          "x": 46,
+          "y": 190,
+          "w": 13,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 13,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 13,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 74,
+        "h": 678
+      },
+      "scale": 1
+    }
+  }
+}

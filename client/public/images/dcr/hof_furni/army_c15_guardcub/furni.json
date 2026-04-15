@@ -1,0 +1,315 @@
+{
+  "assets": {
+    "army_c15_guardcub_64_a_4_0": {
+      "name": "army_c15_guardcub_64_a_4_0",
+      "x": 25,
+      "y": 81,
+      "exists": true
+    },
+    "army_c15_guardcub_64_b_4_0": {
+      "name": "army_c15_guardcub_64_b_4_0",
+      "x": -2,
+      "y": 81,
+      "exists": true
+    },
+    "army_c15_guardcub_64_b_4_1": {
+      "name": "army_c15_guardcub_64_b_4_1",
+      "x": -2,
+      "y": 81,
+      "exists": true
+    },
+    "army_c15_guardcub_64_c_4_0": {
+      "name": "army_c15_guardcub_64_c_4_0",
+      "x": 38,
+      "y": 136,
+      "exists": true
+    },
+    "army_c15_guardcub_icon_a": {
+      "name": "army_c15_guardcub_icon_a",
+      "x": 7,
+      "y": 14,
+      "exists": true
+    },
+    "army_c15_guardcub_64_a_2_0": {
+      "name": "army_c15_guardcub_64_a_2_0",
+      "flipH": 1,
+      "source": "army_c15_guardcub_64_a_4_0",
+      "x": 25,
+      "y": 81,
+      "exists": false
+    },
+    "army_c15_guardcub_64_b_2_0": {
+      "name": "army_c15_guardcub_64_b_2_0",
+      "flipH": 1,
+      "source": "army_c15_guardcub_64_b_4_0",
+      "x": -2,
+      "y": 81,
+      "exists": false
+    },
+    "army_c15_guardcub_64_b_2_1": {
+      "name": "army_c15_guardcub_64_b_2_1",
+      "flipH": 1,
+      "source": "army_c15_guardcub_64_b_4_1",
+      "x": -2,
+      "y": 81,
+      "exists": false
+    },
+    "army_c15_guardcub_64_c_2_0": {
+      "name": "army_c15_guardcub_64_c_2_0",
+      "flipH": 1,
+      "source": "army_c15_guardcub_64_c_4_0",
+      "x": 38,
+      "y": 136,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 0.78
+    },
+    "directions": [
+      180,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1
+        },
+        {
+          "layerId": 2,
+          "z": 500
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "army_c15_guardcub",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_guardcub_64_c_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 76,
+          "h": 154
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 76,
+          "h": 154
+        },
+        "sourceSize": {
+          "w": 76,
+          "h": 154
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_guardcub_64_a_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 154,
+          "w": 51,
+          "h": 59
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 51,
+          "h": 59
+        },
+        "sourceSize": {
+          "w": 51,
+          "h": 59
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_guardcub_64_b_4_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 213,
+          "w": 24,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_guardcub_64_b_4_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 269,
+          "w": 24,
+          "h": 56
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 24,
+          "h": 56
+        },
+        "sourceSize": {
+          "w": 24,
+          "h": 56
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_guardcub_icon_a.png": {
+        "frame": {
+          "x": 0,
+          "y": 325,
+          "w": 16,
+          "h": 30
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 30
+        },
+        "sourceSize": {
+          "w": 16,
+          "h": 30
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 76,
+        "h": 355
+      },
+      "scale": 1
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "frames": {
+    "anc_talltree_64_c_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 484
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 322,
+        "h": 484
+      },
+      "sourceSize": {
+        "w": 322,
+        "h": 484
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_32_c_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 484,
+        "w": 161,
+        "h": 228
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 161,
+        "h": 228
+      },
+      "sourceSize": {
+        "w": 161,
+        "h": 228
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_64_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 712,
+        "w": 63,
+        "h": 134
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 63,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 134
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_32_b_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 846,
+        "w": 32,
+        "h": 67
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 67
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 67
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 913,
+        "w": 103,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 49
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_icon_a.png": {
+      "frame": {
+        "x": 32,
+        "y": 846,
+        "w": 18,
+        "h": 31
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 18,
+        "h": 31
+      },
+      "sourceSize": {
+        "w": 18,
+        "h": 31
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "anc_talltree_32_a_2_0.png": {
+      "frame": {
+        "x": 32,
+        "y": 877,
+        "w": 51,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 51,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 51,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 322,
+      "h": 962
+    },
+    "scale": 1
+  }
+}

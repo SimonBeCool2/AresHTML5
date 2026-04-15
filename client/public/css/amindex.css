@@ -1,0 +1,156 @@
+body{
+    background: #f4f4f4;
+    margin: 0 auto;
+    font-family:  Open Sans;
+    font-size:  14px;
+}
+.header{
+    height: 320px;
+    width:100%;
+    background: #21a2b9;
+    box-shadow: 0px 4px 0px 0px rgba(0, 0, 0, 0.07);
+}
+#frame{
+    height:auto;
+    width:760px;
+    margin:0 auto;
+    position:relative;
+    z-index: 3;
+    top:-24%;
+}
+#frame .logo{
+    height: 72px;
+    width: 100%;
+    background: url(../images/little.png)center;
+    background-repeat:  no-repeat;
+    margin-top: 11px;
+    margin-bottom: 15px;
+}
+#frame .head-box{
+    height: 79px;
+    width: 100%;
+    background:#fff;
+    border-radius:3px;
+    float:left;
+    box-shadow: 0px 1px 2px #00000042;
+}
+#frame .content-box{
+    height: 380px;
+    width: 100%;
+    background:#fff;
+    border-radius:3px;
+    float:left;
+    margin-top: 10px;
+    box-shadow: 0px 1px 2px #00000042;
+}
+#frame .content-box .left{
+    height: 380px;
+    width: 306px;
+    float:left;
+}
+#frame .content-box .right{
+    height: 380px;
+    width: 442px;
+    float:left;
+    margin-left: 12px;
+}
+#frame .content-box .right .regright{
+    background: url(../images/rightimg.PNG) center;
+    float:left;
+    height: 355px;
+    width:100%;
+}
+#frame .content-box .left i {
+    float: left;
+    position: relative;
+    z-index: 2;
+    margin-top: 27px;
+    left: -250px;
+    color: #d8dada;
+    font-weight: 400;
+    font-size: 16px;
+}
+#frame .content-box .left .input{
+    background: #f1f4f5;
+    border: 2px solid #00000003;
+    height: 40px;
+    width: 265px;
+    margin-top: 15px;
+    margin-left: 20px;
+    border-radius: 3px;
+    float:left;
+    font-family: Open Sans;
+    color: #9a9a9a;
+    padding: 0px 40px;
+}
+#frame .content-box .left .subinput{
+    background: #50aa6c;
+    border: 2px solid #00000003;
+    height: 40px;
+    width: 265px;
+    margin-top: 15px;
+    margin-left: 20px;
+    border-radius: 1px;
+    float:left;
+    font-family: Open Sans;
+    font-weight: 600;
+    color: #fff;
+    box-shadow: 0px 0px 0px 3px rgba(0, 0, 0, 0.07);
+}
+#frame .content-box .left .regimg{
+    float:left;
+    background:url(../images/reg.png);
+    height: 99px;
+    width:100%;
+    background-repeat:  no-repeat;
+}
+#frame .head-box .input{
+    background: #f1f4f5;
+    border: 2px solid #00000003;
+    height: 40px;
+    width: 265px;
+    margin-top: 21px;
+    margin-left: 20px;
+    border-radius: 3px;
+    padding: 0px 40px;
+    float:left;
+    color: #9a9a9a;
+    font-family: Open Sans;
+}
+#frame .head-box .inputpw{
+    background: #f1f4f5;
+    border: 2px solid #00000003;
+    height: 40px;
+    width: 265px;
+    margin-top: 21px;
+    margin-left: 0px;
+    border-radius: 3px;
+    float: left;
+    padding: 0px 40px;
+    color: #9a9a9a;
+    font-family: Open Sans;
+}
+#frame .head-box i{
+    float:left;
+    position:relative;
+    z-index:2;
+    margin-top: 33px;
+    left:-250px;
+    color: #d8dada;
+    font-weight:400;
+    font-size: 16px;
+}
+#frame .head-box .inputsub{
+    background: #50aa6c;
+    border: 2px solid #50aa6c;
+    height: 39px;
+    width: 165px;
+    margin-top: 21px;
+    margin-left: 5px;
+    border-radius: 1px;
+    font-family:  Open Sans;
+    font-weight: 600;
+    color: #fff;
+    float:left;
+    box-shadow: 0px 0px 0px 3px rgba(0, 0, 0, 0.03);
+}

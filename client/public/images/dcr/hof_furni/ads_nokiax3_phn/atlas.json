@@ -1,0 +1,87 @@
+{
+  "frames": {
+    "ads_nokiax3_phn_64_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 136
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_phn_32_a_2_0.png": {
+      "frame": {
+        "x": 0,
+        "y": 136,
+        "w": 26,
+        "h": 69
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 69
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 69
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "ads_nokiax3_phn_icon_a.png": {
+      "frame": {
+        "x": 0,
+        "y": 205,
+        "w": 11,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 11,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 11,
+        "h": 30
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  },
+  "meta": {
+    "app": "http://github.com/odrick/free-tex-packer-core",
+    "version": "0.3.2",
+    "image": "pack-result.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 50,
+      "h": 235
+    },
+    "scale": 1
+  }
+}

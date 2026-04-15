@@ -1,0 +1,884 @@
+{
+  "assets": {
+    "ads_calip_chair_64_a_0_0": {
+      "name": "ads_calip_chair_64_a_0_0",
+      "source": "ads_calip_chair_64_a_2_0",
+      "x": 37,
+      "y": 25,
+      "exists": false
+    },
+    "ads_calip_chair_64_a_2_0": {
+      "name": "ads_calip_chair_64_a_2_0",
+      "x": 37,
+      "y": 25,
+      "exists": true
+    },
+    "ads_calip_chair_64_a_4_0": {
+      "name": "ads_calip_chair_64_a_4_0",
+      "source": "ads_calip_chair_64_a_2_0",
+      "x": 37,
+      "y": 25,
+      "exists": false
+    },
+    "ads_calip_chair_64_a_6_0": {
+      "name": "ads_calip_chair_64_a_6_0",
+      "source": "ads_calip_chair_64_a_2_0",
+      "x": 37,
+      "y": 25,
+      "exists": false
+    },
+    "ads_calip_chair_64_b_0_0": {
+      "name": "ads_calip_chair_64_b_0_0",
+      "x": 11,
+      "y": 41,
+      "exists": true
+    },
+    "ads_calip_chair_64_b_2_0": {
+      "name": "ads_calip_chair_64_b_2_0",
+      "x": 36,
+      "y": 59,
+      "exists": true
+    },
+    "ads_calip_chair_64_b_4_0": {
+      "name": "ads_calip_chair_64_b_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_b_2_0",
+      "x": 36,
+      "y": 59,
+      "exists": false
+    },
+    "ads_calip_chair_64_b_6_0": {
+      "name": "ads_calip_chair_64_b_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_b_0_0",
+      "x": 11,
+      "y": 41,
+      "exists": false
+    },
+    "ads_calip_chair_64_c_0_0": {
+      "name": "ads_calip_chair_64_c_0_0",
+      "x": 37,
+      "y": 47,
+      "exists": true
+    },
+    "ads_calip_chair_64_c_2_0": {
+      "name": "ads_calip_chair_64_c_2_0",
+      "x": 37,
+      "y": 60,
+      "exists": true
+    },
+    "ads_calip_chair_64_c_4_0": {
+      "name": "ads_calip_chair_64_c_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_c_2_0",
+      "x": 37,
+      "y": 60,
+      "exists": false
+    },
+    "ads_calip_chair_64_c_6_0": {
+      "name": "ads_calip_chair_64_c_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_c_0_0",
+      "x": 37,
+      "y": 47,
+      "exists": false
+    },
+    "ads_calip_chair_64_d_0_0": {
+      "name": "ads_calip_chair_64_d_0_0",
+      "x": 36,
+      "y": 46,
+      "exists": true
+    },
+    "ads_calip_chair_64_d_2_0": {
+      "name": "ads_calip_chair_64_d_2_0",
+      "x": 36,
+      "y": 26,
+      "exists": true
+    },
+    "ads_calip_chair_64_d_4_0": {
+      "name": "ads_calip_chair_64_d_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_d_2_0",
+      "x": 36,
+      "y": 26,
+      "exists": false
+    },
+    "ads_calip_chair_64_d_6_0": {
+      "name": "ads_calip_chair_64_d_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_d_0_0",
+      "x": 36,
+      "y": 46,
+      "exists": false
+    },
+    "ads_calip_chair_64_e_0_0": {
+      "name": "ads_calip_chair_64_e_0_0",
+      "x": 11,
+      "y": 42,
+      "exists": true
+    },
+    "ads_calip_chair_64_e_2_0": {
+      "name": "ads_calip_chair_64_e_2_0",
+      "x": 35,
+      "y": 59,
+      "exists": true
+    },
+    "ads_calip_chair_64_e_4_0": {
+      "name": "ads_calip_chair_64_e_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_e_2_0",
+      "x": 35,
+      "y": 59,
+      "exists": false
+    },
+    "ads_calip_chair_64_e_6_0": {
+      "name": "ads_calip_chair_64_e_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_64_e_0_0",
+      "x": 11,
+      "y": 42,
+      "exists": false
+    },
+    "ads_calip_chair_64_sd_0_0": {
+      "name": "ads_calip_chair_64_sd_0_0",
+      "x": 36,
+      "y": 20,
+      "exists": true
+    },
+    "ads_calip_chair_64_sd_2_0": {
+      "name": "ads_calip_chair_64_sd_2_0",
+      "source": "ads_calip_chair_64_sd_0_0",
+      "x": 36,
+      "y": 20,
+      "exists": false
+    },
+    "ads_calip_chair_64_sd_4_0": {
+      "name": "ads_calip_chair_64_sd_4_0",
+      "source": "ads_calip_chair_64_sd_0_0",
+      "x": 36,
+      "y": 20,
+      "exists": false
+    },
+    "ads_calip_chair_64_sd_6_0": {
+      "name": "ads_calip_chair_64_sd_6_0",
+      "source": "ads_calip_chair_64_sd_0_0",
+      "x": 36,
+      "y": 20,
+      "exists": false
+    },
+    "ads_calip_chair_icon_a": {
+      "name": "ads_calip_chair_icon_a",
+      "x": -8,
+      "y": -7,
+      "exists": true
+    },
+    "ads_calip_chair_32_a_0_0": {
+      "name": "ads_calip_chair_32_a_0_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_a_2_0",
+      "x": 18,
+      "y": 12,
+      "exists": false
+    },
+    "ads_calip_chair_32_a_2_0": {
+      "name": "ads_calip_chair_32_a_2_0",
+      "x": 18,
+      "y": 12,
+      "exists": true
+    },
+    "ads_calip_chair_32_a_4_0": {
+      "name": "ads_calip_chair_32_a_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_a_2_0",
+      "x": 18,
+      "y": 12,
+      "exists": false
+    },
+    "ads_calip_chair_32_a_6_0": {
+      "name": "ads_calip_chair_32_a_6_0",
+      "source": "ads_calip_chair_32_a_2_0",
+      "x": 18,
+      "y": 12,
+      "exists": false
+    },
+    "ads_calip_chair_32_b_0_0": {
+      "name": "ads_calip_chair_32_b_0_0",
+      "x": 6,
+      "y": 19,
+      "exists": true
+    },
+    "ads_calip_chair_32_b_2_0": {
+      "name": "ads_calip_chair_32_b_2_0",
+      "x": 17,
+      "y": 29,
+      "exists": true
+    },
+    "ads_calip_chair_32_b_4_0": {
+      "name": "ads_calip_chair_32_b_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_b_2_0",
+      "x": 17,
+      "y": 29,
+      "exists": false
+    },
+    "ads_calip_chair_32_b_6_0": {
+      "name": "ads_calip_chair_32_b_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_b_0_0",
+      "x": 6,
+      "y": 19,
+      "exists": false
+    },
+    "ads_calip_chair_32_c_0_0": {
+      "name": "ads_calip_chair_32_c_0_0",
+      "x": 19,
+      "y": 24,
+      "exists": true
+    },
+    "ads_calip_chair_32_c_2_0": {
+      "name": "ads_calip_chair_32_c_2_0",
+      "x": 18,
+      "y": 30,
+      "exists": true
+    },
+    "ads_calip_chair_32_c_4_0": {
+      "name": "ads_calip_chair_32_c_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_c_2_0",
+      "x": 18,
+      "y": 30,
+      "exists": false
+    },
+    "ads_calip_chair_32_c_6_0": {
+      "name": "ads_calip_chair_32_c_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_c_0_0",
+      "x": 19,
+      "y": 24,
+      "exists": false
+    },
+    "ads_calip_chair_32_d_0_0": {
+      "name": "ads_calip_chair_32_d_0_0",
+      "x": 18,
+      "y": 23,
+      "exists": true
+    },
+    "ads_calip_chair_32_d_2_0": {
+      "name": "ads_calip_chair_32_d_2_0",
+      "x": 12,
+      "y": 11,
+      "exists": true
+    },
+    "ads_calip_chair_32_d_4_0": {
+      "name": "ads_calip_chair_32_d_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_d_2_0",
+      "x": 12,
+      "y": 11,
+      "exists": false
+    },
+    "ads_calip_chair_32_d_6_0": {
+      "name": "ads_calip_chair_32_d_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_d_0_0",
+      "x": 18,
+      "y": 23,
+      "exists": false
+    },
+    "ads_calip_chair_32_e_0_0": {
+      "name": "ads_calip_chair_32_e_0_0",
+      "x": 6,
+      "y": 19,
+      "exists": true
+    },
+    "ads_calip_chair_32_e_2_0": {
+      "name": "ads_calip_chair_32_e_2_0",
+      "x": 17,
+      "y": 29,
+      "exists": true
+    },
+    "ads_calip_chair_32_e_4_0": {
+      "name": "ads_calip_chair_32_e_4_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_e_2_0",
+      "x": 17,
+      "y": 29,
+      "exists": false
+    },
+    "ads_calip_chair_32_e_6_0": {
+      "name": "ads_calip_chair_32_e_6_0",
+      "flipH": 1,
+      "source": "ads_calip_chair_32_e_0_0",
+      "x": 6,
+      "y": 19,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "directions": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {
+        "0": []
+      }
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 5,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 191
+        },
+        {
+          "layerId": 3,
+          "alpha": 191,
+          "z": 50
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 5,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": [],
+        "4": [],
+        "6": []
+      },
+      "layers": [
+        {
+          "layerId": 1,
+          "alpha": 191
+        },
+        {
+          "layerId": 3,
+          "alpha": 191,
+          "z": 50
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_calip_chair",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_calip_chair_64_c_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 64
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 64
+        },
+        "sourceSize": {
+          "w": 74,
+          "h": 64
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_c_0_0.png": {
+        "frame": {
+          "x": 74,
+          "y": 0,
+          "w": 74,
+          "h": 63
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 63
+        },
+        "sourceSize": {
+          "w": 74,
+          "h": 63
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_a_2_0.png": {
+        "frame": {
+          "x": 148,
+          "y": 0,
+          "w": 74,
+          "h": 41
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 74,
+          "h": 41
+        },
+        "sourceSize": {
+          "w": 74,
+          "h": 41
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_sd_0_0.png": {
+        "frame": {
+          "x": 222,
+          "y": 0,
+          "w": 73,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 73,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 73,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_b_2_0.png": {
+        "frame": {
+          "x": 295,
+          "y": 0,
+          "w": 72,
+          "h": 67
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 67
+        },
+        "sourceSize": {
+          "w": 72,
+          "h": 67
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_d_0_0.png": {
+        "frame": {
+          "x": 222,
+          "y": 37,
+          "w": 72,
+          "h": 54
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 54
+        },
+        "sourceSize": {
+          "w": 72,
+          "h": 54
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_e_2_0.png": {
+        "frame": {
+          "x": 148,
+          "y": 41,
+          "w": 71,
+          "h": 66
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 71,
+          "h": 66
+        },
+        "sourceSize": {
+          "w": 71,
+          "h": 66
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_d_2_0.png": {
+        "frame": {
+          "x": 74,
+          "y": 63,
+          "w": 44,
+          "h": 25
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 25
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 25
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_icon_a.png": {
+        "frame": {
+          "x": 118,
+          "y": 63,
+          "w": 30,
+          "h": 31
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 30,
+          "h": 31
+        },
+        "sourceSize": {
+          "w": 30,
+          "h": 31
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_c_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 64,
+          "w": 37,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 37,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 37,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_c_0_0.png": {
+        "frame": {
+          "x": 37,
+          "y": 64,
+          "w": 37,
+          "h": 28
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 37,
+          "h": 28
+        },
+        "sourceSize": {
+          "w": 37,
+          "h": 28
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_a_2_0.png": {
+        "frame": {
+          "x": 74,
+          "y": 88,
+          "w": 37,
+          "h": 20
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 37,
+          "h": 20
+        },
+        "sourceSize": {
+          "w": 37,
+          "h": 20
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_b_2_0.png": {
+        "frame": {
+          "x": 37,
+          "y": 94,
+          "w": 35,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_d_0_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 97,
+          "w": 35,
+          "h": 27
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 27
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 27
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_e_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 124,
+          "w": 32,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 32,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_b_0_0.png": {
+        "frame": {
+          "x": 111,
+          "y": 94,
+          "w": 27,
+          "h": 19
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 27,
+          "h": 19
+        },
+        "sourceSize": {
+          "w": 27,
+          "h": 19
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_64_e_0_0.png": {
+        "frame": {
+          "x": 72,
+          "y": 108,
+          "w": 27,
+          "h": 17
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 27,
+          "h": 17
+        },
+        "sourceSize": {
+          "w": 27,
+          "h": 17
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_b_0_0.png": {
+        "frame": {
+          "x": 99,
+          "y": 108,
+          "w": 12,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 12,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 12,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_d_2_0.png": {
+        "frame": {
+          "x": 367,
+          "y": 0,
+          "w": 17,
+          "h": 11
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 17,
+          "h": 11
+        },
+        "sourceSize": {
+          "w": 17,
+          "h": 11
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_calip_chair_32_e_0_0.png": {
+        "frame": {
+          "x": 384,
+          "y": 0,
+          "w": 11,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 11,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 11,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 395,
+        "h": 157
+      },
+      "scale": 1
+    }
+  }
+}

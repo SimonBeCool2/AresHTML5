@@ -1,0 +1,253 @@
+{
+  "assets": {
+    "ads_r7logo_icon_a": {
+      "name": "ads_r7logo_icon_a",
+      "x": 12,
+      "y": 8,
+      "exists": true
+    },
+    "ads_r7logo_64_a_2_sd": {
+      "name": "ads_r7logo_64_a_2_sd",
+      "x": 43,
+      "y": 29,
+      "exists": true
+    },
+    "ads_r7logo_64_a_2_0": {
+      "name": "ads_r7logo_64_a_2_0",
+      "x": 43,
+      "y": 115,
+      "exists": true
+    },
+    "ads_r7logo_32_a_2_sd": {
+      "name": "ads_r7logo_32_a_2_sd",
+      "x": 26,
+      "y": 10,
+      "exists": true
+    },
+    "ads_r7logo_32_a_2_0": {
+      "name": "ads_r7logo_32_a_2_0",
+      "x": 26,
+      "y": 55,
+      "exists": true
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 0.1,
+      "y": 0.2,
+      "z": 0.1
+    },
+    "directions": [
+      90,
+      180
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        }
+      ]
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 64,
+      "directions": {
+        "2": [],
+        "4": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0,
+          "z": -3000
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_basic",
+    "type": "ads_r7logo",
+    "visualization": "furniture_static"
+  },
+  "atlas": {
+    "frames": {
+      "ads_r7logo_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 95,
+          "h": 132
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 95,
+          "h": 132
+        },
+        "sourceSize": {
+          "w": 95,
+          "h": 132
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_r7logo_32_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 132,
+          "w": 49,
+          "h": 67
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 67
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 67
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_r7logo_64_a_2_sd.png": {
+        "frame": {
+          "x": 0,
+          "y": 199,
+          "w": 78,
+          "h": 49
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 78,
+          "h": 49
+        },
+        "sourceSize": {
+          "w": 78,
+          "h": 49
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_r7logo_32_a_2_sd.png": {
+        "frame": {
+          "x": 49,
+          "y": 132,
+          "w": 39,
+          "h": 24
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 39,
+          "h": 24
+        },
+        "sourceSize": {
+          "w": 39,
+          "h": 24
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "ads_r7logo_icon_a.png": {
+        "frame": {
+          "x": 49,
+          "y": 156,
+          "w": 25,
+          "h": 17
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 25,
+          "h": 17
+        },
+        "sourceSize": {
+          "w": 25,
+          "h": 17
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 95,
+        "h": 248
+      },
+      "scale": 1
+    }
+  }
+}

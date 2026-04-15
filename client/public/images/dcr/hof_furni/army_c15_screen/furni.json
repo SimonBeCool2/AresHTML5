@@ -1,0 +1,1714 @@
+{
+  "assets": {
+    "army_c15_screen_64_sd_2_0": {
+      "name": "army_c15_screen_64_sd_2_0",
+      "x": 64,
+      "y": 16,
+      "exists": true
+    },
+    "army_c15_screen_64_a_2_0": {
+      "name": "army_c15_screen_64_a_2_0",
+      "x": 74,
+      "y": 142,
+      "exists": true
+    },
+    "army_c15_screen_64_a_2_1": {
+      "name": "army_c15_screen_64_a_2_1",
+      "x": 74,
+      "y": 142,
+      "exists": true
+    },
+    "army_c15_screen_64_a_2_2": {
+      "name": "army_c15_screen_64_a_2_2",
+      "x": 74,
+      "y": 142,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_0": {
+      "name": "army_c15_screen_64_b_2_0",
+      "x": 44,
+      "y": 69,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_1": {
+      "name": "army_c15_screen_64_b_2_1",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_2": {
+      "name": "army_c15_screen_64_b_2_2",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_3": {
+      "name": "army_c15_screen_64_b_2_3",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_4": {
+      "name": "army_c15_screen_64_b_2_4",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_5": {
+      "name": "army_c15_screen_64_b_2_5",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_6": {
+      "name": "army_c15_screen_64_b_2_6",
+      "x": 49,
+      "y": 105,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_7": {
+      "name": "army_c15_screen_64_b_2_7",
+      "x": 48,
+      "y": 105,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_8": {
+      "name": "army_c15_screen_64_b_2_8",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_9": {
+      "name": "army_c15_screen_64_b_2_9",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_10": {
+      "name": "army_c15_screen_64_b_2_10",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_11": {
+      "name": "army_c15_screen_64_b_2_11",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_12": {
+      "name": "army_c15_screen_64_b_2_12",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_13": {
+      "name": "army_c15_screen_64_b_2_13",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_14": {
+      "name": "army_c15_screen_64_b_2_14",
+      "x": 57,
+      "y": 110,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_15": {
+      "name": "army_c15_screen_64_b_2_15",
+      "x": 40,
+      "y": 89,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_16": {
+      "name": "army_c15_screen_64_b_2_16",
+      "x": 45,
+      "y": 97,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_17": {
+      "name": "army_c15_screen_64_b_2_17",
+      "x": 46,
+      "y": 108,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_18": {
+      "name": "army_c15_screen_64_b_2_18",
+      "x": 46,
+      "y": 111,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_19": {
+      "name": "army_c15_screen_64_b_2_19",
+      "x": 52,
+      "y": 116,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_20": {
+      "name": "army_c15_screen_64_b_2_20",
+      "x": 54,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_21": {
+      "name": "army_c15_screen_64_b_2_21",
+      "x": 57,
+      "y": 117,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_22": {
+      "name": "army_c15_screen_64_b_2_22",
+      "x": 57,
+      "y": 117,
+      "exists": true
+    },
+    "army_c15_screen_64_b_2_23": {
+      "name": "army_c15_screen_64_b_2_23",
+      "x": 52,
+      "y": 115,
+      "exists": true
+    },
+    "army_c15_screen_64_c_2_0": {
+      "name": "army_c15_screen_64_c_2_0",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_64_c_2_1": {
+      "name": "army_c15_screen_64_c_2_1",
+      "x": 59,
+      "y": 125,
+      "exists": true
+    },
+    "army_c15_screen_icon_a": {
+      "name": "army_c15_screen_icon_a",
+      "x": 11,
+      "y": 10,
+      "exists": true
+    },
+    "army_c15_screen_64_sd_0_0": {
+      "name": "army_c15_screen_64_sd_0_0",
+      "flipH": 1,
+      "source": "army_c15_screen_64_sd_2_0",
+      "x": 64,
+      "y": 16,
+      "exists": false
+    },
+    "army_c15_screen_64_a_0_0": {
+      "name": "army_c15_screen_64_a_0_0",
+      "flipH": 1,
+      "source": "army_c15_screen_64_a_2_0",
+      "x": 74,
+      "y": 142,
+      "exists": false
+    },
+    "army_c15_screen_64_a_0_1": {
+      "name": "army_c15_screen_64_a_0_1",
+      "flipH": 1,
+      "source": "army_c15_screen_64_a_2_1",
+      "x": 74,
+      "y": 142,
+      "exists": false
+    },
+    "army_c15_screen_64_a_0_2": {
+      "name": "army_c15_screen_64_a_0_2",
+      "flipH": 1,
+      "source": "army_c15_screen_64_a_2_2",
+      "x": 74,
+      "y": 142,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_0": {
+      "name": "army_c15_screen_64_b_0_0",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_0",
+      "x": 44,
+      "y": 69,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_1": {
+      "name": "army_c15_screen_64_b_0_1",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_1",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_2": {
+      "name": "army_c15_screen_64_b_0_2",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_2",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_3": {
+      "name": "army_c15_screen_64_b_0_3",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_3",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_4": {
+      "name": "army_c15_screen_64_b_0_4",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_4",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_5": {
+      "name": "army_c15_screen_64_b_0_5",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_5",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_6": {
+      "name": "army_c15_screen_64_b_0_6",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_6",
+      "x": 49,
+      "y": 105,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_7": {
+      "name": "army_c15_screen_64_b_0_7",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_7",
+      "x": 48,
+      "y": 105,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_8": {
+      "name": "army_c15_screen_64_b_0_8",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_8",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_9": {
+      "name": "army_c15_screen_64_b_0_9",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_9",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_10": {
+      "name": "army_c15_screen_64_b_0_10",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_10",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_11": {
+      "name": "army_c15_screen_64_b_0_11",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_11",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_12": {
+      "name": "army_c15_screen_64_b_0_12",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_12",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_13": {
+      "name": "army_c15_screen_64_b_0_13",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_13",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_14": {
+      "name": "army_c15_screen_64_b_0_14",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_14",
+      "x": 57,
+      "y": 110,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_15": {
+      "name": "army_c15_screen_64_b_0_15",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_15",
+      "x": 40,
+      "y": 89,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_16": {
+      "name": "army_c15_screen_64_b_0_16",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_16",
+      "x": 45,
+      "y": 97,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_17": {
+      "name": "army_c15_screen_64_b_0_17",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_17",
+      "x": 46,
+      "y": 108,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_18": {
+      "name": "army_c15_screen_64_b_0_18",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_18",
+      "x": 46,
+      "y": 111,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_19": {
+      "name": "army_c15_screen_64_b_0_19",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_19",
+      "x": 52,
+      "y": 116,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_20": {
+      "name": "army_c15_screen_64_b_0_20",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_20",
+      "x": 54,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_21": {
+      "name": "army_c15_screen_64_b_0_21",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_21",
+      "x": 57,
+      "y": 117,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_22": {
+      "name": "army_c15_screen_64_b_0_22",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_22",
+      "x": 57,
+      "y": 117,
+      "exists": false
+    },
+    "army_c15_screen_64_b_0_23": {
+      "name": "army_c15_screen_64_b_0_23",
+      "flipH": 1,
+      "source": "army_c15_screen_64_b_2_23",
+      "x": 52,
+      "y": 115,
+      "exists": false
+    },
+    "army_c15_screen_64_c_0_0": {
+      "name": "army_c15_screen_64_c_0_0",
+      "flipH": 1,
+      "source": "army_c15_screen_64_c_2_0",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    },
+    "army_c15_screen_64_c_0_1": {
+      "name": "army_c15_screen_64_c_0_1",
+      "flipH": 1,
+      "source": "army_c15_screen_64_c_2_1",
+      "x": 59,
+      "y": 125,
+      "exists": false
+    }
+  },
+  "logic": {
+    "dimensions": {
+      "x": 2,
+      "y": 1,
+      "z": 0.0001
+    },
+    "directions": [
+      0,
+      90
+    ]
+  },
+  "visualization": {
+    "1": {
+      "angle": 360,
+      "layerCount": 1,
+      "size": 1,
+      "directions": {}
+    },
+    "32": {
+      "angle": 45,
+      "layerCount": 1,
+      "size": 32,
+      "directions": {
+        "0": [],
+        "2": []
+      }
+    },
+    "64": {
+      "angle": 45,
+      "layerCount": 3,
+      "size": 64,
+      "directions": {
+        "0": [],
+        "2": []
+      },
+      "animations": {
+        "0": {
+          "id": 0,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  23
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "1": {
+          "id": 1,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0,
+                  0,
+                  0,
+                  3,
+                  4,
+                  3,
+                  10,
+                  11,
+                  10,
+                  12,
+                  10,
+                  12,
+                  10,
+                  10,
+                  8,
+                  8,
+                  9,
+                  8,
+                  9,
+                  8,
+                  8,
+                  8,
+                  8,
+                  9,
+                  9,
+                  8,
+                  8,
+                  8,
+                  10,
+                  10,
+                  10,
+                  10,
+                  12,
+                  10,
+                  11,
+                  13,
+                  10,
+                  10,
+                  1,
+                  2,
+                  1,
+                  2,
+                  1,
+                  2,
+                  1,
+                  2,
+                  1,
+                  2,
+                  1,
+                  2,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  8,
+                  8,
+                  9,
+                  8,
+                  9,
+                  8,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  13,
+                  13,
+                  10,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  6,
+                  7,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  14,
+                  5,
+                  5,
+                  3,
+                  4,
+                  3,
+                  4,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  19,
+                  20,
+                  20,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  21,
+                  22,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3,
+                  4,
+                  0,
+                  0,
+                  0,
+                  0,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  23,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "2": {
+          "id": 2,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  2
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  3,
+                  4
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "3": {
+          "id": 3,
+          "layers": [
+            {
+              "layerId": 0,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            },
+            {
+              "layerId": 1,
+              "frameSequence": [
+                [
+                  0
+                ]
+              ]
+            },
+            {
+              "layerId": 2,
+              "frameSequence": [
+                [
+                  1
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "layerId": 0
+        },
+        {
+          "layerId": 1
+        }
+      ]
+    }
+  },
+  "index": {
+    "logic": "furniture_multistate",
+    "type": "army_c15_screen",
+    "visualization": "furniture_animated"
+  },
+  "atlas": {
+    "frames": {
+      "army_c15_screen_64_a_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "w": 83,
+          "h": 85
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 83,
+          "h": 85
+        },
+        "sourceSize": {
+          "w": 83,
+          "h": 85
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_a_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 85,
+          "w": 83,
+          "h": 85
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 83,
+          "h": 85
+        },
+        "sourceSize": {
+          "w": 83,
+          "h": 85
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_a_2_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 170,
+          "w": 83,
+          "h": 85
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 83,
+          "h": 85
+        },
+        "sourceSize": {
+          "w": 83,
+          "h": 85
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 255,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_10.png": {
+        "frame": {
+          "x": 0,
+          "y": 310,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_11.png": {
+        "frame": {
+          "x": 0,
+          "y": 365,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_12.png": {
+        "frame": {
+          "x": 0,
+          "y": 420,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_13.png": {
+        "frame": {
+          "x": 0,
+          "y": 475,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_2.png": {
+        "frame": {
+          "x": 0,
+          "y": 530,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_3.png": {
+        "frame": {
+          "x": 0,
+          "y": 585,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_4.png": {
+        "frame": {
+          "x": 0,
+          "y": 640,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_5.png": {
+        "frame": {
+          "x": 0,
+          "y": 695,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_8.png": {
+        "frame": {
+          "x": 0,
+          "y": 750,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_9.png": {
+        "frame": {
+          "x": 0,
+          "y": 805,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_c_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 860,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_c_2_1.png": {
+        "frame": {
+          "x": 0,
+          "y": 915,
+          "w": 57,
+          "h": 55
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 57,
+          "h": 55
+        },
+        "sourceSize": {
+          "w": 57,
+          "h": 55
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_20.png": {
+        "frame": {
+          "x": 0,
+          "y": 970,
+          "w": 52,
+          "h": 49
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 52,
+          "h": 49
+        },
+        "sourceSize": {
+          "w": 52,
+          "h": 49
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_21.png": {
+        "frame": {
+          "x": 0,
+          "y": 1019,
+          "w": 49,
+          "h": 46
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 46
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 46
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_22.png": {
+        "frame": {
+          "x": 0,
+          "y": 1065,
+          "w": 49,
+          "h": 46
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 49,
+          "h": 46
+        },
+        "sourceSize": {
+          "w": 49,
+          "h": 46
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_14.png": {
+        "frame": {
+          "x": 0,
+          "y": 1111,
+          "w": 46,
+          "h": 39
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 46,
+          "h": 39
+        },
+        "sourceSize": {
+          "w": 46,
+          "h": 39
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_19.png": {
+        "frame": {
+          "x": 0,
+          "y": 1150,
+          "w": 44,
+          "h": 38
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 44,
+          "h": 38
+        },
+        "sourceSize": {
+          "w": 44,
+          "h": 38
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_sd_2_0.png": {
+        "frame": {
+          "x": 0,
+          "y": 1188,
+          "w": 72,
+          "h": 37
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 72,
+          "h": 37
+        },
+        "sourceSize": {
+          "w": 72,
+          "h": 37
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_23.png": {
+        "frame": {
+          "x": 44,
+          "y": 1150,
+          "w": 41,
+          "h": 33
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 41,
+          "h": 33
+        },
+        "sourceSize": {
+          "w": 41,
+          "h": 33
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_0.png": {
+        "frame": {
+          "x": 44,
+          "y": 1183,
+          "w": 1,
+          "h": 1
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "sourceSize": {
+          "w": 1,
+          "h": 1
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_18.png": {
+        "frame": {
+          "x": 46,
+          "y": 1111,
+          "w": 34,
+          "h": 32
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 32
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 32
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_17.png": {
+        "frame": {
+          "x": 80,
+          "y": 1111,
+          "w": 34,
+          "h": 27
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 34,
+          "h": 27
+        },
+        "sourceSize": {
+          "w": 34,
+          "h": 27
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_15.png": {
+        "frame": {
+          "x": 80,
+          "y": 1138,
+          "w": 14,
+          "h": 9
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 14,
+          "h": 9
+        },
+        "sourceSize": {
+          "w": 14,
+          "h": 9
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_icon_a.png": {
+        "frame": {
+          "x": 49,
+          "y": 1019,
+          "w": 22,
+          "h": 23
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 22,
+          "h": 23
+        },
+        "sourceSize": {
+          "w": 22,
+          "h": 23
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_6.png": {
+        "frame": {
+          "x": 52,
+          "y": 970,
+          "w": 36,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 36,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_7.png": {
+        "frame": {
+          "x": 52,
+          "y": 992,
+          "w": 35,
+          "h": 22
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 35,
+          "h": 22
+        },
+        "sourceSize": {
+          "w": 35,
+          "h": 22
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "army_c15_screen_64_b_2_16.png": {
+        "frame": {
+          "x": 49,
+          "y": 1042,
+          "w": 26,
+          "h": 16
+        },
+        "rotated": false,
+        "trimmed": false,
+        "spriteSourceSize": {
+          "x": 0,
+          "y": 0,
+          "w": 26,
+          "h": 16
+        },
+        "sourceSize": {
+          "w": 26,
+          "h": 16
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      }
+    },
+    "meta": {
+      "app": "http://github.com/odrick/free-tex-packer-core",
+      "version": "0.3.2",
+      "image": "pack-result.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 114,
+        "h": 1225
+      },
+      "scale": 1
+    }
+  }
+}
